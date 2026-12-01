@@ -15004,6 +15004,11 @@
         "metadata": [],
         "parent": "CDOTA_Buff"
       },
+      "CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff": {
+        "fields": {},
+        "metadata": [],
+        "parent": "CDOTA_Modifier_Invoker_IceWall_SlowDebuff"
+      },
       "CDOTA_Modifier_Invoker_GhostWalk_Self": {
         "fields": {
           "apply_ice_wall_debuff": 6924,

@@ -1,10 +1,10 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:09:34.835409500 UTC
+// 2026-12-01 13:16:08.814032800 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
         // Module: server.dll
-        // Class count: 7777
+        // Class count: 7778
         // Enum count: 441
         pub const server_dll = struct {
             // Alignment: 4
@@ -54405,6 +54405,10 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_Silencer_GlaivesOfWisdom_Debuff_Bonus = struct {
                 pub const m_flDamage: usize = 0x1AF8; // float32
                 pub const movement_speed: usize = 0x1AFC; // int32
+            };
+            // Parent: CDOTA_Modifier_Invoker_IceWall_SlowDebuff
+            // Field count: 0
+            pub const CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff = struct {
             };
             // Parent: CDOTABaseAbility
             // Field count: 0

@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:09:34.835409500 UTC
+// 2026-12-01 13:16:08.814032800 UTC
 
 #pragma once
 
@@ -9,7 +9,7 @@
 namespace dota2_dumper {
     namespace schemas {
         // Module: client.dll
-        // Class count: 7375
+        // Class count: 7376
         // Enum count: 118
         namespace client_dll {
             // Alignment: 4
@@ -42906,6 +42906,10 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_Silencer_GlaivesOfWisdom_Debuff_Bonus {
                 constexpr std::ptrdiff_t m_flDamage = 0x1AF8; // float32
                 constexpr std::ptrdiff_t movement_speed = 0x1AFC; // int32
+            }
+            // Parent: CDOTA_Modifier_Invoker_IceWall_SlowDebuff
+            // Field count: 0
+            namespace CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff {
             }
             // Parent: CDOTA_Buff
             // Field count: 0

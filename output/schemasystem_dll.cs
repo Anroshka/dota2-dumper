@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:09:34.835409500 UTC
+// 2026-12-01 13:16:08.814032800 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: schemasystem.dll

@@ -1,22 +1,22 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:09:34.835409500 UTC
+// 2026-12-01 13:16:08.814032800 UTC
 
 pub const dota2_dumper = struct {
     // Module: client.dll
     pub const buttons = struct {
-        pub const attack: usize = 0x5CC73F0;
-        pub const attack2: usize = 0x5CC7480;
-        pub const back: usize = 0x5CC76C0;
-        pub const duck: usize = 0x5CC7990;
-        pub const forward: usize = 0x5CC7630;
-        pub const jump: usize = 0x5CC7900;
-        pub const left: usize = 0x5CC7750;
-        pub const query: usize = 0x6429C50;
-        pub const reload: usize = 0x5CC7360;
-        pub const right: usize = 0x5CC77E0;
-        pub const sprint: usize = 0x5CC72D0;
-        pub const turnleft: usize = 0x5CC7510;
-        pub const turnright: usize = 0x5CC75A0;
-        pub const use: usize = 0x5CC7870;
+        pub const attack: usize = 0x5CC8470;
+        pub const attack2: usize = 0x5CC8500;
+        pub const back: usize = 0x5CC8740;
+        pub const duck: usize = 0x5CC8A10;
+        pub const forward: usize = 0x5CC86B0;
+        pub const jump: usize = 0x5CC8980;
+        pub const left: usize = 0x5CC87D0;
+        pub const query: usize = 0x642ADD0;
+        pub const reload: usize = 0x5CC83E0;
+        pub const right: usize = 0x5CC8860;
+        pub const sprint: usize = 0x5CC8350;
+        pub const turnleft: usize = 0x5CC8590;
+        pub const turnright: usize = 0x5CC8620;
+        pub const use: usize = 0x5CC88F0;
     };
 };

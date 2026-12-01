@@ -1,16 +1,16 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:09:34.835409500 UTC
+// 2026-12-01 13:16:08.814032800 UTC
 
 pub const dota2_dumper = struct {
     pub const offsets = struct {
         // Module: client.dll
         pub const client_dll = struct {
-            pub const dwEntityList: usize = 0x6775BE0;
-            pub const dwGameEntitySystem: usize = 0x6775BE0;
+            pub const dwEntityList: usize = 0x6776D60;
+            pub const dwGameEntitySystem: usize = 0x6776D60;
             pub const dwGameEntitySystem_entityCount: usize = 0x20C0;
-            pub const dwGameRules: usize = 0x63E3020;
-            pub const dwGlobalVars: usize = 0x5CC2518;
-            pub const dwViewRender: usize = 0x63EA618;
+            pub const dwGameRules: usize = 0x63E41A0;
+            pub const dwGlobalVars: usize = 0x5CC3598;
+            pub const dwViewRender: usize = 0x63EB798;
         };
         // Module: engine2.dll
         pub const engine2_dll = struct {
