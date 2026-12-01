@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 #pragma once
 
@@ -15756,7 +15756,7 @@ namespace dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 1
             namespace CDOTA_Modifier_Special_Bonus_HP_Regen {
-                constexpr std::ptrdiff_t value = 0x1AF8; // int32
+                constexpr std::ptrdiff_t value = 0x1AF8; // float32
             }
             // Parent: C_DOTABaseAbility
             // Field count: 0
@@ -25421,7 +25421,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t base_slow_resist = 0x1AFC; // int32
                 constexpr std::ptrdiff_t base_aoe = 0x1B00; // int32
                 constexpr std::ptrdiff_t hp_per_threshold = 0x1B04; // int32
-                constexpr std::ptrdiff_t slow_resistance_per_threshold = 0x1B08; // int32
+                constexpr std::ptrdiff_t slow_resistance_per_threshold = 0x1B08; // float32
                 constexpr std::ptrdiff_t aoe_per_threshold = 0x1B0C; // float32
                 constexpr std::ptrdiff_t trample_bonus = 0x1B10; // float32
             }
@@ -29729,6 +29729,10 @@ namespace dota2_dumper {
             // Parent: C_DOTABaseAbility
             // Field count: 0
             namespace C_DOTA_Ability_Special_Bonus_MP_Regen_150 {
+            }
+            // Parent: C_DOTABaseAbility
+            // Field count: 0
+            namespace C_DOTA_Ability_Special_Bonus_HP_Regen_4_5 {
             }
             // Parent: None
             // Field count: 2
@@ -35840,11 +35844,6 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t duration = 0x1AF8; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
-            namespace CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range {
-                constexpr std::ptrdiff_t attack_range = 0x1AF8; // int32
-            }
-            // Parent: CDOTA_Buff
             // Field count: 0
             namespace CDOTA_Modifier_Clinkz_BurningBarrage_DamageReduction {
             }
@@ -40068,9 +40067,10 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t damage_reduction_pct = 0x1AF8; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             namespace CDOTA_Modifier_Lycan_Pack_Hunter {
                 constexpr std::ptrdiff_t mark_duration = 0x1AF8; // float32
+                constexpr std::ptrdiff_t mark_range = 0x1AFC; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 4

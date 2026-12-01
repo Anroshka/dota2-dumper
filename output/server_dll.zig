@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
@@ -17720,6 +17720,10 @@ pub const dota2_dumper = struct {
             // Field count: 0
             pub const CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Grimstroke_3 = struct {
             };
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub const CDOTA_Ability_Special_Bonus_HP_Regen_4_5 = struct {
+            };
             // Parent: CDOTA_BaseNPC_Hero
             // Field count: 0
             pub const CDOTA_Unit_Hero_Lich = struct {
@@ -24764,7 +24768,7 @@ pub const dota2_dumper = struct {
             // Parent: CDOTA_Buff
             // Field count: 1
             pub const CDOTA_Modifier_Special_Bonus_HP_Regen = struct {
-                pub const value: usize = 0x1AF8; // int32
+                pub const value: usize = 0x1AF8; // float32
             };
             // Parent: CDOTA_Buff_Item
             // Field count: 3
@@ -30321,16 +30325,19 @@ pub const dota2_dumper = struct {
                 pub const m_flAttackSlow: usize = 0x1B0C; // float32
             };
             // Parent: CDOTA_Buff
-            // Field count: 8
+            // Field count: 11
             pub const CDOTA_Modifier_Morphling_Replicate_Echo_Source = struct {
-                pub const scepter_echo_count: usize = 0x1AF8; // int32
-                pub const scepter_echo_cast_delay: usize = 0x1AFC; // float32
-                pub const scepter_echo_appear_distance: usize = 0x1B00; // float32
-                pub const scepter_echo_visible_duration: usize = 0x1B04; // float32
-                pub const scepter_echo_retarget_radius: usize = 0x1B08; // float32
-                pub const scepter_echo_damage_outgoing_pct: usize = 0x1B0C; // float32
-                pub const scepter_echo_damage_falloff_pct: usize = 0x1B10; // float32
-                pub const scepter_echo_min_model_scale: usize = 0x1B14; // float32
+                pub const m_hPendingSnowball: usize = 0x1AF8; // CHandle<CBaseEntity>
+                pub const m_hPendingSnowballTarget: usize = 0x1AFC; // CHandle<CBaseEntity>
+                pub const m_flPendingSnowballWindupEnd: usize = 0x1B00; // GameTime_t
+                pub const scepter_echo_count: usize = 0x1B04; // int32
+                pub const scepter_echo_cast_delay: usize = 0x1B08; // float32
+                pub const scepter_echo_appear_distance: usize = 0x1B0C; // float32
+                pub const scepter_echo_visible_duration: usize = 0x1B10; // float32
+                pub const scepter_echo_retarget_radius: usize = 0x1B14; // float32
+                pub const scepter_echo_damage_outgoing_pct: usize = 0x1B18; // float32
+                pub const scepter_echo_damage_falloff_pct: usize = 0x1B1C; // float32
+                pub const scepter_echo_min_model_scale: usize = 0x1B20; // float32
             };
             // Parent: CDOTA_Modifier_Knockback
             // Field count: 0
@@ -35105,7 +35112,7 @@ pub const dota2_dumper = struct {
                 pub const base_slow_resist: usize = 0x1AFC; // int32
                 pub const base_aoe: usize = 0x1B00; // int32
                 pub const hp_per_threshold: usize = 0x1B04; // int32
-                pub const slow_resistance_per_threshold: usize = 0x1B08; // int32
+                pub const slow_resistance_per_threshold: usize = 0x1B08; // float32
                 pub const aoe_per_threshold: usize = 0x1B0C; // float32
                 pub const trample_bonus: usize = 0x1B10; // float32
             };
@@ -46085,11 +46092,6 @@ pub const dota2_dumper = struct {
                 pub const duration: usize = 0x1AF8; // float32
             };
             // Parent: CDOTA_Buff
-            // Field count: 1
-            pub const CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range = struct {
-                pub const attack_range: usize = 0x1AF8; // int32
-            };
-            // Parent: CDOTA_Buff
             // Field count: 0
             pub const CDOTA_Modifier_Clinkz_BurningBarrage_DamageReduction = struct {
             };
@@ -51183,9 +51185,10 @@ pub const dota2_dumper = struct {
                 pub const damage_reduction_pct: usize = 0x1AF8; // int32
             };
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             pub const CDOTA_Modifier_Lycan_Pack_Hunter = struct {
                 pub const mark_duration: usize = 0x1AF8; // float32
+                pub const mark_range: usize = 0x1AFC; // float32
             };
             // Parent: CDOTA_Ability_Animation_Attack
             // Field count: 0
@@ -55992,7 +55995,7 @@ pub const dota2_dumper = struct {
                 pub const m_FXIndex: usize = 0x1B30; // CUtlVector<ParticleIndex_t>
             };
             // Parent: CDOTA_Buff
-            // Field count: 9
+            // Field count: 10
             pub const CDOTA_Modifier_Morphling_Replicate_Echo = struct {
                 pub const m_hTarget: usize = 0x1AF8; // CHandle<CBaseEntity>
                 pub const m_hEchoAbility: usize = 0x1AFC; // CHandle<CBaseEntity>
@@ -56001,8 +56004,9 @@ pub const dota2_dumper = struct {
                 pub const m_flExpireTime: usize = 0x1B08; // GameTime_t
                 pub const m_hChannelAbility: usize = 0x1B0C; // CHandle<CBaseEntity>
                 pub const m_flLastChannelThinkTime: usize = 0x1B10; // GameTime_t
-                pub const echo_power: usize = 0x1B14; // float32
-                pub const scepter_echo_visible_duration: usize = 0x1B18; // float32
+                pub const m_hDebuffTarget: usize = 0x1B14; // CHandle<CBaseEntity>
+                pub const echo_power: usize = 0x1B30; // float32
+                pub const scepter_echo_visible_duration: usize = 0x1B34; // float32
             };
             // Parent: CDOTABaseAbility
             // Field count: 0

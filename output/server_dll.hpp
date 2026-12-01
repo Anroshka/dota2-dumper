@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 #pragma once
 
@@ -17757,6 +17757,10 @@ namespace dota2_dumper {
             // Field count: 0
             namespace CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Grimstroke_3 {
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            namespace CDOTA_Ability_Special_Bonus_HP_Regen_4_5 {
+            }
             // Parent: CDOTA_BaseNPC_Hero
             // Field count: 0
             namespace CDOTA_Unit_Hero_Lich {
@@ -24801,7 +24805,7 @@ namespace dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 1
             namespace CDOTA_Modifier_Special_Bonus_HP_Regen {
-                constexpr std::ptrdiff_t value = 0x1AF8; // int32
+                constexpr std::ptrdiff_t value = 0x1AF8; // float32
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 3
@@ -30358,16 +30362,19 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_flAttackSlow = 0x1B0C; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 8
+            // Field count: 11
             namespace CDOTA_Modifier_Morphling_Replicate_Echo_Source {
-                constexpr std::ptrdiff_t scepter_echo_count = 0x1AF8; // int32
-                constexpr std::ptrdiff_t scepter_echo_cast_delay = 0x1AFC; // float32
-                constexpr std::ptrdiff_t scepter_echo_appear_distance = 0x1B00; // float32
-                constexpr std::ptrdiff_t scepter_echo_visible_duration = 0x1B04; // float32
-                constexpr std::ptrdiff_t scepter_echo_retarget_radius = 0x1B08; // float32
-                constexpr std::ptrdiff_t scepter_echo_damage_outgoing_pct = 0x1B0C; // float32
-                constexpr std::ptrdiff_t scepter_echo_damage_falloff_pct = 0x1B10; // float32
-                constexpr std::ptrdiff_t scepter_echo_min_model_scale = 0x1B14; // float32
+                constexpr std::ptrdiff_t m_hPendingSnowball = 0x1AF8; // CHandle<CBaseEntity>
+                constexpr std::ptrdiff_t m_hPendingSnowballTarget = 0x1AFC; // CHandle<CBaseEntity>
+                constexpr std::ptrdiff_t m_flPendingSnowballWindupEnd = 0x1B00; // GameTime_t
+                constexpr std::ptrdiff_t scepter_echo_count = 0x1B04; // int32
+                constexpr std::ptrdiff_t scepter_echo_cast_delay = 0x1B08; // float32
+                constexpr std::ptrdiff_t scepter_echo_appear_distance = 0x1B0C; // float32
+                constexpr std::ptrdiff_t scepter_echo_visible_duration = 0x1B10; // float32
+                constexpr std::ptrdiff_t scepter_echo_retarget_radius = 0x1B14; // float32
+                constexpr std::ptrdiff_t scepter_echo_damage_outgoing_pct = 0x1B18; // float32
+                constexpr std::ptrdiff_t scepter_echo_damage_falloff_pct = 0x1B1C; // float32
+                constexpr std::ptrdiff_t scepter_echo_min_model_scale = 0x1B20; // float32
             }
             // Parent: CDOTA_Modifier_Knockback
             // Field count: 0
@@ -35142,7 +35149,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t base_slow_resist = 0x1AFC; // int32
                 constexpr std::ptrdiff_t base_aoe = 0x1B00; // int32
                 constexpr std::ptrdiff_t hp_per_threshold = 0x1B04; // int32
-                constexpr std::ptrdiff_t slow_resistance_per_threshold = 0x1B08; // int32
+                constexpr std::ptrdiff_t slow_resistance_per_threshold = 0x1B08; // float32
                 constexpr std::ptrdiff_t aoe_per_threshold = 0x1B0C; // float32
                 constexpr std::ptrdiff_t trample_bonus = 0x1B10; // float32
             }
@@ -46122,11 +46129,6 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t duration = 0x1AF8; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
-            namespace CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range {
-                constexpr std::ptrdiff_t attack_range = 0x1AF8; // int32
-            }
-            // Parent: CDOTA_Buff
             // Field count: 0
             namespace CDOTA_Modifier_Clinkz_BurningBarrage_DamageReduction {
             }
@@ -51220,9 +51222,10 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t damage_reduction_pct = 0x1AF8; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             namespace CDOTA_Modifier_Lycan_Pack_Hunter {
                 constexpr std::ptrdiff_t mark_duration = 0x1AF8; // float32
+                constexpr std::ptrdiff_t mark_range = 0x1AFC; // float32
             }
             // Parent: CDOTA_Ability_Animation_Attack
             // Field count: 0
@@ -56029,7 +56032,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_FXIndex = 0x1B30; // CUtlVector<ParticleIndex_t>
             }
             // Parent: CDOTA_Buff
-            // Field count: 9
+            // Field count: 10
             namespace CDOTA_Modifier_Morphling_Replicate_Echo {
                 constexpr std::ptrdiff_t m_hTarget = 0x1AF8; // CHandle<CBaseEntity>
                 constexpr std::ptrdiff_t m_hEchoAbility = 0x1AFC; // CHandle<CBaseEntity>
@@ -56038,8 +56041,9 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_flExpireTime = 0x1B08; // GameTime_t
                 constexpr std::ptrdiff_t m_hChannelAbility = 0x1B0C; // CHandle<CBaseEntity>
                 constexpr std::ptrdiff_t m_flLastChannelThinkTime = 0x1B10; // GameTime_t
-                constexpr std::ptrdiff_t echo_power = 0x1B14; // float32
-                constexpr std::ptrdiff_t scepter_echo_visible_duration = 0x1B18; // float32
+                constexpr std::ptrdiff_t m_hDebuffTarget = 0x1B14; // CHandle<CBaseEntity>
+                constexpr std::ptrdiff_t echo_power = 0x1B30; // float32
+                constexpr std::ptrdiff_t scepter_echo_visible_duration = 0x1B34; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0

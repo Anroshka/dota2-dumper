@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 namespace Dota2Dumper.Interfaces {
     // Module: animationsystem.dll
@@ -9,16 +9,16 @@ namespace Dota2Dumper.Interfaces {
     }
     // Module: client.dll
     public static class ClientDll {
-        public const nint ClientToolsInfo_001 = 0x5CC6C80;
-        public const nint DOTA_CLIENT_GCCLIENT = 0x65988D0;
-        public const nint GameClientExports001 = 0x5CC29C0;
-        public const nint LegacyGameUI001 = 0x5D232C0;
-        public const nint PanoramaUIClient001 = 0x5D4E520;
-        public const nint PlayButtonService001 = 0x5D30BD0;
-        public const nint Source2Client002 = 0x63DDEF0;
-        public const nint Source2ClientConfig001 = 0x6374030;
-        public const nint Source2ClientPrediction001 = 0x63E7E70;
-        public const nint Source2ClientUI001 = 0x5CE7668;
+        public const nint ClientToolsInfo_001 = 0x5CC6C00;
+        public const nint DOTA_CLIENT_GCCLIENT = 0x6598B60;
+        public const nint GameClientExports001 = 0x5CC2940;
+        public const nint LegacyGameUI001 = 0x5D232E0;
+        public const nint PanoramaUIClient001 = 0x5D4E560;
+        public const nint PlayButtonService001 = 0x5D30BF0;
+        public const nint Source2Client002 = 0x63DDDF0;
+        public const nint Source2ClientConfig001 = 0x6373F50;
+        public const nint Source2ClientPrediction001 = 0x63E7D70;
+        public const nint Source2ClientUI001 = 0x5CE75E8;
     }
     // Module: engine2.dll
     public static class Engine2Dll {
@@ -158,14 +158,14 @@ namespace Dota2Dumper.Interfaces {
     }
     // Module: server.dll
     public static class ServerDll {
-        public const nint EntitySubclassUtilsV001 = 0x4A69530;
-        public const nint NavGameTest001 = 0x4CC78B0;
-        public const nint ServerToolsInfo_001 = 0x4C56FE8;
-        public const nint Source2GameClients001 = 0x4C55D80;
-        public const nint Source2GameDirector001 = 0x53452E0;
-        public const nint Source2GameEntities001 = 0x4C56790;
-        public const nint Source2Server001 = 0x4C565E0;
-        public const nint Source2ServerConfig001 = 0x5217F98;
+        public const nint EntitySubclassUtilsV001 = 0x4A6D530;
+        public const nint NavGameTest001 = 0x4CCB9C0;
+        public const nint ServerToolsInfo_001 = 0x4C5B068;
+        public const nint Source2GameClients001 = 0x4C59E00;
+        public const nint Source2GameDirector001 = 0x5349360;
+        public const nint Source2GameEntities001 = 0x4C5A810;
+        public const nint Source2Server001 = 0x4C5A660;
+        public const nint Source2ServerConfig001 = 0x521BFB8;
     }
     // Module: soundsystem.dll
     public static class SoundsystemDll {

@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: client.dll
@@ -15750,7 +15750,7 @@ namespace Dota2Dumper.Schemas {
         // Parent: CDOTA_Buff
         // Field count: 1
         public static class CDOTA_Modifier_Special_Bonus_HP_Regen {
-            public const nint value = 0x1AF8; // int32
+            public const nint value = 0x1AF8; // float32
         }
         // Parent: C_DOTABaseAbility
         // Field count: 0
@@ -25415,7 +25415,7 @@ namespace Dota2Dumper.Schemas {
             public const nint base_slow_resist = 0x1AFC; // int32
             public const nint base_aoe = 0x1B00; // int32
             public const nint hp_per_threshold = 0x1B04; // int32
-            public const nint slow_resistance_per_threshold = 0x1B08; // int32
+            public const nint slow_resistance_per_threshold = 0x1B08; // float32
             public const nint aoe_per_threshold = 0x1B0C; // float32
             public const nint trample_bonus = 0x1B10; // float32
         }
@@ -29723,6 +29723,10 @@ namespace Dota2Dumper.Schemas {
         // Parent: C_DOTABaseAbility
         // Field count: 0
         public static class C_DOTA_Ability_Special_Bonus_MP_Regen_150 {
+        }
+        // Parent: C_DOTABaseAbility
+        // Field count: 0
+        public static class C_DOTA_Ability_Special_Bonus_HP_Regen_4_5 {
         }
         // Parent: None
         // Field count: 2
@@ -35834,11 +35838,6 @@ namespace Dota2Dumper.Schemas {
             public const nint duration = 0x1AF8; // float32
         }
         // Parent: CDOTA_Buff
-        // Field count: 1
-        public static class CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range {
-            public const nint attack_range = 0x1AF8; // int32
-        }
-        // Parent: CDOTA_Buff
         // Field count: 0
         public static class CDOTA_Modifier_Clinkz_BurningBarrage_DamageReduction {
         }
@@ -40062,9 +40061,10 @@ namespace Dota2Dumper.Schemas {
             public const nint damage_reduction_pct = 0x1AF8; // int32
         }
         // Parent: CDOTA_Buff
-        // Field count: 1
+        // Field count: 2
         public static class CDOTA_Modifier_Lycan_Pack_Hunter {
             public const nint mark_duration = 0x1AF8; // float32
+            public const nint mark_range = 0x1AFC; // float32
         }
         // Parent: CDOTA_Buff
         // Field count: 4

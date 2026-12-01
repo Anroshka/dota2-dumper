@@ -22213,7 +22213,8 @@
       },
       "CDOTA_Modifier_Lycan_Pack_Hunter": {
         "fields": {
-          "mark_duration": 6904
+          "mark_duration": 6904,
+          "mark_range": 6908
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -22358,13 +22359,6 @@
         },
         "metadata": [],
         "parent": "CDOTA_Modifier_Invisible"
-      },
-      "CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range": {
-        "fields": {
-          "attack_range": 6904
-        },
-        "metadata": [],
-        "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Lycan_Wolf_Uncontrollable": {
         "fields": {},
@@ -49054,6 +49048,11 @@
         "parent": "C_DOTABaseAbility"
       },
       "C_DOTA_Ability_Special_Bonus_HP_Regen_40": {
+        "fields": {},
+        "metadata": [],
+        "parent": "C_DOTABaseAbility"
+      },
+      "C_DOTA_Ability_Special_Bonus_HP_Regen_4_5": {
         "fields": {},
         "metadata": [],
         "parent": "C_DOTABaseAbility"

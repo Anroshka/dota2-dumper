@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -15870,7 +15870,7 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_Special_Bonus_HP_Regen {
-                pub const value: usize = 0x1AF8; // int32
+                pub const value: usize = 0x1AF8; // float32
             }
             // Parent: C_DOTABaseAbility
             // Field count: 0
@@ -25535,7 +25535,7 @@ pub mod dota2_dumper {
                 pub const base_slow_resist: usize = 0x1AFC; // int32
                 pub const base_aoe: usize = 0x1B00; // int32
                 pub const hp_per_threshold: usize = 0x1B04; // int32
-                pub const slow_resistance_per_threshold: usize = 0x1B08; // int32
+                pub const slow_resistance_per_threshold: usize = 0x1B08; // float32
                 pub const aoe_per_threshold: usize = 0x1B0C; // float32
                 pub const trample_bonus: usize = 0x1B10; // float32
             }
@@ -29843,6 +29843,10 @@ pub mod dota2_dumper {
             // Parent: C_DOTABaseAbility
             // Field count: 0
             pub mod C_DOTA_Ability_Special_Bonus_MP_Regen_150 {
+            }
+            // Parent: C_DOTABaseAbility
+            // Field count: 0
+            pub mod C_DOTA_Ability_Special_Bonus_HP_Regen_4_5 {
             }
             // Parent: None
             // Field count: 2
@@ -35954,11 +35958,6 @@ pub mod dota2_dumper {
                 pub const duration: usize = 0x1AF8; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
-            pub mod CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range {
-                pub const attack_range: usize = 0x1AF8; // int32
-            }
-            // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_Clinkz_BurningBarrage_DamageReduction {
             }
@@ -40182,9 +40181,10 @@ pub mod dota2_dumper {
                 pub const damage_reduction_pct: usize = 0x1AF8; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             pub mod CDOTA_Modifier_Lycan_Pack_Hunter {
                 pub const mark_duration: usize = 0x1AF8; // float32
+                pub const mark_range: usize = 0x1AFC; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 4

@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-11-19 23:56:39.632743400 UTC
+// 2026-12-01 13:09:34.835409500 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
@@ -15750,7 +15750,7 @@ pub const dota2_dumper = struct {
             // Parent: CDOTA_Buff
             // Field count: 1
             pub const CDOTA_Modifier_Special_Bonus_HP_Regen = struct {
-                pub const value: usize = 0x1AF8; // int32
+                pub const value: usize = 0x1AF8; // float32
             };
             // Parent: C_DOTABaseAbility
             // Field count: 0
@@ -25415,7 +25415,7 @@ pub const dota2_dumper = struct {
                 pub const base_slow_resist: usize = 0x1AFC; // int32
                 pub const base_aoe: usize = 0x1B00; // int32
                 pub const hp_per_threshold: usize = 0x1B04; // int32
-                pub const slow_resistance_per_threshold: usize = 0x1B08; // int32
+                pub const slow_resistance_per_threshold: usize = 0x1B08; // float32
                 pub const aoe_per_threshold: usize = 0x1B0C; // float32
                 pub const trample_bonus: usize = 0x1B10; // float32
             };
@@ -29723,6 +29723,10 @@ pub const dota2_dumper = struct {
             // Parent: C_DOTABaseAbility
             // Field count: 0
             pub const C_DOTA_Ability_Special_Bonus_MP_Regen_150 = struct {
+            };
+            // Parent: C_DOTABaseAbility
+            // Field count: 0
+            pub const C_DOTA_Ability_Special_Bonus_HP_Regen_4_5 = struct {
             };
             // Parent: None
             // Field count: 2
@@ -35834,11 +35838,6 @@ pub const dota2_dumper = struct {
                 pub const duration: usize = 0x1AF8; // float32
             };
             // Parent: CDOTA_Buff
-            // Field count: 1
-            pub const CDOTA_Modifier_Lycan_Wolf_Bite_Attack_Range = struct {
-                pub const attack_range: usize = 0x1AF8; // int32
-            };
-            // Parent: CDOTA_Buff
             // Field count: 0
             pub const CDOTA_Modifier_Clinkz_BurningBarrage_DamageReduction = struct {
             };
@@ -40062,9 +40061,10 @@ pub const dota2_dumper = struct {
                 pub const damage_reduction_pct: usize = 0x1AF8; // int32
             };
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             pub const CDOTA_Modifier_Lycan_Pack_Hunter = struct {
                 pub const mark_duration: usize = 0x1AF8; // float32
+                pub const mark_range: usize = 0x1AFC; // float32
             };
             // Parent: CDOTA_Buff
             // Field count: 4
