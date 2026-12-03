@@ -1,9 +1,9 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: soundsystem.dll
-    // Class count: 160
+    // Class count: 163
     // Enum count: 36
     public static class SoundsystemDll {
         // Alignment: 1
@@ -101,12 +101,6 @@ namespace Dota2Dumper.Schemas {
             LFO_SHAPE_TRI = 0x2,
             LFO_SHAPE_SAW = 0x3,
             LFO_SHAPE_NOISE = 0x4
-        }
-        // Alignment: 1
-        // Member count: 2
-        public enum VMixCompressorType_t : byte {
-            MixBus = 0x0,
-            Smooth = 0x1
         }
         // Alignment: 4
         // Member count: 13
@@ -325,6 +319,13 @@ namespace Dota2Dumper.Schemas {
             PCM8 = 0x1,
             MP3 = 0x2,
             ADPCM = 0x3
+        }
+        // Alignment: 1
+        // Member count: 3
+        public enum VMixCompressorMode_t : byte {
+            Standard = 0x0,
+            SmoothSingle = 0x1,
+            SmoothDual = 0x2
         }
         // Alignment: 1
         // Member count: 9
@@ -717,15 +718,13 @@ namespace Dota2Dumper.Schemas {
             public const nint m_desc = 0x28; // VMixBoxverbDesc_t
         }
         // Parent: CVMixBaseProcessorDesc
-        // Field count: 4
+        // Field count: 2
         //
         // Metadata:
         // MGetKV3ClassDefaults
         public static class CVMixDynamicsCompressorProcessorDesc {
             public const nint m_desc = 0x28; // VMixDynamicsCompressorDesc_t
-            public const nint m_outParamLevel = 0x50; // CVMixParameterFloat
-            public const nint m_outParamdBLevel = 0x54; // CVMixParameterFloat
-            public const nint m_outParamReduction = 0x58; // CVMixParameterFloat
+            public const nint m_outParamReduction = 0x60; // CVMixParameterFloat
         }
         // Parent: None
         // Field count: 2
@@ -1404,6 +1403,25 @@ namespace Dota2Dumper.Schemas {
         public static class CVoiceContainerLoopTriggerWithRandomPanner {
             public const nint m_randomPannerControls = 0xA8; // CRandomPannerControls
         }
+        // Parent: CVoiceContainerDefault
+        // Field count: 1
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        // MPropertyFriendlyName
+        // MPropertyDescription
+        public static class CVoiceContainerWithMarkers {
+            public const nint m_Markers = 0x78; // CUtlLeanVector<CVSoundMarker>
+        }
+        // Parent: None
+        // Field count: 2
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class CVSoundMarker {
+            public const nint m_name = 0x0; // CUtlString
+            public const nint m_nSampleOffset = 0x8; // int32
+        }
         // Parent: CVoiceContainerBase
         // Field count: 0
         //
@@ -1689,7 +1707,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_paramPan = 0x30; // CVMixParameterFloat
         }
         // Parent: None
-        // Field count: 12
+        // Field count: 17
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -1703,9 +1721,14 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flRMSTimeMS = 0x18; // float32
             public const nint m_flWetMix = 0x1C; // float32
             public const nint m_flSCHighPassFreq = 0x20; // float32
-            public const nint m_nCompressorType = 0x24; // VMixCompressorType_t
-            public const nint m_bPeakMode = 0x25; // bool
-            public const nint m_bAutoMakeupGain = 0x26; // bool
+            public const nint m_nCompressorMode = 0x24; // VMixCompressorMode_t
+            public const nint m_flAttackTime2Scale = 0x28; // float32
+            public const nint m_flReleaseTime2Scale = 0x2C; // float32
+            public const nint m_fldbRange = 0x30; // float32
+            public const nint m_bPeakMode = 0x34; // bool
+            public const nint m_bLogDomain = 0x35; // bool
+            public const nint m_bSoftMaxMakeup = 0x36; // bool
+            public const nint m_bAutoMakeupGain = 0x37; // bool
         }
         // Parent: None
         // Field count: 1
@@ -2215,6 +2238,31 @@ namespace Dota2Dumper.Schemas {
         // MGetKV3ClassDefaults
         public static class CVMixAutoFilterProcessorDesc {
             public const nint m_desc = 0x28; // VMixAutoFilterDesc_t
+        }
+        // Parent: CVoiceContainerAsyncGenerator
+        // Field count: 17
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        // MPropertyFriendlyName
+        public static class CVoiceContainerDiffuseGranulator {
+            public const nint m_sourceAudio = 0x88; // CStrongHandle<InfoForResourceTypeCVoiceContainerBase>
+            public const nint m_flMaxSourceLength = 0x90; // float32
+            public const nint m_flDensity = 0x94; // float32
+            public const nint m_flGrainMs = 0x98; // float32
+            public const nint m_flGrainVar = 0x9C; // float32
+            public const nint m_flJitter = 0xA0; // float32
+            public const nint m_flPosition = 0xA4; // float32
+            public const nint m_flScatter = 0xA8; // float32
+            public const nint m_flScan = 0xAC; // float32
+            public const nint m_flPitch = 0xB0; // float32
+            public const nint m_flPitchSpread = 0xB4; // float32
+            public const nint m_flReverse = 0xB8; // float32
+            public const nint m_flShape = 0xBC; // float32
+            public const nint m_flShapeSpread = 0xC0; // float32
+            public const nint m_flPan = 0xC4; // float32
+            public const nint m_flSpread = 0xC8; // float32
+            public const nint m_flOutputGain = 0xCC; // float32
         }
         // Parent: None
         // Field count: 0

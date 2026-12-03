@@ -893,9 +893,7 @@
       "CVMixDynamicsCompressorProcessorDesc": {
         "fields": {
           "m_desc": 40,
-          "m_outParamLevel": 80,
-          "m_outParamReduction": 88,
-          "m_outParamdBLevel": 84
+          "m_outParamReduction": 96
         },
         "metadata": [
           {
@@ -1396,6 +1394,19 @@
         ],
         "parent": null
       },
+      "CVSoundMarker": {
+        "fields": {
+          "m_nSampleOffset": 8,
+          "m_name": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
       "CVoiceContainerAmpedDecayingSineWave": {
         "fields": {
           "m_flGainAmount": 128
@@ -1558,6 +1569,38 @@
           }
         ],
         "parent": "CVoiceContainerBase"
+      },
+      "CVoiceContainerDiffuseGranulator": {
+        "fields": {
+          "m_flDensity": 148,
+          "m_flGrainMs": 152,
+          "m_flGrainVar": 156,
+          "m_flJitter": 160,
+          "m_flMaxSourceLength": 144,
+          "m_flOutputGain": 204,
+          "m_flPan": 196,
+          "m_flPitch": 176,
+          "m_flPitchSpread": 180,
+          "m_flPosition": 164,
+          "m_flReverse": 184,
+          "m_flScan": 172,
+          "m_flScatter": 168,
+          "m_flShape": 188,
+          "m_flShapeSpread": 192,
+          "m_flSpread": 200,
+          "m_sourceAudio": 136
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyFriendlyName",
+            "type": "Unknown"
+          }
+        ],
+        "parent": "CVoiceContainerAsyncGenerator"
       },
       "CVoiceContainerEnum": {
         "fields": {
@@ -2122,6 +2165,26 @@
         ],
         "parent": "CVoiceContainerBase"
       },
+      "CVoiceContainerWithMarkers": {
+        "fields": {
+          "m_Markers": 120
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyFriendlyName",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyDescription",
+            "type": "Unknown"
+          }
+        ],
+        "parent": "CVoiceContainerDefault"
+      },
       "CVsndRadioButtonSlot": {
         "fields": {
           "m_bEnableEndcap": 40,
@@ -2444,18 +2507,23 @@
       },
       "VMixDynamicsCompressorDesc_t": {
         "fields": {
-          "m_bAutoMakeupGain": 38,
-          "m_bPeakMode": 37,
+          "m_bAutoMakeupGain": 55,
+          "m_bLogDomain": 53,
+          "m_bPeakMode": 52,
+          "m_bSoftMaxMakeup": 54,
+          "m_flAttackTime2Scale": 40,
           "m_flAttackTimeMS": 16,
           "m_flCompressionRatio": 12,
           "m_flRMSTimeMS": 24,
+          "m_flReleaseTime2Scale": 44,
           "m_flReleaseTimeMS": 20,
           "m_flSCHighPassFreq": 32,
           "m_flWetMix": 28,
           "m_fldbCompressionThreshold": 4,
           "m_fldbKneeWidth": 8,
           "m_fldbOutputGain": 0,
-          "m_nCompressorType": 36
+          "m_fldbRange": 48,
+          "m_nCompressorMode": 36
         },
         "metadata": [
           {
@@ -3010,11 +3078,12 @@
         },
         "type": "uint32"
       },
-      "VMixCompressorType_t": {
+      "VMixCompressorMode_t": {
         "alignment": 1,
         "members": {
-          "MixBus": 0,
-          "Smooth": 1
+          "SmoothDual": 2,
+          "SmoothSingle": 1,
+          "Standard": 0
         },
         "type": "uint8"
       },

@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 #pragma once
 
@@ -9,7 +9,7 @@
 namespace dota2_dumper {
     namespace schemas {
         // Module: soundsystem.dll
-        // Class count: 160
+        // Class count: 163
         // Enum count: 36
         namespace soundsystem_dll {
             // Alignment: 1
@@ -107,12 +107,6 @@ namespace dota2_dumper {
                 LFO_SHAPE_TRI = 0x2,
                 LFO_SHAPE_SAW = 0x3,
                 LFO_SHAPE_NOISE = 0x4
-            };
-            // Alignment: 1
-            // Member count: 2
-            enum class VMixCompressorType_t : uint8_t {
-                MixBus = 0x0,
-                Smooth = 0x1
             };
             // Alignment: 4
             // Member count: 13
@@ -331,6 +325,13 @@ namespace dota2_dumper {
                 PCM8 = 0x1,
                 MP3 = 0x2,
                 ADPCM = 0x3
+            };
+            // Alignment: 1
+            // Member count: 3
+            enum class VMixCompressorMode_t : uint8_t {
+                Standard = 0x0,
+                SmoothSingle = 0x1,
+                SmoothDual = 0x2
             };
             // Alignment: 1
             // Member count: 9
@@ -723,15 +724,13 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_desc = 0x28; // VMixBoxverbDesc_t
             }
             // Parent: CVMixBaseProcessorDesc
-            // Field count: 4
+            // Field count: 2
             //
             // Metadata:
             // MGetKV3ClassDefaults
             namespace CVMixDynamicsCompressorProcessorDesc {
                 constexpr std::ptrdiff_t m_desc = 0x28; // VMixDynamicsCompressorDesc_t
-                constexpr std::ptrdiff_t m_outParamLevel = 0x50; // CVMixParameterFloat
-                constexpr std::ptrdiff_t m_outParamdBLevel = 0x54; // CVMixParameterFloat
-                constexpr std::ptrdiff_t m_outParamReduction = 0x58; // CVMixParameterFloat
+                constexpr std::ptrdiff_t m_outParamReduction = 0x60; // CVMixParameterFloat
             }
             // Parent: None
             // Field count: 2
@@ -1410,6 +1409,25 @@ namespace dota2_dumper {
             namespace CVoiceContainerLoopTriggerWithRandomPanner {
                 constexpr std::ptrdiff_t m_randomPannerControls = 0xA8; // CRandomPannerControls
             }
+            // Parent: CVoiceContainerDefault
+            // Field count: 1
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            // MPropertyFriendlyName
+            // MPropertyDescription
+            namespace CVoiceContainerWithMarkers {
+                constexpr std::ptrdiff_t m_Markers = 0x78; // CUtlLeanVector<CVSoundMarker>
+            }
+            // Parent: None
+            // Field count: 2
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace CVSoundMarker {
+                constexpr std::ptrdiff_t m_name = 0x0; // CUtlString
+                constexpr std::ptrdiff_t m_nSampleOffset = 0x8; // int32
+            }
             // Parent: CVoiceContainerBase
             // Field count: 0
             //
@@ -1695,7 +1713,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_paramPan = 0x30; // CVMixParameterFloat
             }
             // Parent: None
-            // Field count: 12
+            // Field count: 17
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -1709,9 +1727,14 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_flRMSTimeMS = 0x18; // float32
                 constexpr std::ptrdiff_t m_flWetMix = 0x1C; // float32
                 constexpr std::ptrdiff_t m_flSCHighPassFreq = 0x20; // float32
-                constexpr std::ptrdiff_t m_nCompressorType = 0x24; // VMixCompressorType_t
-                constexpr std::ptrdiff_t m_bPeakMode = 0x25; // bool
-                constexpr std::ptrdiff_t m_bAutoMakeupGain = 0x26; // bool
+                constexpr std::ptrdiff_t m_nCompressorMode = 0x24; // VMixCompressorMode_t
+                constexpr std::ptrdiff_t m_flAttackTime2Scale = 0x28; // float32
+                constexpr std::ptrdiff_t m_flReleaseTime2Scale = 0x2C; // float32
+                constexpr std::ptrdiff_t m_fldbRange = 0x30; // float32
+                constexpr std::ptrdiff_t m_bPeakMode = 0x34; // bool
+                constexpr std::ptrdiff_t m_bLogDomain = 0x35; // bool
+                constexpr std::ptrdiff_t m_bSoftMaxMakeup = 0x36; // bool
+                constexpr std::ptrdiff_t m_bAutoMakeupGain = 0x37; // bool
             }
             // Parent: None
             // Field count: 1
@@ -2221,6 +2244,31 @@ namespace dota2_dumper {
             // MGetKV3ClassDefaults
             namespace CVMixAutoFilterProcessorDesc {
                 constexpr std::ptrdiff_t m_desc = 0x28; // VMixAutoFilterDesc_t
+            }
+            // Parent: CVoiceContainerAsyncGenerator
+            // Field count: 17
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            // MPropertyFriendlyName
+            namespace CVoiceContainerDiffuseGranulator {
+                constexpr std::ptrdiff_t m_sourceAudio = 0x88; // CStrongHandle<InfoForResourceTypeCVoiceContainerBase>
+                constexpr std::ptrdiff_t m_flMaxSourceLength = 0x90; // float32
+                constexpr std::ptrdiff_t m_flDensity = 0x94; // float32
+                constexpr std::ptrdiff_t m_flGrainMs = 0x98; // float32
+                constexpr std::ptrdiff_t m_flGrainVar = 0x9C; // float32
+                constexpr std::ptrdiff_t m_flJitter = 0xA0; // float32
+                constexpr std::ptrdiff_t m_flPosition = 0xA4; // float32
+                constexpr std::ptrdiff_t m_flScatter = 0xA8; // float32
+                constexpr std::ptrdiff_t m_flScan = 0xAC; // float32
+                constexpr std::ptrdiff_t m_flPitch = 0xB0; // float32
+                constexpr std::ptrdiff_t m_flPitchSpread = 0xB4; // float32
+                constexpr std::ptrdiff_t m_flReverse = 0xB8; // float32
+                constexpr std::ptrdiff_t m_flShape = 0xBC; // float32
+                constexpr std::ptrdiff_t m_flShapeSpread = 0xC0; // float32
+                constexpr std::ptrdiff_t m_flPan = 0xC4; // float32
+                constexpr std::ptrdiff_t m_flSpread = 0xC8; // float32
+                constexpr std::ptrdiff_t m_flOutputGain = 0xCC; // float32
             }
             // Parent: None
             // Field count: 0

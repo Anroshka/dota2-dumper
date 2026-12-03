@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -1283,7 +1283,7 @@ pub mod dota2_dumper {
                 pub const m_Value: usize = 0x0; // int32
             }
             // Parent: None
-            // Field count: 9
+            // Field count: 10
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -1297,6 +1297,7 @@ pub mod dota2_dumper {
                 pub const flLastReferenced: usize = 0x48; // float32
                 pub const bWasAnObservableComputation: usize = 0x4C; // bool
                 pub const bOverflowedInstructionHistoryLimit: usize = 0x4D; // bool
+                pub const bCausedHighLoadNode: usize = 0x4E; // bool
             }
             // Parent: None
             // Field count: 1
@@ -1378,7 +1379,7 @@ pub mod dota2_dumper {
                 pub const m_Value: usize = 0x0; // int32
             }
             // Parent: None
-            // Field count: 6
+            // Field count: 7
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -1388,7 +1389,8 @@ pub mod dota2_dumper {
                 pub const m_mapCellDesc: usize = 0x10; // CUtlOrderedMap<PulseDocNodeID_t,PulseGraphExecutionHistoryNodeDesc_t*>
                 pub const m_mapCursorDesc: usize = 0x38; // CUtlOrderedMap<PulseCursorID_t,PulseGraphExecutionHistoryCursorDesc_t*>
                 pub const m_mapNodeToNewCursorCount: usize = 0x60; // CUtlOrderedMap<PulseDocNodeID_t,CUtlVector<int32>>
-                pub const m_nCulledCursorCount: usize = 0xA0; // int32
+                pub const m_vecHighCursorLoadNodes: usize = 0x88; // CUtlVector<PulseDocNodeID_t>
+                pub const m_nCulledCursorCount: usize = 0xB8; // int32
             }
             // Parent: None
             // Field count: 9

@@ -1,10 +1,10 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
         // Module: soundsystem.dll
-        // Class count: 160
+        // Class count: 163
         // Enum count: 36
         pub const soundsystem_dll = struct {
             // Alignment: 1
@@ -102,12 +102,6 @@ pub const dota2_dumper = struct {
                 LFO_SHAPE_TRI = 0x2,
                 LFO_SHAPE_SAW = 0x3,
                 LFO_SHAPE_NOISE = 0x4
-            };
-            // Alignment: 1
-            // Member count: 2
-            pub const VMixCompressorType_t = enum(u8) {
-                MixBus = 0x0,
-                Smooth = 0x1
             };
             // Alignment: 4
             // Member count: 13
@@ -322,6 +316,13 @@ pub const dota2_dumper = struct {
                 PCM8 = 0x1,
                 MP3 = 0x2,
                 ADPCM = 0x3
+            };
+            // Alignment: 1
+            // Member count: 3
+            pub const VMixCompressorMode_t = enum(u8) {
+                Standard = 0x0,
+                SmoothSingle = 0x1,
+                SmoothDual = 0x2
             };
             // Alignment: 1
             // Member count: 9
@@ -713,15 +714,13 @@ pub const dota2_dumper = struct {
                 pub const m_desc: usize = 0x28; // VMixBoxverbDesc_t
             };
             // Parent: CVMixBaseProcessorDesc
-            // Field count: 4
+            // Field count: 2
             //
             // Metadata:
             // MGetKV3ClassDefaults
             pub const CVMixDynamicsCompressorProcessorDesc = struct {
                 pub const m_desc: usize = 0x28; // VMixDynamicsCompressorDesc_t
-                pub const m_outParamLevel: usize = 0x50; // CVMixParameterFloat
-                pub const m_outParamdBLevel: usize = 0x54; // CVMixParameterFloat
-                pub const m_outParamReduction: usize = 0x58; // CVMixParameterFloat
+                pub const m_outParamReduction: usize = 0x60; // CVMixParameterFloat
             };
             // Parent: None
             // Field count: 2
@@ -1400,6 +1399,25 @@ pub const dota2_dumper = struct {
             pub const CVoiceContainerLoopTriggerWithRandomPanner = struct {
                 pub const m_randomPannerControls: usize = 0xA8; // CRandomPannerControls
             };
+            // Parent: CVoiceContainerDefault
+            // Field count: 1
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            // MPropertyFriendlyName
+            // MPropertyDescription
+            pub const CVoiceContainerWithMarkers = struct {
+                pub const m_Markers: usize = 0x78; // CUtlLeanVector<CVSoundMarker>
+            };
+            // Parent: None
+            // Field count: 2
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub const CVSoundMarker = struct {
+                pub const m_name: usize = 0x0; // CUtlString
+                pub const m_nSampleOffset: usize = 0x8; // int32
+            };
             // Parent: CVoiceContainerBase
             // Field count: 0
             //
@@ -1685,7 +1703,7 @@ pub const dota2_dumper = struct {
                 pub const m_paramPan: usize = 0x30; // CVMixParameterFloat
             };
             // Parent: None
-            // Field count: 12
+            // Field count: 17
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -1699,9 +1717,14 @@ pub const dota2_dumper = struct {
                 pub const m_flRMSTimeMS: usize = 0x18; // float32
                 pub const m_flWetMix: usize = 0x1C; // float32
                 pub const m_flSCHighPassFreq: usize = 0x20; // float32
-                pub const m_nCompressorType: usize = 0x24; // VMixCompressorType_t
-                pub const m_bPeakMode: usize = 0x25; // bool
-                pub const m_bAutoMakeupGain: usize = 0x26; // bool
+                pub const m_nCompressorMode: usize = 0x24; // VMixCompressorMode_t
+                pub const m_flAttackTime2Scale: usize = 0x28; // float32
+                pub const m_flReleaseTime2Scale: usize = 0x2C; // float32
+                pub const m_fldbRange: usize = 0x30; // float32
+                pub const m_bPeakMode: usize = 0x34; // bool
+                pub const m_bLogDomain: usize = 0x35; // bool
+                pub const m_bSoftMaxMakeup: usize = 0x36; // bool
+                pub const m_bAutoMakeupGain: usize = 0x37; // bool
             };
             // Parent: None
             // Field count: 1
@@ -2211,6 +2234,31 @@ pub const dota2_dumper = struct {
             // MGetKV3ClassDefaults
             pub const CVMixAutoFilterProcessorDesc = struct {
                 pub const m_desc: usize = 0x28; // VMixAutoFilterDesc_t
+            };
+            // Parent: CVoiceContainerAsyncGenerator
+            // Field count: 17
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            // MPropertyFriendlyName
+            pub const CVoiceContainerDiffuseGranulator = struct {
+                pub const m_sourceAudio: usize = 0x88; // CStrongHandle<InfoForResourceTypeCVoiceContainerBase>
+                pub const m_flMaxSourceLength: usize = 0x90; // float32
+                pub const m_flDensity: usize = 0x94; // float32
+                pub const m_flGrainMs: usize = 0x98; // float32
+                pub const m_flGrainVar: usize = 0x9C; // float32
+                pub const m_flJitter: usize = 0xA0; // float32
+                pub const m_flPosition: usize = 0xA4; // float32
+                pub const m_flScatter: usize = 0xA8; // float32
+                pub const m_flScan: usize = 0xAC; // float32
+                pub const m_flPitch: usize = 0xB0; // float32
+                pub const m_flPitchSpread: usize = 0xB4; // float32
+                pub const m_flReverse: usize = 0xB8; // float32
+                pub const m_flShape: usize = 0xBC; // float32
+                pub const m_flShapeSpread: usize = 0xC0; // float32
+                pub const m_flPan: usize = 0xC4; // float32
+                pub const m_flSpread: usize = 0xC8; // float32
+                pub const m_flOutputGain: usize = 0xCC; // float32
             };
             // Parent: None
             // Field count: 0

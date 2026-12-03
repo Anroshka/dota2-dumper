@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
@@ -397,12 +397,6 @@ pub const dota2_dumper = struct {
             };
             // Alignment: 4
             // Member count: 2
-            pub const ParticleMassMode_t = enum(u32) {
-                PARTICLE_MASSMODE_RADIUS_CUBED = 0x0,
-                PARTICLE_MASSMODE_RADIUS_SQUARED = 0x2
-            };
-            // Alignment: 4
-            // Member count: 2
             pub const ParticleHitboxBiasType_t = enum(u32) {
                 PARTICLE_HITBOX_BIAS_ENTITY = 0x0,
                 PARTICLE_HITBOX_BIAS_HITBOX = 0x1
@@ -620,6 +614,12 @@ pub const dota2_dumper = struct {
                 PARTICLE_MULTISEGMENT_SPECIAL_DECIMAL = 0x0,
                 PARTICLE_MULTISEGMENT_SPECIAL_COLON = 0x1,
                 PARTICLE_MULTISEGMENT_SPECIAL_DEGREES = 0x2
+            };
+            // Alignment: 4
+            // Member count: 2
+            pub const BeamNoisePathPosition_t = enum(u32) {
+                BEAM_NOISE_PATH_POSITION_PARTICLE_ORDER = 0x0,
+                BEAM_NOISE_PATH_POSITION_CLOSEST_POINT = 0x1
             };
             // Alignment: 4
             // Member count: 5
@@ -1553,7 +1553,7 @@ pub const dota2_dumper = struct {
                 pub const m_vecAnchorVector: usize = 0x7C0; // CPerParticleVecInput
             };
             // Parent: CBaseRendererSource2
-            // Field count: 33
+            // Field count: 35
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -1566,31 +1566,33 @@ pub const dota2_dumper = struct {
                 pub const m_flStartFadeDot: usize = 0x2EE4; // float32
                 pub const m_flEndFadeDot: usize = 0x2EE8; // float32
                 pub const m_flSubPixelAAScale: usize = 0x2EF0; // CParticleCollectionRendererFloatInput
-                pub const m_flRadiusTaper: usize = 0x3068; // float32
-                pub const m_nMinTesselation: usize = 0x306C; // int32
-                pub const m_nMaxTesselation: usize = 0x3070; // int32
-                pub const m_flTessScale: usize = 0x3074; // float32
-                pub const m_flTextureVWorldSize: usize = 0x3078; // CParticleCollectionRendererFloatInput
-                pub const m_flTextureVScrollRate: usize = 0x31F0; // CParticleCollectionRendererFloatInput
-                pub const m_flTextureVOffset: usize = 0x3368; // CParticleCollectionRendererFloatInput
-                pub const m_nTextureVParamsCP: usize = 0x34E0; // int32
-                pub const m_bClampV: usize = 0x34E4; // bool
-                pub const m_nScaleCP1: usize = 0x34E8; // int32
-                pub const m_nScaleCP2: usize = 0x34EC; // int32
-                pub const m_flScaleVSizeByControlPointDistance: usize = 0x34F0; // float32
-                pub const m_flScaleVScrollByControlPointDistance: usize = 0x34F4; // float32
-                pub const m_flScaleVOffsetByControlPointDistance: usize = 0x34F8; // float32
-                pub const m_bUseScalarForTextureCoordinate: usize = 0x34FD; // bool
-                pub const m_nScalarFieldForTextureCoordinate: usize = 0x3500; // ParticleAttributeIndex_t
-                pub const m_flScalarAttributeTextureCoordScale: usize = 0x3504; // float32
-                pub const m_bReverseOrder: usize = 0x3508; // bool
-                pub const m_bClosedLoop: usize = 0x3509; // bool
-                pub const m_nSplitField: usize = 0x350C; // ParticleAttributeIndex_t
-                pub const m_bSortBySegmentID: usize = 0x3510; // bool
-                pub const m_nOrientationType: usize = 0x3514; // ParticleOrientationChoiceList_t
-                pub const m_nVectorFieldForOrientation: usize = 0x3518; // ParticleAttributeIndex_t
-                pub const m_bDrawAsOpaque: usize = 0x351C; // bool
-                pub const m_bGenerateNormals: usize = 0x351D; // bool
+                pub const m_nCameraUpOffsetField: usize = 0x3068; // ParticleAttributeIndex_t
+                pub const m_nCameraRightOffsetField: usize = 0x306C; // ParticleAttributeIndex_t
+                pub const m_flRadiusTaper: usize = 0x3070; // float32
+                pub const m_nMinTesselation: usize = 0x3074; // int32
+                pub const m_nMaxTesselation: usize = 0x3078; // int32
+                pub const m_flTessScale: usize = 0x307C; // float32
+                pub const m_flTextureVWorldSize: usize = 0x3080; // CParticleCollectionRendererFloatInput
+                pub const m_flTextureVScrollRate: usize = 0x31F8; // CParticleCollectionRendererFloatInput
+                pub const m_flTextureVOffset: usize = 0x3370; // CParticleCollectionRendererFloatInput
+                pub const m_nTextureVParamsCP: usize = 0x34E8; // int32
+                pub const m_bClampV: usize = 0x34EC; // bool
+                pub const m_nScaleCP1: usize = 0x34F0; // int32
+                pub const m_nScaleCP2: usize = 0x34F4; // int32
+                pub const m_flScaleVSizeByControlPointDistance: usize = 0x34F8; // float32
+                pub const m_flScaleVScrollByControlPointDistance: usize = 0x34FC; // float32
+                pub const m_flScaleVOffsetByControlPointDistance: usize = 0x3500; // float32
+                pub const m_bUseScalarForTextureCoordinate: usize = 0x3505; // bool
+                pub const m_nScalarFieldForTextureCoordinate: usize = 0x3508; // ParticleAttributeIndex_t
+                pub const m_flScalarAttributeTextureCoordScale: usize = 0x350C; // float32
+                pub const m_bReverseOrder: usize = 0x3510; // bool
+                pub const m_bClosedLoop: usize = 0x3511; // bool
+                pub const m_nSplitField: usize = 0x3514; // ParticleAttributeIndex_t
+                pub const m_bSortBySegmentID: usize = 0x3518; // bool
+                pub const m_nOrientationType: usize = 0x351C; // ParticleOrientationChoiceList_t
+                pub const m_nVectorFieldForOrientation: usize = 0x3520; // ParticleAttributeIndex_t
+                pub const m_bDrawAsOpaque: usize = 0x3524; // bool
+                pub const m_bGenerateNormals: usize = 0x3525; // bool
             };
             // Parent: CParticleFunctionInitializer
             // Field count: 19
@@ -2355,7 +2357,7 @@ pub const dota2_dumper = struct {
                 pub const m_bTrailBias: usize = 0x944; // bool
             };
             // Parent: CParticleFunctionInitializer
-            // Field count: 24
+            // Field count: 30
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -2384,6 +2386,12 @@ pub const dota2_dumper = struct {
                 pub const m_flSFXAnimationTimeOffset: usize = 0x238; // float32
                 pub const m_flSFXSUseModelUVs: usize = 0x23C; // float32
                 pub const m_flSFXEnvMapAmount: usize = 0x240; // float32
+                pub const m_flSFXDetailFresnelAmount: usize = 0x244; // float32
+                pub const m_flSFXDetailFresnelExponent: usize = 0x248; // float32
+                pub const m_flSFXDetailFresnelBias: usize = 0x24C; // float32
+                pub const m_flSFXDetailFresnelScale: usize = 0x250; // float32
+                pub const m_flSFXDetailFadeStart: usize = 0x254; // float32
+                pub const m_flSFXDetailFadeDistance: usize = 0x258; // float32
             };
             // Parent: CParticleFunctionOperator
             // Field count: 5
@@ -2407,7 +2415,7 @@ pub const dota2_dumper = struct {
                 pub const m_nOutputField: usize = 0x358; // ParticleAttributeIndex_t
             };
             // Parent: CParticleFunctionOperator
-            // Field count: 5
+            // Field count: 3
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -2415,9 +2423,7 @@ pub const dota2_dumper = struct {
             pub const C_OP_BasicMovement = struct {
                 pub const m_Gravity: usize = 0x1E0; // CParticleCollectionVecInput
                 pub const m_fDrag: usize = 0x8B8; // CParticleCollectionFloatInput
-                pub const m_massControls: usize = 0xA30; // CParticleMassCalculationParameters
-                pub const m_nMaxConstraintPasses: usize = 0xEA0; // int32
-                pub const m_bUseNewCode: usize = 0xEA4; // bool
+                pub const m_nMaxConstraintPasses: usize = 0xA30; // int32
             };
             // Parent: CParticleFunctionInitializer
             // Field count: 6
@@ -3603,7 +3609,7 @@ pub const dota2_dumper = struct {
                 pub const m_flPositionDampingConstant: usize = 0x1F4; // float32
             };
             // Parent: CParticleFunctionInitializer
-            // Field count: 6
+            // Field count: 5
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -3613,7 +3619,6 @@ pub const dota2_dumper = struct {
                 pub const m_nControlPointNumber: usize = 0xF98; // int32
                 pub const m_bLocalSpace: usize = 0xF9C; // bool
                 pub const m_randomnessParameters: usize = 0xFA0; // CRandomNumberGeneratorParameters
-                pub const m_bUseNewCode: usize = 0xFA8; // bool
             };
             // Parent: CParticleFunctionPreEmission
             // Field count: 2
@@ -3868,14 +3873,16 @@ pub const dota2_dumper = struct {
                 pub const m_bEaseOut: usize = 0x214; // bool
             };
             // Parent: CParticleFunctionInitializer
-            // Field count: 3
+            // Field count: 4
             //
             // Metadata:
             // MGetKV3ClassDefaults
+            // MGPUParticleFunction
             pub const C_INIT_DistanceCull = struct {
                 pub const m_nControlPoint: usize = 0x1E8; // int32
                 pub const m_flDistance: usize = 0x1F0; // CParticleCollectionFloatInput
                 pub const m_bCullInside: usize = 0x368; // bool
+                pub const m_nControlPoint2: usize = 0x36C; // int32
             };
             // Parent: CParticleFunctionConstraint
             // Field count: 2
@@ -3987,7 +3994,7 @@ pub const dota2_dumper = struct {
                 pub const m_nSetMethod: usize = 0x1F8; // ParticleSetMethod_t
             };
             // Parent: None
-            // Field count: 18
+            // Field count: 19
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -4010,6 +4017,7 @@ pub const dota2_dumper = struct {
                 pub const m_bSequenceNameIsAnimClipPath: usize = 0x55; // bool
                 pub const m_vecPreviewGravity: usize = 0x58; // Vector
                 pub const m_vecPreviewWind: usize = 0x64; // Vector
+                pub const m_bIsGroundplaneWater: usize = 0x70; // bool
             };
             // Parent: CParticleFunctionForce
             // Field count: 3
@@ -5125,17 +5133,6 @@ pub const dota2_dumper = struct {
                 pub const m_flSaturationAdjust: usize = 0x358; // CPerParticleFloatInput
                 pub const m_flLightnessAdjust: usize = 0x4D0; // CPerParticleFloatInput
             };
-            // Parent: None
-            // Field count: 4
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            pub const CParticleMassCalculationParameters = struct {
-                pub const m_nMassMode: usize = 0x0; // ParticleMassMode_t
-                pub const m_flRadius: usize = 0x8; // CPerParticleFloatInput
-                pub const m_flNominalRadius: usize = 0x180; // CPerParticleFloatInput
-                pub const m_flScale: usize = 0x2F8; // CPerParticleFloatInput
-            };
             // Parent: CParticleFunctionOperator
             // Field count: 8
             //
@@ -6067,7 +6064,7 @@ pub const dota2_dumper = struct {
                 pub const m_flZeroPercentFalloff: usize = 0x14E8; // CParticleCollectionFloatInput
                 pub const m_bRenderDiffuse: usize = 0x1660; // bool
                 pub const m_bRenderSpecular: usize = 0x1661; // bool
-                pub const m_lightCookie: usize = 0x1668; // CUtlString
+                pub const m_hLightCookie: usize = 0x1668; // CStrongHandle<InfoForResourceTypeCTextureBase>
                 pub const m_nPriority: usize = 0x1670; // int32
                 pub const m_nFogLightingMode: usize = 0x1674; // ParticleLightFogLightingMode_t
                 pub const m_flFogContribution: usize = 0x1678; // CParticleCollectionRendererFloatInput
@@ -6921,7 +6918,7 @@ pub const dota2_dumper = struct {
                 pub const m_bIgnoreDelta: usize = 0x1F8; // bool
             };
             // Parent: CParticleFunctionRenderer
-            // Field count: 58
+            // Field count: 59
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -6933,9 +6930,10 @@ pub const dota2_dumper = struct {
                 pub const m_ModelList: usize = 0x230; // CUtlVector<ModelReference_t>
                 pub const m_nBodyGroupField: usize = 0x248; // ParticleAttributeIndex_t
                 pub const m_nSubModelField: usize = 0x24C; // ParticleAttributeIndex_t
-                pub const m_bIgnoreNormal: usize = 0x250; // bool
-                pub const m_bOrientZ: usize = 0x251; // bool
-                pub const m_bCenterOffset: usize = 0x252; // bool
+                pub const m_nNormalField: usize = 0x250; // ParticleAttributeIndex_t
+                pub const m_bIgnoreNormal: usize = 0x254; // bool
+                pub const m_bOrientZ: usize = 0x255; // bool
+                pub const m_bCenterOffset: usize = 0x256; // bool
                 pub const m_vecLocalOffset: usize = 0x258; // CPerParticleVecInput
                 pub const m_vecLocalRotation: usize = 0x930; // CPerParticleVecInput
                 pub const m_bIgnoreRadius: usize = 0x1008; // bool
@@ -7129,6 +7127,23 @@ pub const dota2_dumper = struct {
                 pub const m_vecOffset: usize = 0x20; // Vector
                 pub const m_angOffset: usize = 0x2C; // QAngle
                 pub const m_entityName: usize = 0x38; // CUtlString
+            };
+            // Parent: CParticleFunctionOperator
+            // Field count: 10
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub const C_OP_BeamNoise = struct {
+                pub const m_PathParams: usize = 0x1E0; // CPathParameters
+                pub const m_nPathPosition: usize = 0x220; // BeamNoisePathPosition_t
+                pub const m_nFieldOutputUp: usize = 0x224; // ParticleAttributeIndex_t
+                pub const m_nFieldOutputRight: usize = 0x228; // ParticleAttributeIndex_t
+                pub const m_bSineNoise: usize = 0x22C; // bool
+                pub const m_flAmplitude: usize = 0x230; // CParticleCollectionFloatInput
+                pub const m_flRebuildInterval: usize = 0x3A8; // CParticleCollectionFloatInput
+                pub const m_flPhaseRate: usize = 0x520; // CParticleCollectionFloatInput
+                pub const m_nCPRenderCount: usize = 0x698; // int32
+                pub const m_nCPField: usize = 0x69C; // int32
             };
             // Parent: CParticleFunctionForce
             // Field count: 3

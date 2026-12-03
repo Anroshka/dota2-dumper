@@ -2948,28 +2948,6 @@
         ],
         "parent": null
       },
-      "CMoodVData": {
-        "fields": {
-          "m_animationLayers": 232,
-          "m_nMoodType": 224,
-          "m_sModelName": 0
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          },
-          {
-            "name": "MVDataRoot",
-            "type": "Unknown"
-          },
-          {
-            "name": "MVDataOverlayType",
-            "type": "Unknown"
-          }
-        ],
-        "parent": null
-      },
       "CMorphBundleData": {
         "fields": {
           "m_flULeftSrc": 0,
@@ -4011,6 +3989,22 @@
         ],
         "parent": "CNmFloatValueNode::CDefinition"
       },
+      "CNmDestructiblePartDestroyEvent": {
+        "fields": {
+          "m_flForce": 44,
+          "m_flForceRadius": 48,
+          "m_hitGroup": 32,
+          "m_nDamageLevel": 40,
+          "m_target": 24
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": "CNmEvent"
+      },
       "CNmDurationScaleNode__CDefinition": {
         "fields": {},
         "metadata": [
@@ -4351,8 +4345,10 @@
       "CNmFollowBoneNode__CDefinition": {
         "fields": {
           "m_bone": 24,
+          "m_flBlendTimeSeconds": 44,
           "m_followTargetBone": 32,
-          "m_mode": 42,
+          "m_mode": 48,
+          "m_nBlendTimeNodeIdx": 42,
           "m_nEnabledNodeIdx": 40
         },
         "metadata": [
@@ -4472,20 +4468,19 @@
       },
       "CNmGraphDefinition": {
         "fields": {
-          "m_controlParameterIDs": 80,
-          "m_externalGraphSlots": 176,
-          "m_externalPoseSlots": 200,
-          "m_nRootNodeIdx": 72,
-          "m_nodePaths": 336,
+          "m_controlParameterIDs": 56,
+          "m_externalGraphSlots": 152,
+          "m_externalPoseSlots": 176,
+          "m_internalGraphSlots": 128,
+          "m_nRootNodeIdx": 48,
+          "m_nodePaths": 312,
           "m_pUserData": 40,
-          "m_persistentNodeIndices": 48,
-          "m_referencedGraphSlots": 152,
-          "m_resources": 360,
+          "m_resources": 336,
           "m_skeleton": 8,
           "m_supportedSecondarySkeletons": 16,
           "m_variationID": 0,
-          "m_virtualParameterIDs": 104,
-          "m_virtualParameterNodeIndices": 128
+          "m_virtualParameterIDs": 80,
+          "m_virtualParameterNodeIndices": 104
         },
         "metadata": [
           {
@@ -4521,7 +4516,7 @@
         ],
         "parent": null
       },
-      "CNmGraphDefinition__ReferencedGraphSlot_t": {
+      "CNmGraphDefinition__InternalGraphSlot_t": {
         "fields": {
           "m_dataSlotIdx": 2,
           "m_nNodeIdx": 0
@@ -4883,8 +4878,7 @@
           "m_bIsOffsetRelativeToCharacter": 21,
           "m_bWarpTranslation": 22,
           "m_nClipReferenceNodeIdx": 16,
-          "m_nTargetValueNodeIdx": 18,
-          "m_samplingMode": 24
+          "m_nTargetValueNodeIdx": 18
         },
         "metadata": [
           {
@@ -5010,6 +5004,33 @@
         ],
         "parent": "CNmPoseNode::CDefinition"
       },
+      "CNmPlayResponseEvent": {
+        "fields": {
+          "m_concept": 32,
+          "m_target": 24,
+          "m_vecCriteria": 40
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": "CNmEvent"
+      },
+      "CNmPlayResponseEvent__ResponseCriteria_t": {
+        "fields": {
+          "m_criteria": 0,
+          "m_value": 8
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
       "CNmPoseNode__CDefinition": {
         "fields": {},
         "metadata": [],
@@ -5037,8 +5058,8 @@
       },
       "CNmReferencedGraphNode__CDefinition": {
         "fields": {
-          "m_nFallbackNodeIdx": 18,
-          "m_nReferencedGraphIdx": 16
+          "m_bIsInternalGraphSlot": 18,
+          "m_nFallbackNodeIdx": 16
         },
         "metadata": [
           {
@@ -5557,9 +5578,9 @@
       "CNmTransitionNode__CDefinition": {
         "fields": {
           "m_blendWeightEasing": 42,
-          "m_boneMaskBlendInTimePercentage": 28,
           "m_flDuration": 24,
           "m_flTimeOffset": 32,
+          "m_maskHoldTimePercentage": 28,
           "m_nDurationOverrideNodeIdx": 18,
           "m_nTargetStateNodeIdx": 16,
           "m_rootMotionBlend": 43,
@@ -8980,50 +9001,6 @@
         ],
         "parent": null
       },
-      "MoodAnimationLayer_t": {
-        "fields": {
-          "m_bActiveListening": 8,
-          "m_bActiveTalking": 9,
-          "m_bScaleWithInts": 56,
-          "m_flDurationScale": 48,
-          "m_flEndOffset": 76,
-          "m_flFadeIn": 84,
-          "m_flFadeOut": 88,
-          "m_flIntensity": 40,
-          "m_flNextStart": 60,
-          "m_flStartOffset": 68,
-          "m_layerAnimations": 16,
-          "m_sName": 0
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyArrayElementNameKey",
-            "type": "Unknown"
-          }
-        ],
-        "parent": null
-      },
-      "MoodAnimation_t": {
-        "fields": {
-          "m_flWeight": 8,
-          "m_sName": 0
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyArrayElementNameKey",
-            "type": "Unknown"
-          }
-        ],
-        "parent": null
-      },
       "MotionBlendItem": {
         "fields": {
           "m_flKeyValue": 8,
@@ -10583,6 +10560,7 @@
         "alignment": 1,
         "members": {
           "ClampDuration": 1,
+          "MaskModeIsSnapToTargetPose": 10,
           "MatchSourceTime": 3,
           "MatchSyncEventID": 5,
           "MatchSyncEventIndex": 4,
@@ -10961,14 +10939,6 @@
           "FLAG_PHYSICS": 16,
           "FLAG_PROCEDURAL": 4194304,
           "FLAG_RIGIDLENGTH": 2097152
-        },
-        "type": "uint32"
-      },
-      "MoodType_t": {
-        "alignment": 4,
-        "members": {
-          "eMoodType_Body": 1,
-          "eMoodType_Head": 0
         },
         "type": "uint32"
       },

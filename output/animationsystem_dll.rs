@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -7,7 +7,7 @@ pub mod dota2_dumper {
     pub mod schemas {
         // Module: animationsystem.dll
         // Class count: 677
-        // Enum count: 146
+        // Enum count: 145
         pub mod animationsystem_dll {
             // Alignment: 4
             // Member count: 2
@@ -1468,7 +1468,7 @@ pub mod dota2_dumper {
                 Any = 0x5
             }
             // Alignment: 1
-            // Member count: 10
+            // Member count: 11
             #[repr(u8)]
             pub enum CNmTransitionNode__TransitionOptions_t {
                 None = 0x0,
@@ -1480,7 +1480,8 @@ pub mod dota2_dumper {
                 MatchSyncEventPercentage = 0x6,
                 PreferClosestSyncEventID = 0x7,
                 MatchTimeInSeconds = 0x8,
-                OffsetTimeInSeconds = 0x9
+                OffsetTimeInSeconds = 0x9,
+                MaskModeIsSnapToTargetPose = 0xA
             }
             // Alignment: 1
             // Member count: 5
@@ -1696,13 +1697,6 @@ pub mod dota2_dumper {
             pub enum JumpCorrectionMethod {
                 ScaleMotion = 0x0,
                 AddCorrectionDelta = 0x1
-            }
-            // Alignment: 4
-            // Member count: 2
-            #[repr(u32)]
-            pub enum MoodType_t {
-                eMoodType_Head = 0x0,
-                eMoodType_Body = 0x1
             }
             // Parent: CPulseCell_WaitForCursorsWithTagBase
             // Field count: 2
@@ -2659,6 +2653,27 @@ pub mod dota2_dumper {
                 pub const m_internalOps: usize = 0x40; // CUtlVector<CUtlString>
                 pub const m_decodedAnims: usize = 0x58; // CUtlVector<CUtlString>
             }
+            // Parent: CNmEvent
+            // Field count: 5
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod CNmDestructiblePartDestroyEvent {
+                pub const m_target: usize = 0x18; // CNmEventTargetEntity_t
+                pub const m_hitGroup: usize = 0x20; // CUtlString
+                pub const m_nDamageLevel: usize = 0x28; // int32
+                pub const m_flForce: usize = 0x2C; // float32
+                pub const m_flForceRadius: usize = 0x30; // float32
+            }
+            // Parent: None
+            // Field count: 2
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod CNmGraphDefinition__InternalGraphSlot_t {
+                pub const m_nNodeIdx: usize = 0x0; // int16
+                pub const m_dataSlotIdx: usize = 0x2; // int16
+            }
             // Parent: None
             // Field count: 1
             //
@@ -3072,7 +3087,7 @@ pub mod dota2_dumper {
                 pub const m_timeOffsetOverrideNodeIdx: usize = 0x14; // int16
                 pub const m_startBoneMaskNodeIdx: usize = 0x16; // int16
                 pub const m_flDuration: usize = 0x18; // float32
-                pub const m_boneMaskBlendInTimePercentage: usize = 0x1C; // NmPercent_t
+                pub const m_maskHoldTimePercentage: usize = 0x1C; // NmPercent_t
                 pub const m_flTimeOffset: usize = 0x20; // float32
                 pub const m_transitionOptions: usize = 0x24; // CNmBitFlags
                 pub const m_targetSyncIDNodeIdx: usize = 0x28; // int16
@@ -3202,8 +3217,8 @@ pub mod dota2_dumper {
             // Metadata:
             // MGetKV3ClassDefaults
             pub mod CNmReferencedGraphNode__CDefinition {
-                pub const m_nReferencedGraphIdx: usize = 0x10; // int16
-                pub const m_nFallbackNodeIdx: usize = 0x12; // int16
+                pub const m_nFallbackNodeIdx: usize = 0x10; // int16
+                pub const m_bIsInternalGraphSlot: usize = 0x12; // bool
             }
             // Parent: None
             // Field count: 1
@@ -3275,7 +3290,7 @@ pub mod dota2_dumper {
                 pub const m_bIsTargetInWorldSpace: usize = 0x71; // bool
             }
             // Parent: CNmPassthroughNode__CDefinition
-            // Field count: 4
+            // Field count: 6
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -3283,7 +3298,9 @@ pub mod dota2_dumper {
                 pub const m_bone: usize = 0x18; // CGlobalSymbol
                 pub const m_followTargetBone: usize = 0x20; // CGlobalSymbol
                 pub const m_nEnabledNodeIdx: usize = 0x28; // int16
-                pub const m_mode: usize = 0x2A; // NmFollowBoneMode_t
+                pub const m_nBlendTimeNodeIdx: usize = 0x2A; // int16
+                pub const m_flBlendTimeSeconds: usize = 0x2C; // float32
+                pub const m_mode: usize = 0x30; // NmFollowBoneMode_t
             }
             // Parent: CMotionMetricEvaluator
             // Field count: 0
@@ -3611,7 +3628,7 @@ pub mod dota2_dumper {
                 pub const m_embeddedKeyvalues: usize = 0x148; // CUtlString
             }
             // Parent: None
-            // Field count: 14
+            // Field count: 13
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -3620,16 +3637,15 @@ pub mod dota2_dumper {
                 pub const m_skeleton: usize = 0x8; // CStrongHandle<InfoForResourceTypeCNmSkeleton>
                 pub const m_supportedSecondarySkeletons: usize = 0x10; // CUtlVector<CStrongHandle<InfoForResourceTypeCNmSkeleton>>
                 pub const m_pUserData: usize = 0x28; // CNmGraphVariationUserData*
-                pub const m_persistentNodeIndices: usize = 0x30; // CUtlVector<int16>
-                pub const m_nRootNodeIdx: usize = 0x48; // int16
-                pub const m_controlParameterIDs: usize = 0x50; // CUtlVector<CGlobalSymbol>
-                pub const m_virtualParameterIDs: usize = 0x68; // CUtlVector<CGlobalSymbol>
-                pub const m_virtualParameterNodeIndices: usize = 0x80; // CUtlVector<int16>
-                pub const m_referencedGraphSlots: usize = 0x98; // CUtlVector<CNmGraphDefinition::ReferencedGraphSlot_t>
-                pub const m_externalGraphSlots: usize = 0xB0; // CUtlVector<CNmGraphDefinition::ExternalGraphSlot_t>
-                pub const m_externalPoseSlots: usize = 0xC8; // CUtlVector<CNmGraphDefinition::ExternalPoseSlot_t>
-                pub const m_nodePaths: usize = 0x150; // CUtlVector<CUtlString>
-                pub const m_resources: usize = 0x168; // CUtlVector<CStrongHandleVoid>
+                pub const m_nRootNodeIdx: usize = 0x30; // int16
+                pub const m_controlParameterIDs: usize = 0x38; // CUtlVector<CGlobalSymbol>
+                pub const m_virtualParameterIDs: usize = 0x50; // CUtlVector<CGlobalSymbol>
+                pub const m_virtualParameterNodeIndices: usize = 0x68; // CUtlVector<int16>
+                pub const m_internalGraphSlots: usize = 0x80; // CUtlVector<CNmGraphDefinition::InternalGraphSlot_t>
+                pub const m_externalGraphSlots: usize = 0x98; // CUtlVector<CNmGraphDefinition::ExternalGraphSlot_t>
+                pub const m_externalPoseSlots: usize = 0xB0; // CUtlVector<CNmGraphDefinition::ExternalPoseSlot_t>
+                pub const m_nodePaths: usize = 0x138; // CUtlVector<CUtlString>
+                pub const m_resources: usize = 0x150; // CUtlVector<CStrongHandleVoid>
             }
             // Parent: CNmPoseNode__CDefinition
             // Field count: 2
@@ -5458,16 +5474,6 @@ pub mod dota2_dumper {
             pub mod CNmConstVectorNode__CDefinition {
                 pub const m_value: usize = 0x10; // Vector
             }
-            // Parent: None
-            // Field count: 2
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MPropertyArrayElementNameKey
-            pub mod MoodAnimation_t {
-                pub const m_sName: usize = 0x0; // CModelAnimNameWithDeltas
-                pub const m_flWeight: usize = 0x8; // float32
-            }
             // Parent: CAnimComponentUpdater
             // Field count: 1
             //
@@ -5986,26 +5992,6 @@ pub mod dota2_dumper {
                 pub const m_inputValue: usize = 0x0; // Vector
                 pub const m_outputWeightList: usize = 0x10; // CUtlVector<float32>
             }
-            // Parent: None
-            // Field count: 12
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MPropertyArrayElementNameKey
-            pub mod MoodAnimationLayer_t {
-                pub const m_sName: usize = 0x0; // CUtlString
-                pub const m_bActiveListening: usize = 0x8; // bool
-                pub const m_bActiveTalking: usize = 0x9; // bool
-                pub const m_layerAnimations: usize = 0x10; // CUtlVector<MoodAnimation_t>
-                pub const m_flIntensity: usize = 0x28; // CRangeFloat
-                pub const m_flDurationScale: usize = 0x30; // CRangeFloat
-                pub const m_bScaleWithInts: usize = 0x38; // bool
-                pub const m_flNextStart: usize = 0x3C; // CRangeFloat
-                pub const m_flStartOffset: usize = 0x44; // CRangeFloat
-                pub const m_flEndOffset: usize = 0x4C; // CRangeFloat
-                pub const m_flFadeIn: usize = 0x54; // float32
-                pub const m_flFadeOut: usize = 0x58; // float32
-            }
             // Parent: CUnaryUpdateNode
             // Field count: 1
             //
@@ -6063,6 +6049,16 @@ pub mod dota2_dumper {
             pub mod CNmTransitionEvent {
                 pub const m_rule: usize = 0x18; // NmTransitionRule_t
                 pub const m_ID: usize = 0x20; // CGlobalSymbol
+            }
+            // Parent: CNmEvent
+            // Field count: 3
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod CNmPlayResponseEvent {
+                pub const m_target: usize = 0x18; // CNmEventTargetEntity_t
+                pub const m_concept: usize = 0x20; // CUtlString
+                pub const m_vecCriteria: usize = 0x28; // CUtlVector<CNmPlayResponseEvent::ResponseCriteria_t>
             }
             // Parent: CNmEvent
             // Field count: 2
@@ -8373,7 +8369,7 @@ pub mod dota2_dumper {
             pub mod CNmZeroPoseNode__CDefinition {
             }
             // Parent: CNmPoseNode__CDefinition
-            // Field count: 7
+            // Field count: 6
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -8384,7 +8380,6 @@ pub mod dota2_dumper {
                 pub const m_bIsOffsetRelativeToCharacter: usize = 0x15; // bool
                 pub const m_bWarpTranslation: usize = 0x16; // bool
                 pub const m_alignmentMode: usize = 0x17; // CNmOrientationWarpNode::AlignmentMode_t
-                pub const m_samplingMode: usize = 0x18; // CNmRootMotionData::SamplingMode_t
             }
             // Parent: None
             // Field count: 1
@@ -8454,15 +8449,6 @@ pub mod dota2_dumper {
                 pub const m_duration: usize = 0xA4; // float32
                 pub const m_bLoop: usize = 0xA8; // bool
                 pub const m_bLockBlendOnReset: usize = 0xA9; // bool
-            }
-            // Parent: None
-            // Field count: 2
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            pub mod CNmGraphDefinition__ReferencedGraphSlot_t {
-                pub const m_nNodeIdx: usize = 0x0; // int16
-                pub const m_dataSlotIdx: usize = 0x2; // int16
             }
             // Parent: None
             // Field count: 5
@@ -9014,16 +9000,13 @@ pub mod dota2_dumper {
                 pub const m_bPreventUndershoot: usize = 0x7E; // bool
             }
             // Parent: None
-            // Field count: 3
+            // Field count: 2
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            // MVDataRoot
-            // MVDataOverlayType
-            pub mod CMoodVData {
-                pub const m_sModelName: usize = 0x0; // CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
-                pub const m_nMoodType: usize = 0xE0; // MoodType_t
-                pub const m_animationLayers: usize = 0xE8; // CUtlVector<MoodAnimationLayer_t>
+            pub mod CNmPlayResponseEvent__ResponseCriteria_t {
+                pub const m_criteria: usize = 0x0; // CUtlString
+                pub const m_value: usize = 0x8; // CUtlString
             }
             // Parent: CModelConfigElement
             // Field count: 15

@@ -1,35 +1,35 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 namespace Dota2Dumper.Offsets {
     // Module: client.dll
     public static class ClientDll {
-        public const nint dwEntityList = 0x6776D60;
-        public const nint dwGameEntitySystem = 0x6776D60;
+        public const nint dwEntityList = 0x71709E0;
+        public const nint dwGameEntitySystem = 0x71709E0;
         public const nint dwGameEntitySystem_entityCount = 0x20C0;
-        public const nint dwGameRules = 0x63E41A0;
-        public const nint dwGlobalVars = 0x5CC3598;
-        public const nint dwViewRender = 0x63EB798;
+        public const nint dwGameRules = 0x6DD8330;
+        public const nint dwGlobalVars = 0x6595140;
+        public const nint dwViewRender = 0x6DDF1B8;
     }
     // Module: engine2.dll
     public static class Engine2Dll {
-        public const nint dwNetworkGameClient = 0x90F490;
-        public const nint dwNetworkGameClient_clientTickCount = 0x398;
-        public const nint dwNetworkGameClient_deltaTick = 0x24C;
-        public const nint dwNetworkGameClient_isBackgroundMap = 0x2C143F;
+        public const nint dwNetworkGameClient = 0x91A400;
+        public const nint dwNetworkGameClient_clientTickCount = 0x3A0;
+        public const nint dwNetworkGameClient_deltaTick = 0x254;
+        public const nint dwNetworkGameClient_isBackgroundMap = 0x2C1447;
         public const nint dwNetworkGameClient_localPlayer = 0xF8;
         public const nint dwNetworkGameClient_maxClients = 0x240;
-        public const nint dwNetworkGameClient_serverTickCount = 0x24C;
-        public const nint dwNetworkGameClient_signOnState = 0x230;
-        public const nint dwWindowHeight = 0x913BBC;
-        public const nint dwWindowWidth = 0x913BB8;
+        public const nint dwNetworkGameClient_serverTickCount = 0x254;
+        public const nint dwNetworkGameClient_signOnState = 0x238;
+        public const nint dwWindowHeight = 0x91EBA4;
+        public const nint dwWindowWidth = 0x91EBA0;
     }
     // Module: inputsystem.dll
     public static class InputsystemDll {
-        public const nint dwInputSystem = 0x46D40;
+        public const nint dwInputSystem = 0x46D50;
     }
     // Module: soundsystem.dll
     public static class SoundsystemDll {
-        public const nint dwSoundSystem = 0x646CD0;
+        public const nint dwSoundSystem = 0x6632E0;
     }
 }

@@ -263,21 +263,6 @@
         ],
         "parent": "CParticleFunction"
       },
-      "CParticleMassCalculationParameters": {
-        "fields": {
-          "m_flNominalRadius": 384,
-          "m_flRadius": 8,
-          "m_flScale": 760,
-          "m_nMassMode": 0
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          }
-        ],
-        "parent": null
-      },
       "CParticleSystemDefinition": {
         "fields": {
           "m_BoundingBoxMax": 624,
@@ -1623,7 +1608,6 @@
       "C_INIT_CreateWithinBox": {
         "fields": {
           "m_bLocalSpace": 3996,
-          "m_bUseNewCode": 4008,
           "m_nControlPointNumber": 3992,
           "m_randomnessParameters": 4000,
           "m_vecMax": 2240,
@@ -1734,11 +1718,16 @@
         "fields": {
           "m_bCullInside": 872,
           "m_flDistance": 496,
-          "m_nControlPoint": 488
+          "m_nControlPoint": 488,
+          "m_nControlPoint2": 876
         },
         "metadata": [
           {
             "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MGPUParticleFunction",
             "type": "Unknown"
           }
         ],
@@ -3178,6 +3167,12 @@
           "m_flSFXAnimationTimeOffset": 568,
           "m_flSFXAnimationTimePerFrame": 564,
           "m_flSFXColorWarpAmount": 488,
+          "m_flSFXDetailFadeDistance": 600,
+          "m_flSFXDetailFadeStart": 596,
+          "m_flSFXDetailFresnelAmount": 580,
+          "m_flSFXDetailFresnelBias": 588,
+          "m_flSFXDetailFresnelExponent": 584,
+          "m_flSFXDetailFresnelScale": 592,
           "m_flSFXEnvMapAmount": 576,
           "m_flSFXMetalnessAmount": 496,
           "m_flSFXNormalAmount": 492,
@@ -3335,10 +3330,8 @@
       "C_OP_BasicMovement": {
         "fields": {
           "m_Gravity": 480,
-          "m_bUseNewCode": 3748,
           "m_fDrag": 2232,
-          "m_massControls": 2608,
-          "m_nMaxConstraintPasses": 3744
+          "m_nMaxConstraintPasses": 2608
         },
         "metadata": [
           {
@@ -3347,6 +3340,27 @@
           },
           {
             "name": "MGPUParticleFunction",
+            "type": "Unknown"
+          }
+        ],
+        "parent": "CParticleFunctionOperator"
+      },
+      "C_OP_BeamNoise": {
+        "fields": {
+          "m_PathParams": 480,
+          "m_bSineNoise": 556,
+          "m_flAmplitude": 560,
+          "m_flPhaseRate": 1312,
+          "m_flRebuildInterval": 936,
+          "m_nCPField": 1692,
+          "m_nCPRenderCount": 1688,
+          "m_nFieldOutputRight": 552,
+          "m_nFieldOutputUp": 548,
+          "m_nPathPosition": 544
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
             "type": "Unknown"
           }
         ],
@@ -6702,7 +6716,7 @@
           "m_bAcceptsDecals": 8390,
           "m_bAllowApproximateTransforms": 8393,
           "m_bAnimated": 5872,
-          "m_bCenterOffset": 594,
+          "m_bCenterOffset": 598,
           "m_bDisableClothGroundCollision": 6785,
           "m_bDisableDepthPrepass": 8389,
           "m_bDisableShadows": 8388,
@@ -6710,14 +6724,14 @@
           "m_bEnableClothSimulation": 6784,
           "m_bForceDrawInterlevedWithSiblings": 8391,
           "m_bForceLoopingAnimation": 6257,
-          "m_bIgnoreNormal": 592,
+          "m_bIgnoreNormal": 596,
           "m_bIgnoreRadius": 4104,
           "m_bLocalScale": 5864,
           "m_bManualAnimFrame": 6259,
           "m_bOnlyRenderInEffecsGameOverlay": 555,
           "m_bOnlyRenderInEffectsBloomPass": 552,
           "m_bOnlyRenderInEffectsWaterPass": 553,
-          "m_bOrientZ": 593,
+          "m_bOrientZ": 597,
           "m_bOriginalModel": 8380,
           "m_bOverrideTranslucentMaterials": 6864,
           "m_bResetAnimOnStop": 6258,
@@ -6741,6 +6755,7 @@
           "m_nLOD": 8120,
           "m_nManualFrameField": 6268,
           "m_nModelScaleCP": 4108,
+          "m_nNormalField": 592,
           "m_nSizeCullBloat": 5868,
           "m_nSkin": 6872,
           "m_nSubModelField": 588,
@@ -6863,39 +6878,41 @@
       },
       "C_OP_RenderRopes": {
         "fields": {
-          "m_bClampV": 13540,
-          "m_bClosedLoop": 13577,
-          "m_bDrawAsOpaque": 13596,
+          "m_bClampV": 13548,
+          "m_bClosedLoop": 13585,
+          "m_bDrawAsOpaque": 13604,
           "m_bEnableFadingAndClamping": 11984,
-          "m_bGenerateNormals": 13597,
-          "m_bReverseOrder": 13576,
-          "m_bSortBySegmentID": 13584,
-          "m_bUseScalarForTextureCoordinate": 13565,
+          "m_bGenerateNormals": 13605,
+          "m_bReverseOrder": 13584,
+          "m_bSortBySegmentID": 13592,
+          "m_bUseScalarForTextureCoordinate": 13573,
           "m_flEndFadeDot": 12008,
           "m_flEndFadeSize": 12000,
           "m_flMaxSize": 11992,
           "m_flMinSize": 11988,
-          "m_flRadiusTaper": 12392,
-          "m_flScalarAttributeTextureCoordScale": 13572,
-          "m_flScaleVOffsetByControlPointDistance": 13560,
-          "m_flScaleVScrollByControlPointDistance": 13556,
-          "m_flScaleVSizeByControlPointDistance": 13552,
+          "m_flRadiusTaper": 12400,
+          "m_flScalarAttributeTextureCoordScale": 13580,
+          "m_flScaleVOffsetByControlPointDistance": 13568,
+          "m_flScaleVScrollByControlPointDistance": 13564,
+          "m_flScaleVSizeByControlPointDistance": 13560,
           "m_flStartFadeDot": 12004,
           "m_flStartFadeSize": 11996,
           "m_flSubPixelAAScale": 12016,
-          "m_flTessScale": 12404,
-          "m_flTextureVOffset": 13160,
-          "m_flTextureVScrollRate": 12784,
-          "m_flTextureVWorldSize": 12408,
-          "m_nMaxTesselation": 12400,
-          "m_nMinTesselation": 12396,
-          "m_nOrientationType": 13588,
-          "m_nScalarFieldForTextureCoordinate": 13568,
-          "m_nScaleCP1": 13544,
-          "m_nScaleCP2": 13548,
-          "m_nSplitField": 13580,
-          "m_nTextureVParamsCP": 13536,
-          "m_nVectorFieldForOrientation": 13592
+          "m_flTessScale": 12412,
+          "m_flTextureVOffset": 13168,
+          "m_flTextureVScrollRate": 12792,
+          "m_flTextureVWorldSize": 12416,
+          "m_nCameraRightOffsetField": 12396,
+          "m_nCameraUpOffsetField": 12392,
+          "m_nMaxTesselation": 12408,
+          "m_nMinTesselation": 12404,
+          "m_nOrientationType": 13596,
+          "m_nScalarFieldForTextureCoordinate": 13576,
+          "m_nScaleCP1": 13552,
+          "m_nScaleCP2": 13556,
+          "m_nSplitField": 13588,
+          "m_nTextureVParamsCP": 13544,
+          "m_nVectorFieldForOrientation": 13600
         },
         "metadata": [
           {
@@ -7054,7 +7071,7 @@
           "m_flRadiusMultiplier": 4216,
           "m_flTheta": 3464,
           "m_flZeroPercentFalloff": 5352,
-          "m_lightCookie": 5736,
+          "m_hLightCookie": 5736,
           "m_nAttenuationStyle": 4592,
           "m_nCapsuleLightBehavior": 6128,
           "m_nColorBlendType": 2312,
@@ -8696,6 +8713,7 @@
       "ParticlePreviewState_t": {
         "fields": {
           "m_bAnimationNonLooping": 84,
+          "m_bIsGroundplaneWater": 112,
           "m_bSequenceNameIsAnimClipPath": 85,
           "m_bShouldDrawAttachmentNames": 82,
           "m_bShouldDrawAttachments": 81,
@@ -8890,6 +8908,14 @@
           "BBOX_RADIUS": 3,
           "BBOX_SURFACE_AREA": 4,
           "BBOX_VOLUME": 0
+        },
+        "type": "uint32"
+      },
+      "BeamNoisePathPosition_t": {
+        "alignment": 4,
+        "members": {
+          "BEAM_NOISE_PATH_POSITION_CLOSEST_POINT": 1,
+          "BEAM_NOISE_PATH_POSITION_PARTICLE_ORDER": 0
         },
         "type": "uint32"
       },
@@ -9244,14 +9270,6 @@
           "PARTICLE_LIQUID_NONE": 0,
           "PARTICLE_LIQUID_OIL": 1,
           "PARTICLE_LIQUID_WATER": 2
-        },
-        "type": "uint32"
-      },
-      "ParticleMassMode_t": {
-        "alignment": 4,
-        "members": {
-          "PARTICLE_MASSMODE_RADIUS_CUBED": 0,
-          "PARTICLE_MASSMODE_RADIUS_SQUARED": 2
         },
         "type": "uint32"
       },

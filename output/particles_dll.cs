@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: particles.dll
@@ -396,12 +396,6 @@ namespace Dota2Dumper.Schemas {
         }
         // Alignment: 4
         // Member count: 2
-        public enum ParticleMassMode_t : uint {
-            PARTICLE_MASSMODE_RADIUS_CUBED = 0x0,
-            PARTICLE_MASSMODE_RADIUS_SQUARED = 0x2
-        }
-        // Alignment: 4
-        // Member count: 2
         public enum ParticleHitboxBiasType_t : uint {
             PARTICLE_HITBOX_BIAS_ENTITY = 0x0,
             PARTICLE_HITBOX_BIAS_HITBOX = 0x1
@@ -619,6 +613,12 @@ namespace Dota2Dumper.Schemas {
             PARTICLE_MULTISEGMENT_SPECIAL_DECIMAL = 0x0,
             PARTICLE_MULTISEGMENT_SPECIAL_COLON = 0x1,
             PARTICLE_MULTISEGMENT_SPECIAL_DEGREES = 0x2
+        }
+        // Alignment: 4
+        // Member count: 2
+        public enum BeamNoisePathPosition_t : uint {
+            BEAM_NOISE_PATH_POSITION_PARTICLE_ORDER = 0x0,
+            BEAM_NOISE_PATH_POSITION_CLOSEST_POINT = 0x1
         }
         // Alignment: 4
         // Member count: 5
@@ -1552,7 +1552,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_vecAnchorVector = 0x7C0; // CPerParticleVecInput
         }
         // Parent: CBaseRendererSource2
-        // Field count: 33
+        // Field count: 35
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -1565,31 +1565,33 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flStartFadeDot = 0x2EE4; // float32
             public const nint m_flEndFadeDot = 0x2EE8; // float32
             public const nint m_flSubPixelAAScale = 0x2EF0; // CParticleCollectionRendererFloatInput
-            public const nint m_flRadiusTaper = 0x3068; // float32
-            public const nint m_nMinTesselation = 0x306C; // int32
-            public const nint m_nMaxTesselation = 0x3070; // int32
-            public const nint m_flTessScale = 0x3074; // float32
-            public const nint m_flTextureVWorldSize = 0x3078; // CParticleCollectionRendererFloatInput
-            public const nint m_flTextureVScrollRate = 0x31F0; // CParticleCollectionRendererFloatInput
-            public const nint m_flTextureVOffset = 0x3368; // CParticleCollectionRendererFloatInput
-            public const nint m_nTextureVParamsCP = 0x34E0; // int32
-            public const nint m_bClampV = 0x34E4; // bool
-            public const nint m_nScaleCP1 = 0x34E8; // int32
-            public const nint m_nScaleCP2 = 0x34EC; // int32
-            public const nint m_flScaleVSizeByControlPointDistance = 0x34F0; // float32
-            public const nint m_flScaleVScrollByControlPointDistance = 0x34F4; // float32
-            public const nint m_flScaleVOffsetByControlPointDistance = 0x34F8; // float32
-            public const nint m_bUseScalarForTextureCoordinate = 0x34FD; // bool
-            public const nint m_nScalarFieldForTextureCoordinate = 0x3500; // ParticleAttributeIndex_t
-            public const nint m_flScalarAttributeTextureCoordScale = 0x3504; // float32
-            public const nint m_bReverseOrder = 0x3508; // bool
-            public const nint m_bClosedLoop = 0x3509; // bool
-            public const nint m_nSplitField = 0x350C; // ParticleAttributeIndex_t
-            public const nint m_bSortBySegmentID = 0x3510; // bool
-            public const nint m_nOrientationType = 0x3514; // ParticleOrientationChoiceList_t
-            public const nint m_nVectorFieldForOrientation = 0x3518; // ParticleAttributeIndex_t
-            public const nint m_bDrawAsOpaque = 0x351C; // bool
-            public const nint m_bGenerateNormals = 0x351D; // bool
+            public const nint m_nCameraUpOffsetField = 0x3068; // ParticleAttributeIndex_t
+            public const nint m_nCameraRightOffsetField = 0x306C; // ParticleAttributeIndex_t
+            public const nint m_flRadiusTaper = 0x3070; // float32
+            public const nint m_nMinTesselation = 0x3074; // int32
+            public const nint m_nMaxTesselation = 0x3078; // int32
+            public const nint m_flTessScale = 0x307C; // float32
+            public const nint m_flTextureVWorldSize = 0x3080; // CParticleCollectionRendererFloatInput
+            public const nint m_flTextureVScrollRate = 0x31F8; // CParticleCollectionRendererFloatInput
+            public const nint m_flTextureVOffset = 0x3370; // CParticleCollectionRendererFloatInput
+            public const nint m_nTextureVParamsCP = 0x34E8; // int32
+            public const nint m_bClampV = 0x34EC; // bool
+            public const nint m_nScaleCP1 = 0x34F0; // int32
+            public const nint m_nScaleCP2 = 0x34F4; // int32
+            public const nint m_flScaleVSizeByControlPointDistance = 0x34F8; // float32
+            public const nint m_flScaleVScrollByControlPointDistance = 0x34FC; // float32
+            public const nint m_flScaleVOffsetByControlPointDistance = 0x3500; // float32
+            public const nint m_bUseScalarForTextureCoordinate = 0x3505; // bool
+            public const nint m_nScalarFieldForTextureCoordinate = 0x3508; // ParticleAttributeIndex_t
+            public const nint m_flScalarAttributeTextureCoordScale = 0x350C; // float32
+            public const nint m_bReverseOrder = 0x3510; // bool
+            public const nint m_bClosedLoop = 0x3511; // bool
+            public const nint m_nSplitField = 0x3514; // ParticleAttributeIndex_t
+            public const nint m_bSortBySegmentID = 0x3518; // bool
+            public const nint m_nOrientationType = 0x351C; // ParticleOrientationChoiceList_t
+            public const nint m_nVectorFieldForOrientation = 0x3520; // ParticleAttributeIndex_t
+            public const nint m_bDrawAsOpaque = 0x3524; // bool
+            public const nint m_bGenerateNormals = 0x3525; // bool
         }
         // Parent: CParticleFunctionInitializer
         // Field count: 19
@@ -2354,7 +2356,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bTrailBias = 0x944; // bool
         }
         // Parent: CParticleFunctionInitializer
-        // Field count: 24
+        // Field count: 30
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -2383,6 +2385,12 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flSFXAnimationTimeOffset = 0x238; // float32
             public const nint m_flSFXSUseModelUVs = 0x23C; // float32
             public const nint m_flSFXEnvMapAmount = 0x240; // float32
+            public const nint m_flSFXDetailFresnelAmount = 0x244; // float32
+            public const nint m_flSFXDetailFresnelExponent = 0x248; // float32
+            public const nint m_flSFXDetailFresnelBias = 0x24C; // float32
+            public const nint m_flSFXDetailFresnelScale = 0x250; // float32
+            public const nint m_flSFXDetailFadeStart = 0x254; // float32
+            public const nint m_flSFXDetailFadeDistance = 0x258; // float32
         }
         // Parent: CParticleFunctionOperator
         // Field count: 5
@@ -2406,7 +2414,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nOutputField = 0x358; // ParticleAttributeIndex_t
         }
         // Parent: CParticleFunctionOperator
-        // Field count: 5
+        // Field count: 3
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -2414,9 +2422,7 @@ namespace Dota2Dumper.Schemas {
         public static class C_OP_BasicMovement {
             public const nint m_Gravity = 0x1E0; // CParticleCollectionVecInput
             public const nint m_fDrag = 0x8B8; // CParticleCollectionFloatInput
-            public const nint m_massControls = 0xA30; // CParticleMassCalculationParameters
-            public const nint m_nMaxConstraintPasses = 0xEA0; // int32
-            public const nint m_bUseNewCode = 0xEA4; // bool
+            public const nint m_nMaxConstraintPasses = 0xA30; // int32
         }
         // Parent: CParticleFunctionInitializer
         // Field count: 6
@@ -3602,7 +3608,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flPositionDampingConstant = 0x1F4; // float32
         }
         // Parent: CParticleFunctionInitializer
-        // Field count: 6
+        // Field count: 5
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -3612,7 +3618,6 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nControlPointNumber = 0xF98; // int32
             public const nint m_bLocalSpace = 0xF9C; // bool
             public const nint m_randomnessParameters = 0xFA0; // CRandomNumberGeneratorParameters
-            public const nint m_bUseNewCode = 0xFA8; // bool
         }
         // Parent: CParticleFunctionPreEmission
         // Field count: 2
@@ -3867,14 +3872,16 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bEaseOut = 0x214; // bool
         }
         // Parent: CParticleFunctionInitializer
-        // Field count: 3
+        // Field count: 4
         //
         // Metadata:
         // MGetKV3ClassDefaults
+        // MGPUParticleFunction
         public static class C_INIT_DistanceCull {
             public const nint m_nControlPoint = 0x1E8; // int32
             public const nint m_flDistance = 0x1F0; // CParticleCollectionFloatInput
             public const nint m_bCullInside = 0x368; // bool
+            public const nint m_nControlPoint2 = 0x36C; // int32
         }
         // Parent: CParticleFunctionConstraint
         // Field count: 2
@@ -3986,7 +3993,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nSetMethod = 0x1F8; // ParticleSetMethod_t
         }
         // Parent: None
-        // Field count: 18
+        // Field count: 19
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -4009,6 +4016,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bSequenceNameIsAnimClipPath = 0x55; // bool
             public const nint m_vecPreviewGravity = 0x58; // Vector
             public const nint m_vecPreviewWind = 0x64; // Vector
+            public const nint m_bIsGroundplaneWater = 0x70; // bool
         }
         // Parent: CParticleFunctionForce
         // Field count: 3
@@ -5124,17 +5132,6 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flSaturationAdjust = 0x358; // CPerParticleFloatInput
             public const nint m_flLightnessAdjust = 0x4D0; // CPerParticleFloatInput
         }
-        // Parent: None
-        // Field count: 4
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        public static class CParticleMassCalculationParameters {
-            public const nint m_nMassMode = 0x0; // ParticleMassMode_t
-            public const nint m_flRadius = 0x8; // CPerParticleFloatInput
-            public const nint m_flNominalRadius = 0x180; // CPerParticleFloatInput
-            public const nint m_flScale = 0x2F8; // CPerParticleFloatInput
-        }
         // Parent: CParticleFunctionOperator
         // Field count: 8
         //
@@ -6066,7 +6063,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flZeroPercentFalloff = 0x14E8; // CParticleCollectionFloatInput
             public const nint m_bRenderDiffuse = 0x1660; // bool
             public const nint m_bRenderSpecular = 0x1661; // bool
-            public const nint m_lightCookie = 0x1668; // CUtlString
+            public const nint m_hLightCookie = 0x1668; // CStrongHandle<InfoForResourceTypeCTextureBase>
             public const nint m_nPriority = 0x1670; // int32
             public const nint m_nFogLightingMode = 0x1674; // ParticleLightFogLightingMode_t
             public const nint m_flFogContribution = 0x1678; // CParticleCollectionRendererFloatInput
@@ -6920,7 +6917,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bIgnoreDelta = 0x1F8; // bool
         }
         // Parent: CParticleFunctionRenderer
-        // Field count: 58
+        // Field count: 59
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -6932,9 +6929,10 @@ namespace Dota2Dumper.Schemas {
             public const nint m_ModelList = 0x230; // CUtlVector<ModelReference_t>
             public const nint m_nBodyGroupField = 0x248; // ParticleAttributeIndex_t
             public const nint m_nSubModelField = 0x24C; // ParticleAttributeIndex_t
-            public const nint m_bIgnoreNormal = 0x250; // bool
-            public const nint m_bOrientZ = 0x251; // bool
-            public const nint m_bCenterOffset = 0x252; // bool
+            public const nint m_nNormalField = 0x250; // ParticleAttributeIndex_t
+            public const nint m_bIgnoreNormal = 0x254; // bool
+            public const nint m_bOrientZ = 0x255; // bool
+            public const nint m_bCenterOffset = 0x256; // bool
             public const nint m_vecLocalOffset = 0x258; // CPerParticleVecInput
             public const nint m_vecLocalRotation = 0x930; // CPerParticleVecInput
             public const nint m_bIgnoreRadius = 0x1008; // bool
@@ -7128,6 +7126,23 @@ namespace Dota2Dumper.Schemas {
             public const nint m_vecOffset = 0x20; // Vector
             public const nint m_angOffset = 0x2C; // QAngle
             public const nint m_entityName = 0x38; // CUtlString
+        }
+        // Parent: CParticleFunctionOperator
+        // Field count: 10
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class C_OP_BeamNoise {
+            public const nint m_PathParams = 0x1E0; // CPathParameters
+            public const nint m_nPathPosition = 0x220; // BeamNoisePathPosition_t
+            public const nint m_nFieldOutputUp = 0x224; // ParticleAttributeIndex_t
+            public const nint m_nFieldOutputRight = 0x228; // ParticleAttributeIndex_t
+            public const nint m_bSineNoise = 0x22C; // bool
+            public const nint m_flAmplitude = 0x230; // CParticleCollectionFloatInput
+            public const nint m_flRebuildInterval = 0x3A8; // CParticleCollectionFloatInput
+            public const nint m_flPhaseRate = 0x520; // CParticleCollectionFloatInput
+            public const nint m_nCPRenderCount = 0x698; // int32
+            public const nint m_nCPField = 0x69C; // int32
         }
         // Parent: CParticleFunctionForce
         // Field count: 3

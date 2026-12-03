@@ -1161,9 +1161,10 @@
           "m_mapCellDesc": 16,
           "m_mapCursorDesc": 56,
           "m_mapNodeToNewCursorCount": 96,
-          "m_nCulledCursorCount": 160,
+          "m_nCulledCursorCount": 184,
           "m_nInstanceID": 0,
-          "m_strFileName": 8
+          "m_strFileName": 8,
+          "m_vecHighCursorLoadNodes": 136
         },
         "metadata": [
           {
@@ -1560,6 +1561,7 @@
       },
       "PulseGraphExecutionHistoryCursorDesc_t": {
         "fields": {
+          "bCausedHighLoadNode": 78,
           "bOverflowedInstructionHistoryLimit": 77,
           "bWasAnObservableComputation": 76,
           "externalCallerInfo": 40,

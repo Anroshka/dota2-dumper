@@ -1,10 +1,10 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: animationsystem.dll
     // Class count: 677
-    // Enum count: 146
+    // Enum count: 145
     public static class AnimationsystemDll {
         // Alignment: 4
         // Member count: 2
@@ -1342,7 +1342,7 @@ namespace Dota2Dumper.Schemas {
             Any = 0x5
         }
         // Alignment: 1
-        // Member count: 10
+        // Member count: 11
         public enum CNmTransitionNode__TransitionOptions_t : byte {
             None = 0x0,
             ClampDuration = 0x1,
@@ -1353,7 +1353,8 @@ namespace Dota2Dumper.Schemas {
             MatchSyncEventPercentage = 0x6,
             PreferClosestSyncEventID = 0x7,
             MatchTimeInSeconds = 0x8,
-            OffsetTimeInSeconds = 0x9
+            OffsetTimeInSeconds = 0x9,
+            MaskModeIsSnapToTargetPose = 0xA
         }
         // Alignment: 1
         // Member count: 5
@@ -1548,12 +1549,6 @@ namespace Dota2Dumper.Schemas {
         public enum JumpCorrectionMethod : uint {
             ScaleMotion = 0x0,
             AddCorrectionDelta = 0x1
-        }
-        // Alignment: 4
-        // Member count: 2
-        public enum MoodType_t : uint {
-            eMoodType_Head = 0x0,
-            eMoodType_Body = 0x1
         }
         // Parent: CPulseCell_WaitForCursorsWithTagBase
         // Field count: 2
@@ -2510,6 +2505,27 @@ namespace Dota2Dumper.Schemas {
             public const nint m_internalOps = 0x40; // CUtlVector<CUtlString>
             public const nint m_decodedAnims = 0x58; // CUtlVector<CUtlString>
         }
+        // Parent: CNmEvent
+        // Field count: 5
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class CNmDestructiblePartDestroyEvent {
+            public const nint m_target = 0x18; // CNmEventTargetEntity_t
+            public const nint m_hitGroup = 0x20; // CUtlString
+            public const nint m_nDamageLevel = 0x28; // int32
+            public const nint m_flForce = 0x2C; // float32
+            public const nint m_flForceRadius = 0x30; // float32
+        }
+        // Parent: None
+        // Field count: 2
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class CNmGraphDefinition__InternalGraphSlot_t {
+            public const nint m_nNodeIdx = 0x0; // int16
+            public const nint m_dataSlotIdx = 0x2; // int16
+        }
         // Parent: None
         // Field count: 1
         //
@@ -2923,7 +2939,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_timeOffsetOverrideNodeIdx = 0x14; // int16
             public const nint m_startBoneMaskNodeIdx = 0x16; // int16
             public const nint m_flDuration = 0x18; // float32
-            public const nint m_boneMaskBlendInTimePercentage = 0x1C; // NmPercent_t
+            public const nint m_maskHoldTimePercentage = 0x1C; // NmPercent_t
             public const nint m_flTimeOffset = 0x20; // float32
             public const nint m_transitionOptions = 0x24; // CNmBitFlags
             public const nint m_targetSyncIDNodeIdx = 0x28; // int16
@@ -3053,8 +3069,8 @@ namespace Dota2Dumper.Schemas {
         // Metadata:
         // MGetKV3ClassDefaults
         public static class CNmReferencedGraphNode__CDefinition {
-            public const nint m_nReferencedGraphIdx = 0x10; // int16
-            public const nint m_nFallbackNodeIdx = 0x12; // int16
+            public const nint m_nFallbackNodeIdx = 0x10; // int16
+            public const nint m_bIsInternalGraphSlot = 0x12; // bool
         }
         // Parent: None
         // Field count: 1
@@ -3126,7 +3142,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bIsTargetInWorldSpace = 0x71; // bool
         }
         // Parent: CNmPassthroughNode__CDefinition
-        // Field count: 4
+        // Field count: 6
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -3134,7 +3150,9 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bone = 0x18; // CGlobalSymbol
             public const nint m_followTargetBone = 0x20; // CGlobalSymbol
             public const nint m_nEnabledNodeIdx = 0x28; // int16
-            public const nint m_mode = 0x2A; // NmFollowBoneMode_t
+            public const nint m_nBlendTimeNodeIdx = 0x2A; // int16
+            public const nint m_flBlendTimeSeconds = 0x2C; // float32
+            public const nint m_mode = 0x30; // NmFollowBoneMode_t
         }
         // Parent: CMotionMetricEvaluator
         // Field count: 0
@@ -3462,7 +3480,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_embeddedKeyvalues = 0x148; // CUtlString
         }
         // Parent: None
-        // Field count: 14
+        // Field count: 13
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -3471,16 +3489,15 @@ namespace Dota2Dumper.Schemas {
             public const nint m_skeleton = 0x8; // CStrongHandle<InfoForResourceTypeCNmSkeleton>
             public const nint m_supportedSecondarySkeletons = 0x10; // CUtlVector<CStrongHandle<InfoForResourceTypeCNmSkeleton>>
             public const nint m_pUserData = 0x28; // CNmGraphVariationUserData*
-            public const nint m_persistentNodeIndices = 0x30; // CUtlVector<int16>
-            public const nint m_nRootNodeIdx = 0x48; // int16
-            public const nint m_controlParameterIDs = 0x50; // CUtlVector<CGlobalSymbol>
-            public const nint m_virtualParameterIDs = 0x68; // CUtlVector<CGlobalSymbol>
-            public const nint m_virtualParameterNodeIndices = 0x80; // CUtlVector<int16>
-            public const nint m_referencedGraphSlots = 0x98; // CUtlVector<CNmGraphDefinition::ReferencedGraphSlot_t>
-            public const nint m_externalGraphSlots = 0xB0; // CUtlVector<CNmGraphDefinition::ExternalGraphSlot_t>
-            public const nint m_externalPoseSlots = 0xC8; // CUtlVector<CNmGraphDefinition::ExternalPoseSlot_t>
-            public const nint m_nodePaths = 0x150; // CUtlVector<CUtlString>
-            public const nint m_resources = 0x168; // CUtlVector<CStrongHandleVoid>
+            public const nint m_nRootNodeIdx = 0x30; // int16
+            public const nint m_controlParameterIDs = 0x38; // CUtlVector<CGlobalSymbol>
+            public const nint m_virtualParameterIDs = 0x50; // CUtlVector<CGlobalSymbol>
+            public const nint m_virtualParameterNodeIndices = 0x68; // CUtlVector<int16>
+            public const nint m_internalGraphSlots = 0x80; // CUtlVector<CNmGraphDefinition::InternalGraphSlot_t>
+            public const nint m_externalGraphSlots = 0x98; // CUtlVector<CNmGraphDefinition::ExternalGraphSlot_t>
+            public const nint m_externalPoseSlots = 0xB0; // CUtlVector<CNmGraphDefinition::ExternalPoseSlot_t>
+            public const nint m_nodePaths = 0x138; // CUtlVector<CUtlString>
+            public const nint m_resources = 0x150; // CUtlVector<CStrongHandleVoid>
         }
         // Parent: CNmPoseNode__CDefinition
         // Field count: 2
@@ -5309,16 +5326,6 @@ namespace Dota2Dumper.Schemas {
         public static class CNmConstVectorNode__CDefinition {
             public const nint m_value = 0x10; // Vector
         }
-        // Parent: None
-        // Field count: 2
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MPropertyArrayElementNameKey
-        public static class MoodAnimation_t {
-            public const nint m_sName = 0x0; // CModelAnimNameWithDeltas
-            public const nint m_flWeight = 0x8; // float32
-        }
         // Parent: CAnimComponentUpdater
         // Field count: 1
         //
@@ -5837,26 +5844,6 @@ namespace Dota2Dumper.Schemas {
             public const nint m_inputValue = 0x0; // Vector
             public const nint m_outputWeightList = 0x10; // CUtlVector<float32>
         }
-        // Parent: None
-        // Field count: 12
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MPropertyArrayElementNameKey
-        public static class MoodAnimationLayer_t {
-            public const nint m_sName = 0x0; // CUtlString
-            public const nint m_bActiveListening = 0x8; // bool
-            public const nint m_bActiveTalking = 0x9; // bool
-            public const nint m_layerAnimations = 0x10; // CUtlVector<MoodAnimation_t>
-            public const nint m_flIntensity = 0x28; // CRangeFloat
-            public const nint m_flDurationScale = 0x30; // CRangeFloat
-            public const nint m_bScaleWithInts = 0x38; // bool
-            public const nint m_flNextStart = 0x3C; // CRangeFloat
-            public const nint m_flStartOffset = 0x44; // CRangeFloat
-            public const nint m_flEndOffset = 0x4C; // CRangeFloat
-            public const nint m_flFadeIn = 0x54; // float32
-            public const nint m_flFadeOut = 0x58; // float32
-        }
         // Parent: CUnaryUpdateNode
         // Field count: 1
         //
@@ -5914,6 +5901,16 @@ namespace Dota2Dumper.Schemas {
         public static class CNmTransitionEvent {
             public const nint m_rule = 0x18; // NmTransitionRule_t
             public const nint m_ID = 0x20; // CGlobalSymbol
+        }
+        // Parent: CNmEvent
+        // Field count: 3
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class CNmPlayResponseEvent {
+            public const nint m_target = 0x18; // CNmEventTargetEntity_t
+            public const nint m_concept = 0x20; // CUtlString
+            public const nint m_vecCriteria = 0x28; // CUtlVector<CNmPlayResponseEvent::ResponseCriteria_t>
         }
         // Parent: CNmEvent
         // Field count: 2
@@ -8224,7 +8221,7 @@ namespace Dota2Dumper.Schemas {
         public static class CNmZeroPoseNode__CDefinition {
         }
         // Parent: CNmPoseNode__CDefinition
-        // Field count: 7
+        // Field count: 6
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -8235,7 +8232,6 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bIsOffsetRelativeToCharacter = 0x15; // bool
             public const nint m_bWarpTranslation = 0x16; // bool
             public const nint m_alignmentMode = 0x17; // CNmOrientationWarpNode::AlignmentMode_t
-            public const nint m_samplingMode = 0x18; // CNmRootMotionData::SamplingMode_t
         }
         // Parent: None
         // Field count: 1
@@ -8305,15 +8301,6 @@ namespace Dota2Dumper.Schemas {
             public const nint m_duration = 0xA4; // float32
             public const nint m_bLoop = 0xA8; // bool
             public const nint m_bLockBlendOnReset = 0xA9; // bool
-        }
-        // Parent: None
-        // Field count: 2
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        public static class CNmGraphDefinition__ReferencedGraphSlot_t {
-            public const nint m_nNodeIdx = 0x0; // int16
-            public const nint m_dataSlotIdx = 0x2; // int16
         }
         // Parent: None
         // Field count: 5
@@ -8865,16 +8852,13 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bPreventUndershoot = 0x7E; // bool
         }
         // Parent: None
-        // Field count: 3
+        // Field count: 2
         //
         // Metadata:
         // MGetKV3ClassDefaults
-        // MVDataRoot
-        // MVDataOverlayType
-        public static class CMoodVData {
-            public const nint m_sModelName = 0x0; // CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
-            public const nint m_nMoodType = 0xE0; // MoodType_t
-            public const nint m_animationLayers = 0xE8; // CUtlVector<MoodAnimationLayer_t>
+        public static class CNmPlayResponseEvent__ResponseCriteria_t {
+            public const nint m_criteria = 0x0; // CUtlString
+            public const nint m_value = 0x8; // CUtlString
         }
         // Parent: CModelConfigElement
         // Field count: 15

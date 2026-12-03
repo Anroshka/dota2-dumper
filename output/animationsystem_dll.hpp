@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 #pragma once
 
@@ -10,7 +10,7 @@ namespace dota2_dumper {
     namespace schemas {
         // Module: animationsystem.dll
         // Class count: 677
-        // Enum count: 146
+        // Enum count: 145
         namespace animationsystem_dll {
             // Alignment: 4
             // Member count: 2
@@ -1348,7 +1348,7 @@ namespace dota2_dumper {
                 Any = 0x5
             };
             // Alignment: 1
-            // Member count: 10
+            // Member count: 11
             enum class CNmTransitionNode__TransitionOptions_t : uint8_t {
                 None = 0x0,
                 ClampDuration = 0x1,
@@ -1359,7 +1359,8 @@ namespace dota2_dumper {
                 MatchSyncEventPercentage = 0x6,
                 PreferClosestSyncEventID = 0x7,
                 MatchTimeInSeconds = 0x8,
-                OffsetTimeInSeconds = 0x9
+                OffsetTimeInSeconds = 0x9,
+                MaskModeIsSnapToTargetPose = 0xA
             };
             // Alignment: 1
             // Member count: 5
@@ -1554,12 +1555,6 @@ namespace dota2_dumper {
             enum class JumpCorrectionMethod : uint32_t {
                 ScaleMotion = 0x0,
                 AddCorrectionDelta = 0x1
-            };
-            // Alignment: 4
-            // Member count: 2
-            enum class MoodType_t : uint32_t {
-                eMoodType_Head = 0x0,
-                eMoodType_Body = 0x1
             };
             // Parent: CPulseCell_WaitForCursorsWithTagBase
             // Field count: 2
@@ -2516,6 +2511,27 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_internalOps = 0x40; // CUtlVector<CUtlString>
                 constexpr std::ptrdiff_t m_decodedAnims = 0x58; // CUtlVector<CUtlString>
             }
+            // Parent: CNmEvent
+            // Field count: 5
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace CNmDestructiblePartDestroyEvent {
+                constexpr std::ptrdiff_t m_target = 0x18; // CNmEventTargetEntity_t
+                constexpr std::ptrdiff_t m_hitGroup = 0x20; // CUtlString
+                constexpr std::ptrdiff_t m_nDamageLevel = 0x28; // int32
+                constexpr std::ptrdiff_t m_flForce = 0x2C; // float32
+                constexpr std::ptrdiff_t m_flForceRadius = 0x30; // float32
+            }
+            // Parent: None
+            // Field count: 2
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace CNmGraphDefinition__InternalGraphSlot_t {
+                constexpr std::ptrdiff_t m_nNodeIdx = 0x0; // int16
+                constexpr std::ptrdiff_t m_dataSlotIdx = 0x2; // int16
+            }
             // Parent: None
             // Field count: 1
             //
@@ -2929,7 +2945,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_timeOffsetOverrideNodeIdx = 0x14; // int16
                 constexpr std::ptrdiff_t m_startBoneMaskNodeIdx = 0x16; // int16
                 constexpr std::ptrdiff_t m_flDuration = 0x18; // float32
-                constexpr std::ptrdiff_t m_boneMaskBlendInTimePercentage = 0x1C; // NmPercent_t
+                constexpr std::ptrdiff_t m_maskHoldTimePercentage = 0x1C; // NmPercent_t
                 constexpr std::ptrdiff_t m_flTimeOffset = 0x20; // float32
                 constexpr std::ptrdiff_t m_transitionOptions = 0x24; // CNmBitFlags
                 constexpr std::ptrdiff_t m_targetSyncIDNodeIdx = 0x28; // int16
@@ -3059,8 +3075,8 @@ namespace dota2_dumper {
             // Metadata:
             // MGetKV3ClassDefaults
             namespace CNmReferencedGraphNode__CDefinition {
-                constexpr std::ptrdiff_t m_nReferencedGraphIdx = 0x10; // int16
-                constexpr std::ptrdiff_t m_nFallbackNodeIdx = 0x12; // int16
+                constexpr std::ptrdiff_t m_nFallbackNodeIdx = 0x10; // int16
+                constexpr std::ptrdiff_t m_bIsInternalGraphSlot = 0x12; // bool
             }
             // Parent: None
             // Field count: 1
@@ -3132,7 +3148,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bIsTargetInWorldSpace = 0x71; // bool
             }
             // Parent: CNmPassthroughNode__CDefinition
-            // Field count: 4
+            // Field count: 6
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -3140,7 +3156,9 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bone = 0x18; // CGlobalSymbol
                 constexpr std::ptrdiff_t m_followTargetBone = 0x20; // CGlobalSymbol
                 constexpr std::ptrdiff_t m_nEnabledNodeIdx = 0x28; // int16
-                constexpr std::ptrdiff_t m_mode = 0x2A; // NmFollowBoneMode_t
+                constexpr std::ptrdiff_t m_nBlendTimeNodeIdx = 0x2A; // int16
+                constexpr std::ptrdiff_t m_flBlendTimeSeconds = 0x2C; // float32
+                constexpr std::ptrdiff_t m_mode = 0x30; // NmFollowBoneMode_t
             }
             // Parent: CMotionMetricEvaluator
             // Field count: 0
@@ -3468,7 +3486,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_embeddedKeyvalues = 0x148; // CUtlString
             }
             // Parent: None
-            // Field count: 14
+            // Field count: 13
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -3477,16 +3495,15 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_skeleton = 0x8; // CStrongHandle<InfoForResourceTypeCNmSkeleton>
                 constexpr std::ptrdiff_t m_supportedSecondarySkeletons = 0x10; // CUtlVector<CStrongHandle<InfoForResourceTypeCNmSkeleton>>
                 constexpr std::ptrdiff_t m_pUserData = 0x28; // CNmGraphVariationUserData*
-                constexpr std::ptrdiff_t m_persistentNodeIndices = 0x30; // CUtlVector<int16>
-                constexpr std::ptrdiff_t m_nRootNodeIdx = 0x48; // int16
-                constexpr std::ptrdiff_t m_controlParameterIDs = 0x50; // CUtlVector<CGlobalSymbol>
-                constexpr std::ptrdiff_t m_virtualParameterIDs = 0x68; // CUtlVector<CGlobalSymbol>
-                constexpr std::ptrdiff_t m_virtualParameterNodeIndices = 0x80; // CUtlVector<int16>
-                constexpr std::ptrdiff_t m_referencedGraphSlots = 0x98; // CUtlVector<CNmGraphDefinition::ReferencedGraphSlot_t>
-                constexpr std::ptrdiff_t m_externalGraphSlots = 0xB0; // CUtlVector<CNmGraphDefinition::ExternalGraphSlot_t>
-                constexpr std::ptrdiff_t m_externalPoseSlots = 0xC8; // CUtlVector<CNmGraphDefinition::ExternalPoseSlot_t>
-                constexpr std::ptrdiff_t m_nodePaths = 0x150; // CUtlVector<CUtlString>
-                constexpr std::ptrdiff_t m_resources = 0x168; // CUtlVector<CStrongHandleVoid>
+                constexpr std::ptrdiff_t m_nRootNodeIdx = 0x30; // int16
+                constexpr std::ptrdiff_t m_controlParameterIDs = 0x38; // CUtlVector<CGlobalSymbol>
+                constexpr std::ptrdiff_t m_virtualParameterIDs = 0x50; // CUtlVector<CGlobalSymbol>
+                constexpr std::ptrdiff_t m_virtualParameterNodeIndices = 0x68; // CUtlVector<int16>
+                constexpr std::ptrdiff_t m_internalGraphSlots = 0x80; // CUtlVector<CNmGraphDefinition::InternalGraphSlot_t>
+                constexpr std::ptrdiff_t m_externalGraphSlots = 0x98; // CUtlVector<CNmGraphDefinition::ExternalGraphSlot_t>
+                constexpr std::ptrdiff_t m_externalPoseSlots = 0xB0; // CUtlVector<CNmGraphDefinition::ExternalPoseSlot_t>
+                constexpr std::ptrdiff_t m_nodePaths = 0x138; // CUtlVector<CUtlString>
+                constexpr std::ptrdiff_t m_resources = 0x150; // CUtlVector<CStrongHandleVoid>
             }
             // Parent: CNmPoseNode__CDefinition
             // Field count: 2
@@ -5315,16 +5332,6 @@ namespace dota2_dumper {
             namespace CNmConstVectorNode__CDefinition {
                 constexpr std::ptrdiff_t m_value = 0x10; // Vector
             }
-            // Parent: None
-            // Field count: 2
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MPropertyArrayElementNameKey
-            namespace MoodAnimation_t {
-                constexpr std::ptrdiff_t m_sName = 0x0; // CModelAnimNameWithDeltas
-                constexpr std::ptrdiff_t m_flWeight = 0x8; // float32
-            }
             // Parent: CAnimComponentUpdater
             // Field count: 1
             //
@@ -5843,26 +5850,6 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_inputValue = 0x0; // Vector
                 constexpr std::ptrdiff_t m_outputWeightList = 0x10; // CUtlVector<float32>
             }
-            // Parent: None
-            // Field count: 12
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MPropertyArrayElementNameKey
-            namespace MoodAnimationLayer_t {
-                constexpr std::ptrdiff_t m_sName = 0x0; // CUtlString
-                constexpr std::ptrdiff_t m_bActiveListening = 0x8; // bool
-                constexpr std::ptrdiff_t m_bActiveTalking = 0x9; // bool
-                constexpr std::ptrdiff_t m_layerAnimations = 0x10; // CUtlVector<MoodAnimation_t>
-                constexpr std::ptrdiff_t m_flIntensity = 0x28; // CRangeFloat
-                constexpr std::ptrdiff_t m_flDurationScale = 0x30; // CRangeFloat
-                constexpr std::ptrdiff_t m_bScaleWithInts = 0x38; // bool
-                constexpr std::ptrdiff_t m_flNextStart = 0x3C; // CRangeFloat
-                constexpr std::ptrdiff_t m_flStartOffset = 0x44; // CRangeFloat
-                constexpr std::ptrdiff_t m_flEndOffset = 0x4C; // CRangeFloat
-                constexpr std::ptrdiff_t m_flFadeIn = 0x54; // float32
-                constexpr std::ptrdiff_t m_flFadeOut = 0x58; // float32
-            }
             // Parent: CUnaryUpdateNode
             // Field count: 1
             //
@@ -5920,6 +5907,16 @@ namespace dota2_dumper {
             namespace CNmTransitionEvent {
                 constexpr std::ptrdiff_t m_rule = 0x18; // NmTransitionRule_t
                 constexpr std::ptrdiff_t m_ID = 0x20; // CGlobalSymbol
+            }
+            // Parent: CNmEvent
+            // Field count: 3
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace CNmPlayResponseEvent {
+                constexpr std::ptrdiff_t m_target = 0x18; // CNmEventTargetEntity_t
+                constexpr std::ptrdiff_t m_concept = 0x20; // CUtlString
+                constexpr std::ptrdiff_t m_vecCriteria = 0x28; // CUtlVector<CNmPlayResponseEvent::ResponseCriteria_t>
             }
             // Parent: CNmEvent
             // Field count: 2
@@ -8230,7 +8227,7 @@ namespace dota2_dumper {
             namespace CNmZeroPoseNode__CDefinition {
             }
             // Parent: CNmPoseNode__CDefinition
-            // Field count: 7
+            // Field count: 6
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -8241,7 +8238,6 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bIsOffsetRelativeToCharacter = 0x15; // bool
                 constexpr std::ptrdiff_t m_bWarpTranslation = 0x16; // bool
                 constexpr std::ptrdiff_t m_alignmentMode = 0x17; // CNmOrientationWarpNode::AlignmentMode_t
-                constexpr std::ptrdiff_t m_samplingMode = 0x18; // CNmRootMotionData::SamplingMode_t
             }
             // Parent: None
             // Field count: 1
@@ -8311,15 +8307,6 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_duration = 0xA4; // float32
                 constexpr std::ptrdiff_t m_bLoop = 0xA8; // bool
                 constexpr std::ptrdiff_t m_bLockBlendOnReset = 0xA9; // bool
-            }
-            // Parent: None
-            // Field count: 2
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            namespace CNmGraphDefinition__ReferencedGraphSlot_t {
-                constexpr std::ptrdiff_t m_nNodeIdx = 0x0; // int16
-                constexpr std::ptrdiff_t m_dataSlotIdx = 0x2; // int16
             }
             // Parent: None
             // Field count: 5
@@ -8871,16 +8858,13 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bPreventUndershoot = 0x7E; // bool
             }
             // Parent: None
-            // Field count: 3
+            // Field count: 2
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            // MVDataRoot
-            // MVDataOverlayType
-            namespace CMoodVData {
-                constexpr std::ptrdiff_t m_sModelName = 0x0; // CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
-                constexpr std::ptrdiff_t m_nMoodType = 0xE0; // MoodType_t
-                constexpr std::ptrdiff_t m_animationLayers = 0xE8; // CUtlVector<MoodAnimationLayer_t>
+            namespace CNmPlayResponseEvent__ResponseCriteria_t {
+                constexpr std::ptrdiff_t m_criteria = 0x0; // CUtlString
+                constexpr std::ptrdiff_t m_value = 0x8; // CUtlString
             }
             // Parent: CModelConfigElement
             // Field count: 15

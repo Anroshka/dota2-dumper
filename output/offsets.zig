@@ -1,37 +1,37 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 pub const dota2_dumper = struct {
     pub const offsets = struct {
         // Module: client.dll
         pub const client_dll = struct {
-            pub const dwEntityList: usize = 0x6776D60;
-            pub const dwGameEntitySystem: usize = 0x6776D60;
+            pub const dwEntityList: usize = 0x71709E0;
+            pub const dwGameEntitySystem: usize = 0x71709E0;
             pub const dwGameEntitySystem_entityCount: usize = 0x20C0;
-            pub const dwGameRules: usize = 0x63E41A0;
-            pub const dwGlobalVars: usize = 0x5CC3598;
-            pub const dwViewRender: usize = 0x63EB798;
+            pub const dwGameRules: usize = 0x6DD8330;
+            pub const dwGlobalVars: usize = 0x6595140;
+            pub const dwViewRender: usize = 0x6DDF1B8;
         };
         // Module: engine2.dll
         pub const engine2_dll = struct {
-            pub const dwNetworkGameClient: usize = 0x90F490;
-            pub const dwNetworkGameClient_clientTickCount: usize = 0x398;
-            pub const dwNetworkGameClient_deltaTick: usize = 0x24C;
-            pub const dwNetworkGameClient_isBackgroundMap: usize = 0x2C143F;
+            pub const dwNetworkGameClient: usize = 0x91A400;
+            pub const dwNetworkGameClient_clientTickCount: usize = 0x3A0;
+            pub const dwNetworkGameClient_deltaTick: usize = 0x254;
+            pub const dwNetworkGameClient_isBackgroundMap: usize = 0x2C1447;
             pub const dwNetworkGameClient_localPlayer: usize = 0xF8;
             pub const dwNetworkGameClient_maxClients: usize = 0x240;
-            pub const dwNetworkGameClient_serverTickCount: usize = 0x24C;
-            pub const dwNetworkGameClient_signOnState: usize = 0x230;
-            pub const dwWindowHeight: usize = 0x913BBC;
-            pub const dwWindowWidth: usize = 0x913BB8;
+            pub const dwNetworkGameClient_serverTickCount: usize = 0x254;
+            pub const dwNetworkGameClient_signOnState: usize = 0x238;
+            pub const dwWindowHeight: usize = 0x91EBA4;
+            pub const dwWindowWidth: usize = 0x91EBA0;
         };
         // Module: inputsystem.dll
         pub const inputsystem_dll = struct {
-            pub const dwInputSystem: usize = 0x46D40;
+            pub const dwInputSystem: usize = 0x46D50;
         };
         // Module: soundsystem.dll
         pub const soundsystem_dll = struct {
-            pub const dwSoundSystem: usize = 0x646CD0;
+            pub const dwSoundSystem: usize = 0x6632E0;
         };
     };
 };

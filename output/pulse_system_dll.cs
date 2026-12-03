@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-01 13:16:08.814032800 UTC
+// 2026-12-03 09:28:57.774123200 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: pulse_system.dll
@@ -1265,7 +1265,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_Value = 0x0; // int32
         }
         // Parent: None
-        // Field count: 9
+        // Field count: 10
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -1279,6 +1279,7 @@ namespace Dota2Dumper.Schemas {
             public const nint flLastReferenced = 0x48; // float32
             public const nint bWasAnObservableComputation = 0x4C; // bool
             public const nint bOverflowedInstructionHistoryLimit = 0x4D; // bool
+            public const nint bCausedHighLoadNode = 0x4E; // bool
         }
         // Parent: None
         // Field count: 1
@@ -1360,7 +1361,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_Value = 0x0; // int32
         }
         // Parent: None
-        // Field count: 6
+        // Field count: 7
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -1370,7 +1371,8 @@ namespace Dota2Dumper.Schemas {
             public const nint m_mapCellDesc = 0x10; // CUtlOrderedMap<PulseDocNodeID_t,PulseGraphExecutionHistoryNodeDesc_t*>
             public const nint m_mapCursorDesc = 0x38; // CUtlOrderedMap<PulseCursorID_t,PulseGraphExecutionHistoryCursorDesc_t*>
             public const nint m_mapNodeToNewCursorCount = 0x60; // CUtlOrderedMap<PulseDocNodeID_t,CUtlVector<int32>>
-            public const nint m_nCulledCursorCount = 0xA0; // int32
+            public const nint m_vecHighCursorLoadNodes = 0x88; // CUtlVector<PulseDocNodeID_t>
+            public const nint m_nCulledCursorCount = 0xB8; // int32
         }
         // Parent: None
         // Field count: 9
