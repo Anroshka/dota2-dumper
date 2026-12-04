@@ -1,10 +1,10 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-03 09:28:57.774123200 UTC
+// 2026-12-04 02:19:06.736412 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
         // Module: client.dll
-        // Class count: 9032
+        // Class count: 9034
         // Enum count: 118
         pub const client_dll = struct {
             // Alignment: 4
@@ -9619,6 +9619,12 @@ pub const dota2_dumper = struct {
                 pub const self_cast_range: usize = 0x1B2C; // int32
                 pub const aura_range: usize = 0x1B30; // float32
             };
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub const CDOTA_Modifier_VoidSpirit_ResonantPulse_AstralMark_DC = struct {
+                pub const movement_slow_pct: usize = 0x1B18; // float32
+                pub const pop_damage: usize = 0x1B1C; // float32
+            };
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_SpringstepBoots = struct {
@@ -11672,8 +11678,9 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_TrickHatchets_Whirl = struct {
             };
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 0
+            // Field count: 1
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_SpareCoil = struct {
+                pub const bonus_explosion_radius: usize = 0x1B18; // float32
             };
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -14180,10 +14187,11 @@ pub const dota2_dumper = struct {
                 pub const radius: usize = 0x1B40; // float32
             };
             // Parent: CDOTA_Buff
-            // Field count: 2
+            // Field count: 3
             pub const CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome_Chain = struct {
                 pub const extra_bombs: usize = 0x1B18; // int32
                 pub const attach_detect_radius: usize = 0x1B1C; // float32
+                pub const launch_interval: usize = 0x1B20; // float32
             };
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -16571,10 +16579,11 @@ pub const dota2_dumper = struct {
                 pub const slow: usize = 0x1B18; // int32
             };
             // Parent: CDOTA_Buff
-            // Field count: 2
+            // Field count: 3
             pub const CDOTA_Modifier_DarkCarnival_Roshan_Moving = struct {
                 pub const m_bLateRoared: usize = 0x1B18; // bool
                 pub const m_bFinalRoared: usize = 0x1B19; // bool
+                pub const m_bFlyingRoared: usize = 0x1B1A; // bool
             };
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
@@ -18995,13 +19004,14 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_DarkCarnival_Cogliacci_BoxChase = struct {
             };
             // Parent: CDOTA_Buff
-            // Field count: 5
+            // Field count: 6
             pub const CDOTA_Modifier_DC_Tesla_Coil = struct {
                 pub const search_interval: usize = 0x1B18; // float32
                 pub const attack_rate: usize = 0x1B1C; // float32
                 pub const zap_radius: usize = 0x1B20; // float32
                 pub const root_duration: usize = 0x1B24; // float32
-                pub const m_nFXIndex: usize = 0x1B28; // ParticleIndex_t
+                pub const explode_on_expire: usize = 0x1B28; // int32
+                pub const m_nFXIndex: usize = 0x1B2C; // ParticleIndex_t
             };
             // Parent: CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome
             // Field count: 4
@@ -26739,7 +26749,7 @@ pub const dota2_dumper = struct {
             pub const C_DOTA_Ability_Special_Bonus_Gold_Income_180 = struct {
             };
             // Parent: CDOTA_Buff
-            // Field count: 10
+            // Field count: 11
             pub const CDOTA_Modifier_Marci_Unleash_Flurry = struct {
                 pub const flurry_bonus_attack_speed: usize = 0x1B18; // int32
                 pub const time_between_flurries: usize = 0x1B1C; // float32
@@ -26747,8 +26757,9 @@ pub const dota2_dumper = struct {
                 pub const max_time_window_per_hit: usize = 0x1B24; // float32
                 pub const m_bBonusSpeed: usize = 0x1B28; // bool
                 pub const m_nFXStackIndex: usize = 0x1B2C; // ParticleIndex_t
-                pub const m_bIsDoingFlurryAttack: usize = 0x1B30; // bool
-                pub const m_bIsDoingFlurryPulseAttack: usize = 0x1B31; // bool
+                pub const m_bPVEOverheadNumbers: usize = 0x1B30; // bool
+                pub const m_bIsDoingFlurryAttack: usize = 0x1B31; // bool
+                pub const m_bIsDoingFlurryPulseAttack: usize = 0x1B32; // bool
                 pub const m_fLastAttackTime: usize = 0x1B34; // GameTime_t
                 pub const m_bShouldConsiderSilence: usize = 0x1B38; // bool
             };
@@ -28036,6 +28047,11 @@ pub const dota2_dumper = struct {
                 pub const nQuadrant: usize = 0x1B18; // int32
                 pub const focusfire_damage_reduction: usize = 0x1B1C; // int32
                 pub const bonus_range: usize = 0x1B20; // int32
+            };
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub const CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC = struct {
+                pub const stun_damage_amp_pct: usize = 0x1B18; // float32
             };
             // Parent: CDOTA_Modifier_Stunned
             // Field count: 2
@@ -32615,32 +32631,38 @@ pub const dota2_dumper = struct {
                 pub const damage_reduction_duration: usize = 0x1B1C; // float32
             };
             // Parent: CDOTA_Buff
-            // Field count: 24
+            // Field count: 30
             pub const CDOTA_Modifier_VoidSpirit_AetherRemnant_Unit_DC = struct {
                 pub const m_vFacingDir: usize = 0x1B18; // Vector
                 pub const m_hWatchPathThinkers: usize = 0x1B28; // CUtlVector<CHandle<C_BaseEntity>>
                 pub const m_hShardWatchPathThinkers: usize = 0x1B40; // CUtlVector<CHandle<C_BaseEntity>>
                 pub const m_nBeamFXIndex: usize = 0x1B58; // ParticleIndex_t
                 pub const m_nShardBeamFXIndex: usize = 0x1B5C; // ParticleIndex_t
-                pub const m_nHeroFXIndex: usize = 0x1B60; // ParticleIndex_t
-                pub const m_nViewerIDs: usize = 0x1B68; // CUtlVector<int32>
-                pub const m_nViewerTeam: usize = 0x1B80; // int32
-                pub const remnant_watch_distance: usize = 0x1B84; // float32
-                pub const remnant_watch_radius: usize = 0x1B88; // float32
-                pub const duration: usize = 0x1B8C; // float32
-                pub const watch_path_vision_radius: usize = 0x1B90; // float32
-                pub const impact_damage: usize = 0x1B94; // float32
-                pub const pull_duration: usize = 0x1B98; // float32
-                pub const activation_delay: usize = 0x1B9C; // float32
-                pub const m_bHasShardWatchPath: usize = 0x1BA0; // bool
-                pub const m_bWatchPathSpent: usize = 0x1BA1; // bool
-                pub const m_bShardWatchPathSpent: usize = 0x1BA2; // bool
-                pub const m_hPulledUnits: usize = 0x1BA8; // CUtlVector<CHandle<C_BaseEntity>>
-                pub const bIsArtifice: usize = 0x1BC0; // bool
-                pub const artifice_duration_override: usize = 0x1BC4; // float32
-                pub const artifice_pct_effectiveness: usize = 0x1BC8; // float32
-                pub const m_bActivated: usize = 0x1BCC; // bool
-                pub const m_flRotation: usize = 0x1BD0; // float32
+                pub const m_nChannelFigureFXIndex: usize = 0x1B60; // ParticleIndex_t
+                pub const m_vecTriggeredBeamFX: usize = 0x1B68; // CUtlVector<ParticleIndex_t>
+                pub const m_nHeroFXIndex: usize = 0x1B80; // ParticleIndex_t
+                pub const m_nViewerIDs: usize = 0x1B88; // CUtlVector<int32>
+                pub const m_nViewerTeam: usize = 0x1BA0; // int32
+                pub const remnant_watch_distance: usize = 0x1BA4; // float32
+                pub const remnant_watch_radius: usize = 0x1BA8; // float32
+                pub const duration: usize = 0x1BAC; // float32
+                pub const watch_path_vision_radius: usize = 0x1BB0; // float32
+                pub const impact_damage: usize = 0x1BB4; // float32
+                pub const pull_duration: usize = 0x1BB8; // float32
+                pub const activation_delay: usize = 0x1BBC; // float32
+                pub const m_bHasShardWatchPath: usize = 0x1BC0; // bool
+                pub const m_bWatchPathSpent: usize = 0x1BC1; // bool
+                pub const m_bShardWatchPathSpent: usize = 0x1BC2; // bool
+                pub const m_hPulledUnits: usize = 0x1BC8; // CUtlVector<CHandle<C_BaseEntity>>
+                pub const m_hCaughtUnits: usize = 0x1BE0; // CUtlVector<CHandle<C_BaseEntity>>
+                pub const m_bPulling: usize = 0x1BF8; // bool
+                pub const m_flPullEndTime: usize = 0x1BFC; // GameTime_t
+                pub const m_vPullCatchCenter: usize = 0x1C00; // VectorWS
+                pub const bIsArtifice: usize = 0x1C0C; // bool
+                pub const artifice_duration_override: usize = 0x1C10; // float32
+                pub const artifice_pct_effectiveness: usize = 0x1C14; // float32
+                pub const m_bActivated: usize = 0x1C18; // bool
+                pub const m_flRotation: usize = 0x1C1C; // float32
             };
             // Parent: CDOTA_Buff
             // Field count: 4
@@ -50477,8 +50499,9 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_Windrunner_Windrun_ChargeCounter_DC = struct {
             };
             // Parent: CDOTA_Buff
-            // Field count: 0
+            // Field count: 1
             pub const CDOTA_Modifier_Muerta_Supernatural_DC = struct {
+                pub const spell_amp_per_round: usize = 0x1B18; // float32
             };
             // Parent: CPulseCell_BaseRequirement
             // Field count: 1

@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-03 09:28:57.774123200 UTC
+// 2026-12-04 02:19:06.736412 UTC
 
 #pragma once
 
@@ -9,7 +9,7 @@
 namespace dota2_dumper {
     namespace schemas {
         // Module: client.dll
-        // Class count: 9032
+        // Class count: 9034
         // Enum count: 118
         namespace client_dll {
             // Alignment: 4
@@ -9625,6 +9625,12 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t self_cast_range = 0x1B2C; // int32
                 constexpr std::ptrdiff_t aura_range = 0x1B30; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            namespace CDOTA_Modifier_VoidSpirit_ResonantPulse_AstralMark_DC {
+                constexpr std::ptrdiff_t movement_slow_pct = 0x1B18; // float32
+                constexpr std::ptrdiff_t pop_damage = 0x1B1C; // float32
+            }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_SpringstepBoots {
@@ -11678,8 +11684,9 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_TrickHatchets_Whirl {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 0
+            // Field count: 1
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_SpareCoil {
+                constexpr std::ptrdiff_t bonus_explosion_radius = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -14186,10 +14193,11 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t radius = 0x1B40; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 2
+            // Field count: 3
             namespace CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome_Chain {
                 constexpr std::ptrdiff_t extra_bombs = 0x1B18; // int32
                 constexpr std::ptrdiff_t attach_detect_radius = 0x1B1C; // float32
+                constexpr std::ptrdiff_t launch_interval = 0x1B20; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -16577,10 +16585,11 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t slow = 0x1B18; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 2
+            // Field count: 3
             namespace CDOTA_Modifier_DarkCarnival_Roshan_Moving {
                 constexpr std::ptrdiff_t m_bLateRoared = 0x1B18; // bool
                 constexpr std::ptrdiff_t m_bFinalRoared = 0x1B19; // bool
+                constexpr std::ptrdiff_t m_bFlyingRoared = 0x1B1A; // bool
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
@@ -19001,13 +19010,14 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_DarkCarnival_Cogliacci_BoxChase {
             }
             // Parent: CDOTA_Buff
-            // Field count: 5
+            // Field count: 6
             namespace CDOTA_Modifier_DC_Tesla_Coil {
                 constexpr std::ptrdiff_t search_interval = 0x1B18; // float32
                 constexpr std::ptrdiff_t attack_rate = 0x1B1C; // float32
                 constexpr std::ptrdiff_t zap_radius = 0x1B20; // float32
                 constexpr std::ptrdiff_t root_duration = 0x1B24; // float32
-                constexpr std::ptrdiff_t m_nFXIndex = 0x1B28; // ParticleIndex_t
+                constexpr std::ptrdiff_t explode_on_expire = 0x1B28; // int32
+                constexpr std::ptrdiff_t m_nFXIndex = 0x1B2C; // ParticleIndex_t
             }
             // Parent: CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome
             // Field count: 4
@@ -26745,7 +26755,7 @@ namespace dota2_dumper {
             namespace C_DOTA_Ability_Special_Bonus_Gold_Income_180 {
             }
             // Parent: CDOTA_Buff
-            // Field count: 10
+            // Field count: 11
             namespace CDOTA_Modifier_Marci_Unleash_Flurry {
                 constexpr std::ptrdiff_t flurry_bonus_attack_speed = 0x1B18; // int32
                 constexpr std::ptrdiff_t time_between_flurries = 0x1B1C; // float32
@@ -26753,8 +26763,9 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t max_time_window_per_hit = 0x1B24; // float32
                 constexpr std::ptrdiff_t m_bBonusSpeed = 0x1B28; // bool
                 constexpr std::ptrdiff_t m_nFXStackIndex = 0x1B2C; // ParticleIndex_t
-                constexpr std::ptrdiff_t m_bIsDoingFlurryAttack = 0x1B30; // bool
-                constexpr std::ptrdiff_t m_bIsDoingFlurryPulseAttack = 0x1B31; // bool
+                constexpr std::ptrdiff_t m_bPVEOverheadNumbers = 0x1B30; // bool
+                constexpr std::ptrdiff_t m_bIsDoingFlurryAttack = 0x1B31; // bool
+                constexpr std::ptrdiff_t m_bIsDoingFlurryPulseAttack = 0x1B32; // bool
                 constexpr std::ptrdiff_t m_fLastAttackTime = 0x1B34; // GameTime_t
                 constexpr std::ptrdiff_t m_bShouldConsiderSilence = 0x1B38; // bool
             }
@@ -28042,6 +28053,11 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t nQuadrant = 0x1B18; // int32
                 constexpr std::ptrdiff_t focusfire_damage_reduction = 0x1B1C; // int32
                 constexpr std::ptrdiff_t bonus_range = 0x1B20; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            namespace CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC {
+                constexpr std::ptrdiff_t stun_damage_amp_pct = 0x1B18; // float32
             }
             // Parent: CDOTA_Modifier_Stunned
             // Field count: 2
@@ -32621,32 +32637,38 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t damage_reduction_duration = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 24
+            // Field count: 30
             namespace CDOTA_Modifier_VoidSpirit_AetherRemnant_Unit_DC {
                 constexpr std::ptrdiff_t m_vFacingDir = 0x1B18; // Vector
                 constexpr std::ptrdiff_t m_hWatchPathThinkers = 0x1B28; // CUtlVector<CHandle<C_BaseEntity>>
                 constexpr std::ptrdiff_t m_hShardWatchPathThinkers = 0x1B40; // CUtlVector<CHandle<C_BaseEntity>>
                 constexpr std::ptrdiff_t m_nBeamFXIndex = 0x1B58; // ParticleIndex_t
                 constexpr std::ptrdiff_t m_nShardBeamFXIndex = 0x1B5C; // ParticleIndex_t
-                constexpr std::ptrdiff_t m_nHeroFXIndex = 0x1B60; // ParticleIndex_t
-                constexpr std::ptrdiff_t m_nViewerIDs = 0x1B68; // CUtlVector<int32>
-                constexpr std::ptrdiff_t m_nViewerTeam = 0x1B80; // int32
-                constexpr std::ptrdiff_t remnant_watch_distance = 0x1B84; // float32
-                constexpr std::ptrdiff_t remnant_watch_radius = 0x1B88; // float32
-                constexpr std::ptrdiff_t duration = 0x1B8C; // float32
-                constexpr std::ptrdiff_t watch_path_vision_radius = 0x1B90; // float32
-                constexpr std::ptrdiff_t impact_damage = 0x1B94; // float32
-                constexpr std::ptrdiff_t pull_duration = 0x1B98; // float32
-                constexpr std::ptrdiff_t activation_delay = 0x1B9C; // float32
-                constexpr std::ptrdiff_t m_bHasShardWatchPath = 0x1BA0; // bool
-                constexpr std::ptrdiff_t m_bWatchPathSpent = 0x1BA1; // bool
-                constexpr std::ptrdiff_t m_bShardWatchPathSpent = 0x1BA2; // bool
-                constexpr std::ptrdiff_t m_hPulledUnits = 0x1BA8; // CUtlVector<CHandle<C_BaseEntity>>
-                constexpr std::ptrdiff_t bIsArtifice = 0x1BC0; // bool
-                constexpr std::ptrdiff_t artifice_duration_override = 0x1BC4; // float32
-                constexpr std::ptrdiff_t artifice_pct_effectiveness = 0x1BC8; // float32
-                constexpr std::ptrdiff_t m_bActivated = 0x1BCC; // bool
-                constexpr std::ptrdiff_t m_flRotation = 0x1BD0; // float32
+                constexpr std::ptrdiff_t m_nChannelFigureFXIndex = 0x1B60; // ParticleIndex_t
+                constexpr std::ptrdiff_t m_vecTriggeredBeamFX = 0x1B68; // CUtlVector<ParticleIndex_t>
+                constexpr std::ptrdiff_t m_nHeroFXIndex = 0x1B80; // ParticleIndex_t
+                constexpr std::ptrdiff_t m_nViewerIDs = 0x1B88; // CUtlVector<int32>
+                constexpr std::ptrdiff_t m_nViewerTeam = 0x1BA0; // int32
+                constexpr std::ptrdiff_t remnant_watch_distance = 0x1BA4; // float32
+                constexpr std::ptrdiff_t remnant_watch_radius = 0x1BA8; // float32
+                constexpr std::ptrdiff_t duration = 0x1BAC; // float32
+                constexpr std::ptrdiff_t watch_path_vision_radius = 0x1BB0; // float32
+                constexpr std::ptrdiff_t impact_damage = 0x1BB4; // float32
+                constexpr std::ptrdiff_t pull_duration = 0x1BB8; // float32
+                constexpr std::ptrdiff_t activation_delay = 0x1BBC; // float32
+                constexpr std::ptrdiff_t m_bHasShardWatchPath = 0x1BC0; // bool
+                constexpr std::ptrdiff_t m_bWatchPathSpent = 0x1BC1; // bool
+                constexpr std::ptrdiff_t m_bShardWatchPathSpent = 0x1BC2; // bool
+                constexpr std::ptrdiff_t m_hPulledUnits = 0x1BC8; // CUtlVector<CHandle<C_BaseEntity>>
+                constexpr std::ptrdiff_t m_hCaughtUnits = 0x1BE0; // CUtlVector<CHandle<C_BaseEntity>>
+                constexpr std::ptrdiff_t m_bPulling = 0x1BF8; // bool
+                constexpr std::ptrdiff_t m_flPullEndTime = 0x1BFC; // GameTime_t
+                constexpr std::ptrdiff_t m_vPullCatchCenter = 0x1C00; // VectorWS
+                constexpr std::ptrdiff_t bIsArtifice = 0x1C0C; // bool
+                constexpr std::ptrdiff_t artifice_duration_override = 0x1C10; // float32
+                constexpr std::ptrdiff_t artifice_pct_effectiveness = 0x1C14; // float32
+                constexpr std::ptrdiff_t m_bActivated = 0x1C18; // bool
+                constexpr std::ptrdiff_t m_flRotation = 0x1C1C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 4
@@ -50483,8 +50505,9 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_Windrunner_Windrun_ChargeCounter_DC {
             }
             // Parent: CDOTA_Buff
-            // Field count: 0
+            // Field count: 1
             namespace CDOTA_Modifier_Muerta_Supernatural_DC {
+                constexpr std::ptrdiff_t spell_amp_per_round = 0x1B18; // float32
             }
             // Parent: CPulseCell_BaseRequirement
             // Field count: 1

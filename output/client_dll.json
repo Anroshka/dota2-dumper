@@ -13656,7 +13656,8 @@
       "CDOTA_Modifier_DC_Tesla_Coil": {
         "fields": {
           "attack_rate": 6940,
-          "m_nFXIndex": 6952,
+          "explode_on_expire": 6952,
+          "m_nFXIndex": 6956,
           "root_duration": 6948,
           "search_interval": 6936,
           "zap_radius": 6944
@@ -15916,6 +15917,7 @@
       "CDOTA_Modifier_DarkCarnival_Roshan_Moving": {
         "fields": {
           "m_bFinalRoared": 6937,
+          "m_bFlyingRoared": 6938,
           "m_bLateRoared": 6936
         },
         "metadata": [],
@@ -22904,7 +22906,8 @@
       "CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome_Chain": {
         "fields": {
           "attach_detect_radius": 6940,
-          "extra_bombs": 6936
+          "extra_bombs": 6936,
+          "launch_interval": 6944
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -25019,7 +25022,9 @@
         "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_SpareCoil": {
-        "fields": {},
+        "fields": {
+          "bonus_explosion_radius": 6936
+        },
         "metadata": [],
         "parent": "CDOTA_Buff_Souvenir"
       },
@@ -32232,8 +32237,9 @@
           "debuff_duration": 6944,
           "flurry_bonus_attack_speed": 6936,
           "m_bBonusSpeed": 6952,
-          "m_bIsDoingFlurryAttack": 6960,
-          "m_bIsDoingFlurryPulseAttack": 6961,
+          "m_bIsDoingFlurryAttack": 6961,
+          "m_bIsDoingFlurryPulseAttack": 6962,
+          "m_bPVEOverheadNumbers": 6960,
           "m_bShouldConsiderSilence": 6968,
           "m_fLastAttackTime": 6964,
           "m_nFXStackIndex": 6956,
@@ -34102,7 +34108,9 @@
         "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Muerta_Supernatural_DC": {
-        "fields": {},
+        "fields": {
+          "spell_amp_per_round": 6936
+        },
         "metadata": [],
         "parent": "CDOTA_Buff"
       },
@@ -44417,30 +44425,36 @@
       },
       "CDOTA_Modifier_VoidSpirit_AetherRemnant_Unit_DC": {
         "fields": {
-          "activation_delay": 7068,
-          "artifice_duration_override": 7108,
-          "artifice_pct_effectiveness": 7112,
-          "bIsArtifice": 7104,
-          "duration": 7052,
-          "impact_damage": 7060,
-          "m_bActivated": 7116,
-          "m_bHasShardWatchPath": 7072,
-          "m_bShardWatchPathSpent": 7074,
-          "m_bWatchPathSpent": 7073,
-          "m_flRotation": 7120,
-          "m_hPulledUnits": 7080,
+          "activation_delay": 7100,
+          "artifice_duration_override": 7184,
+          "artifice_pct_effectiveness": 7188,
+          "bIsArtifice": 7180,
+          "duration": 7084,
+          "impact_damage": 7092,
+          "m_bActivated": 7192,
+          "m_bHasShardWatchPath": 7104,
+          "m_bPulling": 7160,
+          "m_bShardWatchPathSpent": 7106,
+          "m_bWatchPathSpent": 7105,
+          "m_flPullEndTime": 7164,
+          "m_flRotation": 7196,
+          "m_hCaughtUnits": 7136,
+          "m_hPulledUnits": 7112,
           "m_hShardWatchPathThinkers": 6976,
           "m_hWatchPathThinkers": 6952,
           "m_nBeamFXIndex": 7000,
-          "m_nHeroFXIndex": 7008,
+          "m_nChannelFigureFXIndex": 7008,
+          "m_nHeroFXIndex": 7040,
           "m_nShardBeamFXIndex": 7004,
-          "m_nViewerIDs": 7016,
-          "m_nViewerTeam": 7040,
+          "m_nViewerIDs": 7048,
+          "m_nViewerTeam": 7072,
           "m_vFacingDir": 6936,
-          "pull_duration": 7064,
-          "remnant_watch_distance": 7044,
-          "remnant_watch_radius": 7048,
-          "watch_path_vision_radius": 7056
+          "m_vPullCatchCenter": 7168,
+          "m_vecTriggeredBeamFX": 7016,
+          "pull_duration": 7096,
+          "remnant_watch_distance": 7076,
+          "remnant_watch_radius": 7080,
+          "watch_path_vision_radius": 7088
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -44540,6 +44554,14 @@
         "fields": {
           "damage_stat_bonus_pct": 6940,
           "secondary_stat_bonus_pct": 6936
+        },
+        "metadata": [],
+        "parent": "CDOTA_Buff"
+      },
+      "CDOTA_Modifier_VoidSpirit_ResonantPulse_AstralMark_DC": {
+        "fields": {
+          "movement_slow_pct": 6936,
+          "pop_damage": 6940
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -45048,6 +45070,13 @@
         },
         "metadata": [],
         "parent": "CDOTA_Modifier_Stunned"
+      },
+      "CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC": {
+        "fields": {
+          "stun_damage_amp_pct": 6936
+        },
+        "metadata": [],
+        "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Windrunner_ShackleShot_SelfDamageBuff": {
         "fields": {},

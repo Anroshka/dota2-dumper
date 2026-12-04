@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-03 09:28:57.774123200 UTC
+// 2026-12-04 02:19:06.736412 UTC
 
 #pragma once
 
@@ -10,12 +10,12 @@ namespace dota2_dumper {
     namespace offsets {
         // Module: client.dll
         namespace client_dll {
-            constexpr std::ptrdiff_t dwEntityList = 0x71709E0;
-            constexpr std::ptrdiff_t dwGameEntitySystem = 0x71709E0;
+            constexpr std::ptrdiff_t dwEntityList = 0x7174E30;
+            constexpr std::ptrdiff_t dwGameEntitySystem = 0x7174E30;
             constexpr std::ptrdiff_t dwGameEntitySystem_entityCount = 0x20C0;
-            constexpr std::ptrdiff_t dwGameRules = 0x6DD8330;
-            constexpr std::ptrdiff_t dwGlobalVars = 0x6595140;
-            constexpr std::ptrdiff_t dwViewRender = 0x6DDF1B8;
+            constexpr std::ptrdiff_t dwGameRules = 0x6DDC7B0;
+            constexpr std::ptrdiff_t dwGlobalVars = 0x6599440;
+            constexpr std::ptrdiff_t dwViewRender = 0x6DE3638;
         }
         // Module: engine2.dll
         namespace engine2_dll {

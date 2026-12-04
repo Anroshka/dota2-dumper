@@ -2750,11 +2750,11 @@
           "m_LimitedTimeOfferItems": 400,
           "m_bRollOverUnearnedGold": 120,
           "m_bRollOverUnearnedXP": 121,
-          "m_flAffixAbilityRollWeight": 912,
+          "m_flAffixAbilityRollWeight": 920,
           "m_flAffixEnchantmentScrollPriceMultiplier": 316,
-          "m_flAffixInnateRollWeight": 920,
-          "m_flAffixShardScepterAbilityRollWeight": 916,
-          "m_flAffixSouvenirRollWeight": 924,
+          "m_flAffixInnateRollWeight": 928,
+          "m_flAffixShardScepterAbilityRollWeight": 924,
+          "m_flAffixSouvenirRollWeight": 932,
           "m_flAlreadySeenNotBoughtWeightMultiplier": 284,
           "m_flAntiqueUpgradeItemWeightEffectiveness": 332,
           "m_flAntiqueWeightMultiplier": 328,
@@ -2767,24 +2767,24 @@
           "m_flEliteBonusHealth": 672,
           "m_flEliteBonusHealthPerRound": 676,
           "m_flEliteBonusModelScalePct": 680,
-          "m_flEliteChestTeleportDelay": 864,
+          "m_flEliteChestTeleportDelay": 872,
           "m_flEscalatingLegendaryAffixChance": 304,
           "m_flExcludedInCraftablesCompletableRecipeWeightMultiplier": 272,
           "m_flHoldoutPredictedTrashPerSecond": 596,
           "m_flIdleEnemyAggroInterval": 64,
-          "m_flIncreasedWeightForAbilityAffixPerAffix": 904,
-          "m_flIncreasedWeightForShardScepterAffixes": 908,
-          "m_flItemAffixChanceInAugmentSlot": 984,
+          "m_flIncreasedWeightForAbilityAffixPerAffix": 912,
+          "m_flIncreasedWeightForShardScepterAffixes": 916,
+          "m_flItemAffixChanceInAugmentSlot": 992,
           "m_flLimitedTimeOfferMaxCostPercentOfGold": 500,
           "m_flLimitedTimeOfferPriceDiscount": 488,
           "m_flLimitedTimeOfferShardChance": 496,
           "m_flLimitedTimeOfferSouvenirChance": 492,
           "m_flLowCostThresholdPercentage": 296,
           "m_flLowCostUpgradedItemWeightMultiplier": 292,
-          "m_flNonAbilityAffixChanceForComponents": 952,
+          "m_flNonAbilityAffixChanceForComponents": 960,
           "m_flNotAffordableRerollWeightMultiplier": 280,
           "m_flNotAffordableWeightMultiplier": 276,
-          "m_flOptionalObjectiveSpawnDelay": 1096,
+          "m_flOptionalObjectiveSpawnDelay": 1104,
           "m_flPlayerBattleDamageToGoldFactor": 44,
           "m_flPlayerRespawnInvulnerabilityTime": 32,
           "m_flPlayerRespawnTime": 28,
@@ -2795,6 +2795,8 @@
           "m_flRareAffixChance": 308,
           "m_flRoshanFinalMoveSpeedGrowthDelay": 808,
           "m_flRoshanFinalMoveSpeedGrowthMultiplier": 812,
+          "m_flRoshanFlyingMoveSpeedGrowthDelay": 816,
+          "m_flRoshanFlyingMoveSpeedGrowthMultiplier": 820,
           "m_flRoshanLateMoveSpeedGrowthDelay": 800,
           "m_flRoshanLateMoveSpeedGrowthMultiplier": 804,
           "m_flRoshanMoveSpeedGrowthPerSecond": 796,
@@ -2803,7 +2805,7 @@
           "m_flTomeIncrementingChanceMultiplier": 324,
           "m_flTomeStartingChanceMultiplier": 320,
           "m_flUncommonAffixChance": 312,
-          "m_mapEliteChestRewardWeights": 824,
+          "m_mapEliteChestRewardWeights": 832,
           "m_mapLimitedTimeSlotTypeToWeight": 448,
           "m_nAirlockButtonTimerWarningSeconds": 584,
           "m_nAirlockTimeLimit": 512,
@@ -2811,9 +2813,9 @@
           "m_nAscensionAffixGoldCostIncreaseMinLevel": 656,
           "m_nAscensionReducedScalingStartLevel": 648,
           "m_nAugmentEldritchStartingAscension": 668,
-          "m_nBossEliteHealthPct": 900,
+          "m_nBossEliteHealthPct": 908,
           "m_nBossKillBonusPercentage": 188,
-          "m_nBossRewardThresholdCount": 896,
+          "m_nBossRewardThresholdCount": 904,
           "m_nBreakableSpawnTime": 60,
           "m_nCarnivalTicketsForAscensionUnlock": 232,
           "m_nCarnivalTicketsForFirstForm": 224,
@@ -2826,33 +2828,33 @@
           "m_nCombatXPMaxRoundedUpExcessRemovedPct": 116,
           "m_nCombatXPRewardPctAfterPoolExhausted": 108,
           "m_nCrateBonusChickenChance": 68,
-          "m_nEliteAffixDropCount": 820,
+          "m_nEliteAffixDropCount": 828,
           "m_nEliteBonusCreatureLevels": 784,
           "m_nEliteBonusCreatureLevelsPerAscensionLevel": 788,
-          "m_nEliteChestAffixesPerPlayer": 868,
-          "m_nEliteChestGold": 876,
-          "m_nEliteChestGoldPerRound": 884,
-          "m_nEliteChestLives": 872,
-          "m_nEliteChestTomePrimaryStat": 888,
-          "m_nEliteChestTomeUniversalStat": 892,
-          "m_nEliteChestVariantGold": 880,
-          "m_nEliteRewardWeightMultiplier": 816,
+          "m_nEliteChestAffixesPerPlayer": 876,
+          "m_nEliteChestGold": 884,
+          "m_nEliteChestGoldPerRound": 892,
+          "m_nEliteChestLives": 880,
+          "m_nEliteChestTomePrimaryStat": 896,
+          "m_nEliteChestTomeUniversalStat": 900,
+          "m_nEliteChestVariantGold": 888,
+          "m_nEliteRewardWeightMultiplier": 824,
           "m_nEliteTrashBonusCreatureLevels": 792,
-          "m_nEventNPCGoldRewardBase": 1016,
-          "m_nEventNPCGoldRewardIncrement": 1020,
+          "m_nEventNPCGoldRewardBase": 1024,
+          "m_nEventNPCGoldRewardIncrement": 1028,
           "m_nHoldoutAirlockFloodCaptainsPerGroup": 636,
           "m_nHoldoutAirlockFloodGroups": 632,
           "m_nHoldoutAirlockFloodTrash": 628,
           "m_nHoldoutTrashAliveTarget": 592,
           "m_nHoldoutTrashWaveGroupSplit": 624,
-          "m_nInnateMeleeDamageBlockAmount": 1180,
-          "m_nInnateMeleeDamageBlockPct": 1176,
-          "m_nInnateMeleeDamageBlockPerLevel": 1184,
-          "m_nInnateMeleeDamageBlockPerLevelPerAscension": 1188,
-          "m_nLifeEscalatingPrice": 1164,
-          "m_nLifeMaxPrice": 1172,
-          "m_nLifePrice": 1160,
-          "m_nLifePriceIncreasePerAscension": 1168,
+          "m_nInnateMeleeDamageBlockAmount": 1188,
+          "m_nInnateMeleeDamageBlockPct": 1184,
+          "m_nInnateMeleeDamageBlockPerLevel": 1192,
+          "m_nInnateMeleeDamageBlockPerLevelPerAscension": 1196,
+          "m_nLifeEscalatingPrice": 1172,
+          "m_nLifeMaxPrice": 1180,
+          "m_nLifePrice": 1168,
+          "m_nLifePriceIncreasePerAscension": 1176,
           "m_nLimitedTimeOfferLateRoundMinItemCost": 508,
           "m_nLimitedTimeOfferLateRoundStart": 504,
           "m_nMaxEnemiesAlive": 588,
@@ -2867,39 +2869,39 @@
           "m_nPlayerMaxHealthLostPerNoRespawnDeath": 36,
           "m_nPlayerMaxRespawns": 24,
           "m_nPlayerStartingRespawns": 20,
-          "m_nRerollEscalatingCost": 1196,
-          "m_nRerollQuadraticCost": 1200,
-          "m_nRerollStartingCost": 1192,
+          "m_nRerollEscalatingCost": 1204,
+          "m_nRerollQuadraticCost": 1208,
+          "m_nRerollStartingCost": 1200,
           "m_nRollOverMinPct": 128,
           "m_nRollOverPctReductionPerAscension": 124,
-          "m_nScepterPrice": 1208,
-          "m_nShardPrice": 1204,
+          "m_nScepterPrice": 1216,
+          "m_nShardPrice": 1212,
           "m_nShopMaxItems": 240,
           "m_nShopMaxRelicOffers": 252,
           "m_nShopMaxUpgradeOffers": 244,
           "m_nShopMinimumUpgradeCandidates": 248,
           "m_nSouvenirEldritchStartingAscension": 664,
           "m_nTightRopeLifeLeftAmount": 52,
-          "m_nTomeEscalatingCost": 1156,
-          "m_nTomeStartingCost": 1152,
+          "m_nTomeEscalatingCost": 1164,
+          "m_nTomeStartingCost": 1160,
           "m_unGameModeID": 0,
           "m_vecAirlockButtonTimerDurations": 560,
-          "m_vecComponentItemAffixWeights": 960,
+          "m_vecComponentItemAffixWeights": 968,
           "m_vecDefaultAffixGoldCosts": 368,
           "m_vecEliteNameLocTokens": 736,
           "m_vecEliteSurnameLocTokens": 760,
           "m_vecEnchantmentScrollLevelWeights": 344,
           "m_vecHoldoutHeavySpawnTimes": 600,
-          "m_vecMaxIncreasedWeightForAffix": 928,
-          "m_vecOptionalObjectiveRoundGroups": 1048,
-          "m_vecOptionalObjectiveVIPs": 1024,
-          "m_vecOptionalObjectives": 1072,
-          "m_vecPlaytestHeroes": 992,
+          "m_vecMaxIncreasedWeightForAffix": 936,
+          "m_vecOptionalObjectiveRoundGroups": 1056,
+          "m_vecOptionalObjectiveVIPs": 1032,
+          "m_vecOptionalObjectives": 1080,
+          "m_vecPlaytestHeroes": 1000,
           "m_vecRoundGoldBonusPctPerAscension": 136,
           "m_vecRoundNameLocTokens": 520,
-          "m_vecRounds": 1216,
-          "m_vecScheduledAirlockEventNPCGroups": 1128,
-          "m_vecScheduledAirlockEventNPCs": 1104,
+          "m_vecRounds": 1224,
+          "m_vecScheduledAirlockEventNPCGroups": 1136,
+          "m_vecScheduledAirlockEventNPCs": 1112,
           "m_vecScoreThresholds": 200
         },
         "metadata": [
@@ -19438,30 +19440,32 @@
       },
       "CDOTA_BaseNPC_CreatureDC": {
         "fields": {
-          "m_AbandonOrderTime": 7080,
-          "m_NextBossLaughTime": 7100,
-          "m_NextRetreatTime": 7108,
-          "m_WaitUntilTime": 7084,
-          "m_bIsElite": 7112,
-          "m_bSpokeBossIntro": 7104,
-          "m_flWaitAfterAbilityTime": 7088,
-          "m_hOrderAbility": 7092,
-          "m_nEliteNameIndex": 7116,
-          "m_nEliteSurnameIndex": 7120,
-          "m_nEliteTypeMask": 7124,
-          "m_nOptionalObjectiveVIPIndex": 7128,
-          "m_nRewardWeight": 7096
+          "m_AbandonOrderTime": 7088,
+          "m_NextBossLaughTime": 7108,
+          "m_NextRetreatTime": 7116,
+          "m_WaitUntilTime": 7092,
+          "m_bIsElite": 7120,
+          "m_bIsSpeaking": 7080,
+          "m_bSpokeBossIntro": 7112,
+          "m_flLastSpeakTime": 7084,
+          "m_flWaitAfterAbilityTime": 7096,
+          "m_hOrderAbility": 7100,
+          "m_nEliteNameIndex": 7124,
+          "m_nEliteSurnameIndex": 7128,
+          "m_nEliteTypeMask": 7132,
+          "m_nOptionalObjectiveVIPIndex": 7136,
+          "m_nRewardWeight": 7104
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_Creature"
       },
       "CDOTA_BaseNPC_CreatureDCBoss": {
         "fields": {
-          "m_bSeenAnyEnemy": 7200,
-          "m_flAggroAcquireRange": 7188,
-          "m_flAutoAttackOrderTimeout": 7192,
-          "m_flInitialAcquireRange": 7184,
-          "m_nLastHealthPct": 7196
+          "m_bSeenAnyEnemy": 7208,
+          "m_flAggroAcquireRange": 7196,
+          "m_flAutoAttackOrderTimeout": 7200,
+          "m_flInitialAcquireRange": 7192,
+          "m_nLastHealthPct": 7204
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -20128,7 +20132,7 @@
       },
       "CDOTA_DarkCarnival_FunhouseEventNPC": {
         "fields": {
-          "m_bOptionalObjectiveReward": 6904,
+          "m_bOptionalObjectiveReward": 6936,
           "m_bShopMode": 6696,
           "m_mapInteractionStartPos": 6840,
           "m_mapPendingPlayerArrowFXIndex": 6808,
@@ -20140,7 +20144,7 @@
       },
       "CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith": {
         "fields": {
-          "m_bReturnVisit": 6912
+          "m_bReturnVisit": 6944
         },
         "metadata": [],
         "parent": "CDOTA_DarkCarnival_FunhouseEventNPC"
@@ -20212,8 +20216,8 @@
       },
       "CDOTA_DarkCarnival_FunhouseEventNPC_SouvenirDealer": {
         "fields": {
-          "m_mapEldritchAffixIDs": 6920,
-          "m_nAugmentLevel": 6912
+          "m_mapEldritchAffixIDs": 6952,
+          "m_nAugmentLevel": 6944
         },
         "metadata": [],
         "parent": "CDOTA_DarkCarnival_FunhouseEventNPC"
@@ -31339,8 +31343,9 @@
       "CDOTA_Modifier_DC_Tesla_Coil": {
         "fields": {
           "attack_rate": 6944,
+          "explode_on_expire": 6956,
           "m_flNextAttackTime": 6940,
-          "m_nFXIndex": 6956,
+          "m_nFXIndex": 6960,
           "root_duration": 6952,
           "search_interval": 6936,
           "zap_radius": 6948
@@ -33961,21 +33966,22 @@
       },
       "CDOTA_Modifier_DarkCarnival_RollingGlobe_Thinker": {
         "fields": {
-          "catch_height": 6996,
-          "catch_radius": 7000,
-          "drop_height": 6992,
-          "fall_depth": 7008,
-          "fall_duration": 7004,
+          "catch_height": 7000,
+          "catch_radius": 7004,
+          "drop_height": 6996,
+          "fall_depth": 7012,
+          "fall_duration": 7008,
           "m_bRetired": 6948,
-          "m_flFallOffStartZ": 6960,
-          "m_flFallOffTime": 6976,
+          "m_flFallOffStartZ": 6964,
+          "m_flFallOffTime": 6980,
           "m_flFallSpeed": 6952,
-          "m_flLastThinkTime": 6980,
-          "m_flModelScale": 6956,
+          "m_flLastThinkTime": 6984,
+          "m_flModelScale": 6960,
+          "m_flWindScale": 6956,
           "m_hArena": 6936,
-          "m_nDropFX": 6984,
-          "m_nShadowFX": 6988,
-          "m_vFallOffVelocity": 6964
+          "m_nDropFX": 6988,
+          "m_nShadowFX": 6992,
+          "m_vFallOffVelocity": 6968
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -33983,6 +33989,7 @@
       "CDOTA_Modifier_DarkCarnival_Roshan_Moving": {
         "fields": {
           "m_bFinalRoared": 6937,
+          "m_bFlyingRoared": 6938,
           "m_bLateRoared": 6936
         },
         "metadata": [],
@@ -41421,22 +41428,25 @@
         "fields": {
           "attach_detect_radius": 6940,
           "extra_bombs": 6936,
-          "m_bChainReserved": 6968,
-          "m_bSpawnedChildren": 6969,
-          "m_nGeneration": 6972,
-          "m_vecBlacklist": 6944
+          "launch_interval": 6944,
+          "m_bChainReserved": 6976,
+          "m_bSpawnedChildren": 6977,
+          "m_nGeneration": 6980,
+          "m_vecBlacklist": 6952
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome_Toss": {
         "fields": {
-          "m_bHorizontalMotionInterrupted": 6992,
-          "m_bLanded": 6993,
+          "m_bHorizontalMotionInterrupted": 6996,
+          "m_bLanded": 6998,
+          "m_bLaunched": 6997,
           "m_flCurrentTimeHoriz": 6984,
           "m_flCurrentTimeVert": 6988,
           "m_flInitialVelocityZ": 6976,
           "m_flPredictedTotalTime": 6980,
+          "m_flTossDuration": 6992,
           "m_hChainTarget": 6936,
           "m_vHorizontalVelocity": 6964,
           "m_vLandPosition": 6952,
@@ -43698,7 +43708,9 @@
         "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_SpareCoil": {
-        "fields": {},
+        "fields": {
+          "bonus_explosion_radius": 6944
+        },
         "metadata": [],
         "parent": "CDOTA_Buff_Souvenir"
       },
@@ -51145,8 +51157,9 @@
           "debuff_duration": 6944,
           "flurry_bonus_attack_speed": 6936,
           "m_bBonusSpeed": 6952,
-          "m_bIsDoingFlurryAttack": 6960,
-          "m_bIsDoingFlurryPulseAttack": 6961,
+          "m_bIsDoingFlurryAttack": 6961,
+          "m_bIsDoingFlurryPulseAttack": 6962,
+          "m_bPVEOverheadNumbers": 6960,
           "m_bShouldConsiderSilence": 6968,
           "m_fLastAttackTime": 6964,
           "m_nFXStackIndex": 6956,
@@ -53104,7 +53117,8 @@
       },
       "CDOTA_Modifier_Muerta_Supernatural_DC": {
         "fields": {
-          "m_bDiedThisRound": 6936
+          "m_bDiedThisRound": 6940,
+          "spell_amp_per_round": 6936
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -64034,30 +64048,36 @@
       },
       "CDOTA_Modifier_VoidSpirit_AetherRemnant_Unit_DC": {
         "fields": {
-          "activation_delay": 7068,
-          "artifice_duration_override": 7108,
-          "artifice_pct_effectiveness": 7112,
-          "bIsArtifice": 7104,
-          "duration": 7052,
-          "impact_damage": 7060,
-          "m_bActivated": 7116,
-          "m_bHasShardWatchPath": 7072,
-          "m_bShardWatchPathSpent": 7074,
-          "m_bWatchPathSpent": 7073,
-          "m_flRotation": 7120,
-          "m_hPulledUnits": 7080,
+          "activation_delay": 7100,
+          "artifice_duration_override": 7184,
+          "artifice_pct_effectiveness": 7188,
+          "bIsArtifice": 7180,
+          "duration": 7084,
+          "impact_damage": 7092,
+          "m_bActivated": 7192,
+          "m_bHasShardWatchPath": 7104,
+          "m_bPulling": 7160,
+          "m_bShardWatchPathSpent": 7106,
+          "m_bWatchPathSpent": 7105,
+          "m_flPullEndTime": 7164,
+          "m_flRotation": 7196,
+          "m_hCaughtUnits": 7136,
+          "m_hPulledUnits": 7112,
           "m_hShardWatchPathThinkers": 6976,
           "m_hWatchPathThinkers": 6952,
           "m_nBeamFXIndex": 7000,
-          "m_nHeroFXIndex": 7008,
+          "m_nChannelFigureFXIndex": 7008,
+          "m_nHeroFXIndex": 7040,
           "m_nShardBeamFXIndex": 7004,
-          "m_nViewerIDs": 7016,
-          "m_nViewerTeam": 7040,
+          "m_nViewerIDs": 7048,
+          "m_nViewerTeam": 7072,
           "m_vFacingDir": 6936,
-          "pull_duration": 7064,
-          "remnant_watch_distance": 7044,
-          "remnant_watch_radius": 7048,
-          "watch_path_vision_radius": 7056
+          "m_vPullCatchCenter": 7168,
+          "m_vecTriggeredBeamFX": 7016,
+          "pull_duration": 7096,
+          "remnant_watch_distance": 7076,
+          "remnant_watch_radius": 7080,
+          "watch_path_vision_radius": 7088
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -64157,6 +64177,14 @@
         "fields": {
           "damage_stat_bonus_pct": 6940,
           "secondary_stat_bonus_pct": 6936
+        },
+        "metadata": [],
+        "parent": "CDOTA_Buff"
+      },
+      "CDOTA_Modifier_VoidSpirit_ResonantPulse_AstralMark_DC": {
+        "fields": {
+          "movement_slow_pct": 6936,
+          "pop_damage": 6940
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -64696,6 +64724,13 @@
         },
         "metadata": [],
         "parent": "CDOTA_Modifier_Stunned"
+      },
+      "CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC": {
+        "fields": {
+          "stun_damage_amp_pct": 6936
+        },
+        "metadata": [],
+        "parent": "CDOTA_Buff"
       },
       "CDOTA_Modifier_Windrunner_ShackleShot_SelfDamageBuff": {
         "fields": {},
@@ -65932,16 +65967,16 @@
       },
       "CDOTA_Unit_Aghanim": {
         "fields": {
-          "m_bHasLeveledUp": 7305,
-          "m_bRambleFinished": 7284,
-          "m_bReturnHome": 7304,
-          "m_flNextLaughTime": 7280,
-          "m_nAttackPatternIndex": 7288,
-          "m_nCurrentAttacksBetweenTeleport": 7296,
-          "m_nNumAttacksBeforeTeleport": 7300,
-          "m_nPhaseIndex": 7292,
-          "m_vHomePosition": 7256,
-          "m_vLastBlinkLocation": 7268
+          "m_bHasLeveledUp": 7313,
+          "m_bRambleFinished": 7292,
+          "m_bReturnHome": 7312,
+          "m_flNextLaughTime": 7288,
+          "m_nAttackPatternIndex": 7296,
+          "m_nCurrentAttacksBetweenTeleport": 7304,
+          "m_nNumAttacksBeforeTeleport": 7308,
+          "m_nPhaseIndex": 7300,
+          "m_vHomePosition": 7264,
+          "m_vLastBlinkLocation": 7276
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDCBoss"
@@ -65989,7 +66024,7 @@
       },
       "CDOTA_Unit_Axe_Automaton": {
         "fields": {
-          "m_bActivated": 7136
+          "m_bActivated": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66032,30 +66067,30 @@
       },
       "CDOTA_Unit_Cogliacci": {
         "fields": {
-          "m_BoxBreakWaitEndTime": 7568,
-          "m_bDefeated": 7507,
-          "m_bDying": 7508,
-          "m_bHasEndingCameraYaw": 7514,
-          "m_bHasLeveledUp": 7505,
-          "m_bInVictorySequence": 7511,
-          "m_bMovedToStartPosition": 7509,
-          "m_bReturnHome": 7504,
-          "m_bTransformationPending": 7506,
-          "m_bTransformationRideIssued": 7510,
-          "m_bUsesTransformedHealth": 7513,
-          "m_bVictoryPose": 7512,
-          "m_flEndingCameraYaw": 7516,
-          "m_nAttackPatternIndex": 7484,
-          "m_nCurrentAttacksBetweenRides": 7496,
-          "m_nNumAttacksBeforeRide": 7500,
-          "m_nPhaseIndex": 7488,
-          "m_vForceRideLocation": 7472,
-          "m_vHomePosition": 7448,
-          "m_vLastRideLocation": 7460,
-          "m_vRidePosE": 7412,
-          "m_vRidePosN": 7400,
-          "m_vRidePosS": 7424,
-          "m_vRidePosW": 7436
+          "m_BoxBreakWaitEndTime": 7576,
+          "m_bDefeated": 7515,
+          "m_bDying": 7516,
+          "m_bHasEndingCameraYaw": 7522,
+          "m_bHasLeveledUp": 7513,
+          "m_bInVictorySequence": 7519,
+          "m_bMovedToStartPosition": 7517,
+          "m_bReturnHome": 7512,
+          "m_bTransformationPending": 7514,
+          "m_bTransformationRideIssued": 7518,
+          "m_bUsesTransformedHealth": 7521,
+          "m_bVictoryPose": 7520,
+          "m_flEndingCameraYaw": 7524,
+          "m_nAttackPatternIndex": 7492,
+          "m_nCurrentAttacksBetweenRides": 7504,
+          "m_nNumAttacksBeforeRide": 7508,
+          "m_nPhaseIndex": 7496,
+          "m_vForceRideLocation": 7480,
+          "m_vHomePosition": 7456,
+          "m_vLastRideLocation": 7468,
+          "m_vRidePosE": 7420,
+          "m_vRidePosN": 7408,
+          "m_vRidePosS": 7432,
+          "m_vRidePosW": 7444
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDCBoss"
@@ -66112,8 +66147,8 @@
       },
       "CDOTA_Unit_DarkCarnival_Broodmother": {
         "fields": {
-          "m_DragUntilTime": 7140,
-          "m_PatrolUntilTime": 7136
+          "m_DragUntilTime": 7148,
+          "m_PatrolUntilTime": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66130,7 +66165,7 @@
       },
       "CDOTA_Unit_DarkCarnival_CosmicJelly": {
         "fields": {
-          "m_hAcidPool": 7136
+          "m_hAcidPool": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66152,7 +66187,7 @@
       },
       "CDOTA_Unit_DarkCarnival_FrogShaman": {
         "fields": {
-          "m_hTarget": 7136
+          "m_hTarget": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66164,15 +66199,15 @@
       },
       "CDOTA_Unit_DarkCarnival_MonkeyKing": {
         "fields": {
-          "m_flNextTreeHopTime": 7136
+          "m_flNextTreeHopTime": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
       },
       "CDOTA_Unit_DarkCarnival_NyxAssassin": {
         "fields": {
-          "m_bHasAggroed": 7136,
-          "m_nLastHealth": 7140
+          "m_bHasAggroed": 7144,
+          "m_nLastHealth": 7148
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66189,7 +66224,7 @@
       },
       "CDOTA_Unit_DarkCarnival_SplittingHorror": {
         "fields": {
-          "m_bHasAggroed": 7136
+          "m_bHasAggroed": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66201,14 +66236,14 @@
       },
       "CDOTA_Unit_DarkCarnival_SubmergeFrog": {
         "fields": {
-          "m_bHasBurrowed": 7149,
-          "m_bHasEmergeGoalPos": 7150,
-          "m_bSawFirstHero": 7148,
-          "m_flTimeBeforeFirstBurrow": 7144,
-          "m_flTimeOfLastBurrow": 7140,
-          "m_flTimeSawFirstHero": 7136,
-          "m_hEmergeTarget": 7164,
-          "m_vEmergeGoalPos": 7152
+          "m_bHasBurrowed": 7157,
+          "m_bHasEmergeGoalPos": 7158,
+          "m_bSawFirstHero": 7156,
+          "m_flTimeBeforeFirstBurrow": 7152,
+          "m_flTimeOfLastBurrow": 7148,
+          "m_flTimeSawFirstHero": 7144,
+          "m_hEmergeTarget": 7172,
+          "m_vEmergeGoalPos": 7160
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -66220,14 +66255,14 @@
       },
       "CDOTA_Unit_DarkCarnival_UndeadOgreSeal": {
         "fields": {
-          "m_bHasAggroed": 7136
+          "m_bHasAggroed": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
       },
       "CDOTA_Unit_DarkCarnival_UndeadTusk": {
         "fields": {
-          "m_flNextBoneBallRollTime": 7136
+          "m_flNextBoneBallRollTime": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -67068,18 +67103,18 @@
       },
       "CDOTA_Unit_Lich_Automaton": {
         "fields": {
-          "m_bActivated": 7160,
-          "m_nHypothermiaCasts": 7168,
-          "m_nHypothermiaTriggers": 7164
+          "m_bActivated": 7168,
+          "m_nHypothermiaCasts": 7176,
+          "m_nHypothermiaTriggers": 7172
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
       },
       "CDOTA_Unit_LifeStealer_Automaton": {
         "fields": {
-          "m_bActivated": 7136,
-          "m_bIsTeethy": 7138,
-          "m_bTeethyResolved": 7137
+          "m_bActivated": 7144,
+          "m_bIsTeethy": 7146,
+          "m_bTeethyResolved": 7145
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -67115,18 +67150,18 @@
       },
       "CDOTA_Unit_Morphling_Automaton": {
         "fields": {
-          "m_StrRingImpactTime": 7224,
-          "m_TransformFinishTime": 7168,
-          "m_bActivated": 7145,
-          "m_bEnraged": 7172,
-          "m_bStrRingPending": 7220,
-          "m_bStrTransformPending": 7164,
-          "m_bTargetedBySpell": 7144,
-          "m_hReplicatingOtherHeroModel": 7136,
-          "m_nAgiAdaptiveStrikeCasts": 7160,
-          "m_nMorphsThisCycle": 7180,
-          "m_nNextMorphIndex": 7188,
-          "m_nStrRingIndex": 7216
+          "m_StrRingImpactTime": 7232,
+          "m_TransformFinishTime": 7176,
+          "m_bActivated": 7153,
+          "m_bEnraged": 7180,
+          "m_bStrRingPending": 7228,
+          "m_bStrTransformPending": 7172,
+          "m_bTargetedBySpell": 7152,
+          "m_hReplicatingOtherHeroModel": 7144,
+          "m_nAgiAdaptiveStrikeCasts": 7168,
+          "m_nMorphsThisCycle": 7188,
+          "m_nNextMorphIndex": 7196,
+          "m_nStrRingIndex": 7224
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -67151,7 +67186,7 @@
       },
       "CDOTA_Unit_PieCatapult": {
         "fields": {
-          "m_eLastGameState": 7136
+          "m_eLastGameState": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -67163,10 +67198,10 @@
       },
       "CDOTA_Unit_Pugna_Automaton": {
         "fields": {
-          "m_bActivated": 7165,
-          "m_bAppliedInitialCooldowns": 7164,
-          "m_flDamageTowardSwapCooldown": 7168,
-          "m_nLifeDrainStage": 7160
+          "m_bActivated": 7173,
+          "m_bAppliedInitialCooldowns": 7172,
+          "m_flDamageTowardSwapCooldown": 7176,
+          "m_nLifeDrainStage": 7168
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -67235,8 +67270,8 @@
       },
       "CDOTA_Unit_Sven_Automaton": {
         "fields": {
-          "m_ActivatedTime": 7140,
-          "m_bActivated": 7136
+          "m_ActivatedTime": 7148,
+          "m_bActivated": 7144
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDC"
@@ -67273,11 +67308,11 @@
       },
       "CDOTA_Unit_Tidehunter_Automaton": {
         "fields": {
-          "m_flPhaseStartTime": 7248,
-          "m_nCurPattern": 7236,
-          "m_nCurPhase": 7232,
-          "m_nPhaseTimerPattern": 7240,
-          "m_nPhaseTimerPhase": 7244
+          "m_flPhaseStartTime": 7256,
+          "m_nCurPattern": 7244,
+          "m_nCurPhase": 7240,
+          "m_nPhaseTimerPattern": 7248,
+          "m_nPhaseTimerPhase": 7252
         },
         "metadata": [],
         "parent": "CDOTA_BaseNPC_CreatureDCBoss"
@@ -85408,6 +85443,7 @@
           "k_EMsgGCToGCUpdateAccountChatBan": 7221,
           "k_EMsgGCToGCUpdateAccountInfo": 8196,
           "k_EMsgGCToGCUpdateMatchManagementStats": 7414,
+          "k_EMsgGCToGCUpdateMatchManagementStatsInternal": 7421,
           "k_EMsgGCToGCUpdateMatchmakingStats": 7415,
           "k_EMsgGCToGCUpdatePlayerPennantCounts": 7378,
           "k_EMsgGCToGCUpdatePlayerPredictions": 7561,
