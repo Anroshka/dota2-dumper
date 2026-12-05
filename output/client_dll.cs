@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-04 02:19:06.736412 UTC
+// 2026-12-05 06:33:53.429829100 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: client.dll
@@ -472,7 +472,7 @@ namespace Dota2Dumper.Schemas {
             k_EPartyBeaconType_Joinable = 0x1
         }
         // Alignment: 4
-        // Member count: 25
+        // Member count: 27
         public enum EOverworldFortuneReward : uint {
             k_eOverworldFortuneReward_Invalid = 0x0,
             k_eOverworldFortuneReward_RandomToken = 0x1,
@@ -498,7 +498,9 @@ namespace Dota2Dumper.Schemas {
             k_eOverworldFortuneReward_LastHeroPlayedTokens = 0x15,
             k_eOverworldFortuneReward_CandyworksReroll = 0x16,
             k_eOverworldFortuneReward_BlessingsCurrencySmall = 0x17,
-            k_eOverworldFortuneReward_BlessingsCurrencyLarge = 0x18
+            k_eOverworldFortuneReward_BlessingsCurrencyLarge = 0x18,
+            k_eOverworldFortuneReward_BlessingsCurrencyAct1Small = 0x19,
+            k_eOverworldFortuneReward_BlessingsCurrencyAct1Large = 0x1A
         }
         // Alignment: 4
         // Member count: 4
@@ -2406,11 +2408,12 @@ namespace Dota2Dumper.Schemas {
             public const nint m_flDesiredYaw = 0x1B40; // float32
         }
         // Parent: CDOTA_Buff
-        // Field count: 3
+        // Field count: 4
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart {
             public const nint kill_count = 0x1B18; // int32
             public const nint duration = 0x1B1C; // float32
             public const nint cooldown = 0x1B20; // float32
+            public const nint m_nDragonProjectileSpeedBonus = 0x1B24; // int32
         }
         // Parent: CDOTA_Buff
         // Field count: 0
@@ -11900,7 +11903,7 @@ namespace Dota2Dumper.Schemas {
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_FlakBombs {
         }
         // Parent: CDOTA_Buff
-        // Field count: 10
+        // Field count: 11
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Active {
             public const nint min_tick_interval = 0x1B18; // float32
             public const nint m_nBeamFXIndex = 0x1B1C; // ParticleIndex_t
@@ -11910,8 +11913,9 @@ namespace Dota2Dumper.Schemas {
             public const nint damage_per_second = 0x1B34; // float32
             public const nint str_damage_pct = 0x1B38; // float32
             public const nint heal_per_second = 0x1B3C; // float32
-            public const nint turn_rate_slow_pct = 0x1B40; // float32
-            public const nint tick_interval = 0x1B44; // float32
+            public const nint str_heal_pct = 0x1B40; // float32
+            public const nint turn_rate_slow_pct = 0x1B44; // float32
+            public const nint tick_interval = 0x1B48; // float32
         }
         // Parent: CDOTA_Buff
         // Field count: 4

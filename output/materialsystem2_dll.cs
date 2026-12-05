@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-04 02:19:06.736412 UTC
+// 2026-12-05 06:33:53.429829100 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: materialsystem2.dll

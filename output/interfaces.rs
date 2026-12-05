@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-04 02:19:06.736412 UTC
+// 2026-12-05 06:33:53.429829100 UTC
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -12,48 +12,48 @@ pub mod dota2_dumper {
         }
         // Module: client.dll
         pub mod client_dll {
-            pub const ClientToolsInfo_001: usize = 0x659D7F0;
-            pub const DOTA_CLIENT_GCCLIENT: usize = 0x6F93BE0;
-            pub const PanoramaUIClient001: usize = 0x66259A0;
-            pub const PlayButtonService001: usize = 0x6607C10;
-            pub const Source2Client002: usize = 0x6DD76B0;
-            pub const Source2ClientConfig001: usize = 0x6D6D650;
-            pub const Source2ClientPrediction001: usize = 0x6DDCC10;
-            pub const Source2ClientUI001: usize = 0x65BC5E0;
+            pub const ClientToolsInfo_001: usize = 0x659E870;
+            pub const DOTA_CLIENT_GCCLIENT: usize = 0x6F94CE0;
+            pub const PanoramaUIClient001: usize = 0x6626A30;
+            pub const PlayButtonService001: usize = 0x6608CA0;
+            pub const Source2Client002: usize = 0x6DD87B0;
+            pub const Source2ClientConfig001: usize = 0x6D6E720;
+            pub const Source2ClientPrediction001: usize = 0x6DDDD10;
+            pub const Source2ClientUI001: usize = 0x65BD660;
         }
         // Module: engine2.dll
         pub mod engine2_dll {
             pub const BenchmarkService001: usize = 0x6285A0;
             pub const BugBugService001: usize = 0x6286A0;
-            pub const BugService001: usize = 0x8DAC20;
-            pub const ClientServerEngineLoopService_001: usize = 0x91C680;
-            pub const ClientServerSharedHandleSystem001: usize = 0x91BBD0;
+            pub const BugService001: usize = 0x8DAC00;
+            pub const ClientServerEngineLoopService_001: usize = 0x91C660;
+            pub const ClientServerSharedHandleSystem001: usize = 0x91BBB0;
             pub const EngineGameUI001: usize = 0x625FD0;
-            pub const EngineServiceMgr001: usize = 0x91BE90;
-            pub const GameEventSystemClientV001: usize = 0x91C170;
-            pub const GameEventSystemServerV001: usize = 0x91C2A0;
+            pub const EngineServiceMgr001: usize = 0x91BE70;
+            pub const GameEventSystemClientV001: usize = 0x91C150;
+            pub const GameEventSystemServerV001: usize = 0x91C280;
             pub const GameResourceServiceClientV001: usize = 0x6286E0;
             pub const GameResourceServiceServerV001: usize = 0x628740;
-            pub const GameUIService_001: usize = 0x8DB070;
+            pub const GameUIService_001: usize = 0x8DB050;
             pub const HostStateMgr001: usize = 0x628B80;
             pub const INETSUPPORT_001: usize = 0x621490;
-            pub const InputService_001: usize = 0x8DB350;
+            pub const InputService_001: usize = 0x8DB330;
             pub const KeyValueCache001: usize = 0x628C30;
-            pub const MapListService_001: usize = 0x91A1C0;
-            pub const NetworkClientService_001: usize = 0x91A360;
-            pub const NetworkP2PService_001: usize = 0x91A6A0;
-            pub const NetworkServerService_001: usize = 0x91A850;
+            pub const MapListService_001: usize = 0x91A1A0;
+            pub const NetworkClientService_001: usize = 0x91A340;
+            pub const NetworkP2PService_001: usize = 0x91A680;
+            pub const NetworkServerService_001: usize = 0x91A830;
             pub const NetworkService_001: usize = 0x6288B0;
-            pub const RenderService_001: usize = 0x91AAC0;
-            pub const ScreenshotService001: usize = 0x91AD80;
+            pub const RenderService_001: usize = 0x91AAA0;
+            pub const ScreenshotService001: usize = 0x91AD60;
             pub const SimpleEngineLoopService_001: usize = 0x628CC0;
-            pub const SoundService_001: usize = 0x91AF30;
+            pub const SoundService_001: usize = 0x91AF10;
             pub const Source2EngineToClient001: usize = 0x625940;
             pub const Source2EngineToClientStringTable001: usize = 0x6259A0;
             pub const Source2EngineToServer001: usize = 0x625A18;
             pub const Source2EngineToServerStringTable001: usize = 0x625A40;
             pub const SplitScreenService_001: usize = 0x6288F0;
-            pub const StatsService_001: usize = 0x91B410;
+            pub const StatsService_001: usize = 0x91B3F0;
             pub const ToolService_001: usize = 0x6289F0;
             pub const VProfService_001: usize = 0x628A30;
         }
@@ -158,14 +158,14 @@ pub mod dota2_dumper {
         }
         // Module: server.dll
         pub mod server_dll {
-            pub const EntitySubclassUtilsV001: usize = 0x55E7050;
-            pub const NavGameTest001: usize = 0x58A4A30;
-            pub const ServerToolsInfo_001: usize = 0x5833BE8;
-            pub const Source2GameClients001: usize = 0x5832710;
-            pub const Source2GameDirector001: usize = 0x60319F0;
-            pub const Source2GameEntities001: usize = 0x5833390;
-            pub const Source2Server001: usize = 0x58331E0;
-            pub const Source2ServerConfig001: usize = 0x5F03258;
+            pub const EntitySubclassUtilsV001: usize = 0x55E9050;
+            pub const NavGameTest001: usize = 0x58A6B30;
+            pub const ServerToolsInfo_001: usize = 0x5835CE8;
+            pub const Source2GameClients001: usize = 0x5834810;
+            pub const Source2GameDirector001: usize = 0x6033AF0;
+            pub const Source2GameEntities001: usize = 0x5835490;
+            pub const Source2Server001: usize = 0x58352E0;
+            pub const Source2ServerConfig001: usize = 0x5F053A8;
         }
         // Module: soundsystem.dll
         pub mod soundsystem_dll {

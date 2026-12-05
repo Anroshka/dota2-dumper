@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-04 02:19:06.736412 UTC
+// 2026-12-05 06:33:53.429829100 UTC
 
 #pragma once
 
@@ -10410,11 +10410,12 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_hUnicycle = 0x1B48; // CHandle<CBaseEntity>
             }
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 4
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart {
                 constexpr std::ptrdiff_t kill_count = 0x1B18; // int32
                 constexpr std::ptrdiff_t duration = 0x1B1C; // float32
                 constexpr std::ptrdiff_t cooldown = 0x1B20; // float32
+                constexpr std::ptrdiff_t m_nDragonProjectileSpeedBonus = 0x1B24; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -11175,9 +11176,10 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_vecActiveCastTimes = 0x1B30; // CUtlVector<GameTime_t>
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             namespace CDOTA_Buff_Souvenir {
                 constexpr std::ptrdiff_t m_hBonusLevelUltimate = 0x1B18; // CHandle<CDOTABaseAbility>
+                constexpr std::ptrdiff_t m_hEarlyUltimate = 0x1B1C; // CHandle<CDOTABaseAbility>
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -21040,7 +21042,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bIsAltCastState = 0x580; // bool
             }
             // Parent: CDOTA_Buff
-            // Field count: 11
+            // Field count: 12
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Active {
                 constexpr std::ptrdiff_t min_tick_interval = 0x1B18; // float32
                 constexpr std::ptrdiff_t m_flTickAccumulator = 0x1B1C; // float32
@@ -21051,8 +21053,9 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t damage_per_second = 0x1B38; // float32
                 constexpr std::ptrdiff_t str_damage_pct = 0x1B3C; // float32
                 constexpr std::ptrdiff_t heal_per_second = 0x1B40; // float32
-                constexpr std::ptrdiff_t turn_rate_slow_pct = 0x1B44; // float32
-                constexpr std::ptrdiff_t tick_interval = 0x1B48; // float32
+                constexpr std::ptrdiff_t str_heal_pct = 0x1B44; // float32
+                constexpr std::ptrdiff_t turn_rate_slow_pct = 0x1B48; // float32
+                constexpr std::ptrdiff_t tick_interval = 0x1B4C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 7
@@ -47802,7 +47805,7 @@ namespace dota2_dumper {
             namespace CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Crystal_Maiden_6 {
             }
             // Parent: CDOTA_DarkCarnival_FunhouseLogicEntity
-            // Field count: 20
+            // Field count: 21
             namespace CDOTA_DarkCarnival_Logic_Airlock {
                 constexpr std::ptrdiff_t m_hBeforeDoorVolume = 0x518; // CHandle<CTriggerMultiple>
                 constexpr std::ptrdiff_t m_hAfterDoorVolume = 0x51C; // CHandle<CTriggerMultiple>
@@ -47824,6 +47827,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bAcceptingHeroes = 0x639; // bool
                 constexpr std::ptrdiff_t m_bSentButtonTimerWarning = 0x63A; // bool
                 constexpr std::ptrdiff_t m_bRoomExitBlockerActive = 0x6D8; // bool
+                constexpr std::ptrdiff_t m_nLootCount = 0x6DC; // int32
             }
             // Parent: CDOTA_BaseNPC_Hero
             // Field count: 1
@@ -58863,7 +58867,7 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_vecGoldEarned = 0x620; // CNetworkUtlVectorBase<int32>
             }
             // Parent: CDOTABaseGameMode
-            // Field count: 141
+            // Field count: 142
             namespace CDOTA_DarkCarnival_GameMode {
                 constexpr std::ptrdiff_t m_vecLoadingSpawnGroups = 0xAA8; // CNetworkUtlVectorBase<uint32>
                 constexpr std::ptrdiff_t m_nCurrentRoundNumber = 0xAC0; // int32
@@ -58965,16 +58969,17 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_vTeleportSource = 0x1874; // VectorWS
                 constexpr std::ptrdiff_t m_flNextTeleportTime = 0x1880; // GameTime_t
                 constexpr std::ptrdiff_t m_vecUnitsToTeleport = 0x1888; // CUtlVector<CHandle<CDOTA_BaseNPC>>
-                constexpr std::ptrdiff_t m_hAnnouncer = 0x18A0; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
-                constexpr std::ptrdiff_t m_flAnnouncerHeroPickStartTime = 0x18A4; // GameTime_t
-                constexpr std::ptrdiff_t m_nAnnouncerEnemyAppearsRound = 0x18A8; // int32
-                constexpr std::ptrdiff_t m_nAnnouncerReadyLinesSpoken = 0x18AC; // uint32
-                constexpr std::ptrdiff_t m_bAnnouncerSpokePickScreenWaiting = 0x18B0; // bool
-                constexpr std::ptrdiff_t m_bAnnouncerSaferoomLinePending = 0x18B1; // bool
-                constexpr std::ptrdiff_t m_flHeroConversationEndTime = 0x18B4; // GameTime_t
-                constexpr std::ptrdiff_t m_bHeroConversationPending = 0x18B8; // bool
-                constexpr std::ptrdiff_t m_bAnnouncerRoundEndLineClaimed = 0x18B9; // bool
-                constexpr std::ptrdiff_t m_bSpeakingHeroGameEvent = 0x18BA; // bool
+                constexpr std::ptrdiff_t m_flPlayerIntroStartTime = 0x18A0; // GameTime_t
+                constexpr std::ptrdiff_t m_hAnnouncer = 0x18A4; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
+                constexpr std::ptrdiff_t m_flAnnouncerHeroPickStartTime = 0x18A8; // GameTime_t
+                constexpr std::ptrdiff_t m_nAnnouncerEnemyAppearsRound = 0x18AC; // int32
+                constexpr std::ptrdiff_t m_nAnnouncerReadyLinesSpoken = 0x18B0; // uint32
+                constexpr std::ptrdiff_t m_bAnnouncerSpokePickScreenWaiting = 0x18B4; // bool
+                constexpr std::ptrdiff_t m_bAnnouncerSaferoomLinePending = 0x18B5; // bool
+                constexpr std::ptrdiff_t m_flHeroConversationEndTime = 0x18B8; // GameTime_t
+                constexpr std::ptrdiff_t m_bHeroConversationPending = 0x18BC; // bool
+                constexpr std::ptrdiff_t m_bAnnouncerRoundEndLineClaimed = 0x18BD; // bool
+                constexpr std::ptrdiff_t m_bSpeakingHeroGameEvent = 0x18BE; // bool
                 constexpr std::ptrdiff_t m_nEventID_OnHeroFinishSpawn = 0x18E8; // int32
                 constexpr std::ptrdiff_t m_nEventID_EntityKilled = 0x18EC; // int32
                 constexpr std::ptrdiff_t m_nEventID_EntityHurt = 0x18F0; // int32
@@ -64382,7 +64387,7 @@ namespace dota2_dumper {
             namespace CDOTA_Ability_Special_Bonus_Attack_Speed_15 {
             }
             // Parent: CDOTA_DarkCarnival_FunhouseLogicEntity
-            // Field count: 12
+            // Field count: 13
             namespace CDOTA_DarkCarnival_Logic_StartingRoom {
                 constexpr std::ptrdiff_t m_hDoorPrizeSpawner = 0x518; // CHandle<CBaseEntity>
                 constexpr std::ptrdiff_t m_arrPlayerSpawners = 0x51C; // VectorWS[4]
@@ -64392,10 +64397,11 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bCreatedDoorPrize = 0x584; // bool
                 constexpr std::ptrdiff_t m_bIntroCurtainsClosed = 0x585; // bool
                 constexpr std::ptrdiff_t m_bQueueAnnouncerFirstSaferoom = 0x586; // bool
-                constexpr std::ptrdiff_t m_hDoorPrize = 0x588; // CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>
-                constexpr std::ptrdiff_t m_nDoorPrizeStageObjective = 0x58C; // int32
-                constexpr std::ptrdiff_t m_nPressurePlateStageObjective = 0x590; // int32
-                constexpr std::ptrdiff_t m_nDoorPrizeViewerID = 0x594; // int32
+                constexpr std::ptrdiff_t m_hInteriorVolume = 0x588; // CHandle<CTriggerMultiple>
+                constexpr std::ptrdiff_t m_hDoorPrize = 0x58C; // CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>
+                constexpr std::ptrdiff_t m_nDoorPrizeStageObjective = 0x590; // int32
+                constexpr std::ptrdiff_t m_nPressurePlateStageObjective = 0x594; // int32
+                constexpr std::ptrdiff_t m_nDoorPrizeViewerID = 0x598; // int32
             }
             // Parent: None
             // Field count: 2

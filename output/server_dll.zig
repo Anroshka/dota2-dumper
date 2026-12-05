@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-04 02:19:06.736412 UTC
+// 2026-12-05 06:33:53.429829100 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
@@ -10372,11 +10372,12 @@ pub const dota2_dumper = struct {
                 pub const m_hUnicycle: usize = 0x1B48; // CHandle<CBaseEntity>
             };
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 4
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart = struct {
                 pub const kill_count: usize = 0x1B18; // int32
                 pub const duration: usize = 0x1B1C; // float32
                 pub const cooldown: usize = 0x1B20; // float32
+                pub const m_nDragonProjectileSpeedBonus: usize = 0x1B24; // int32
             };
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -11137,9 +11138,10 @@ pub const dota2_dumper = struct {
                 pub const m_vecActiveCastTimes: usize = 0x1B30; // CUtlVector<GameTime_t>
             };
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             pub const CDOTA_Buff_Souvenir = struct {
                 pub const m_hBonusLevelUltimate: usize = 0x1B18; // CHandle<CDOTABaseAbility>
+                pub const m_hEarlyUltimate: usize = 0x1B1C; // CHandle<CDOTABaseAbility>
             };
             // Parent: CDOTA_Item
             // Field count: 0
@@ -21002,7 +21004,7 @@ pub const dota2_dumper = struct {
                 pub const m_bIsAltCastState: usize = 0x580; // bool
             };
             // Parent: CDOTA_Buff
-            // Field count: 11
+            // Field count: 12
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Active = struct {
                 pub const min_tick_interval: usize = 0x1B18; // float32
                 pub const m_flTickAccumulator: usize = 0x1B1C; // float32
@@ -21013,8 +21015,9 @@ pub const dota2_dumper = struct {
                 pub const damage_per_second: usize = 0x1B38; // float32
                 pub const str_damage_pct: usize = 0x1B3C; // float32
                 pub const heal_per_second: usize = 0x1B40; // float32
-                pub const turn_rate_slow_pct: usize = 0x1B44; // float32
-                pub const tick_interval: usize = 0x1B48; // float32
+                pub const str_heal_pct: usize = 0x1B44; // float32
+                pub const turn_rate_slow_pct: usize = 0x1B48; // float32
+                pub const tick_interval: usize = 0x1B4C; // float32
             };
             // Parent: CDOTA_Buff
             // Field count: 7
@@ -47764,7 +47767,7 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Crystal_Maiden_6 = struct {
             };
             // Parent: CDOTA_DarkCarnival_FunhouseLogicEntity
-            // Field count: 20
+            // Field count: 21
             pub const CDOTA_DarkCarnival_Logic_Airlock = struct {
                 pub const m_hBeforeDoorVolume: usize = 0x518; // CHandle<CTriggerMultiple>
                 pub const m_hAfterDoorVolume: usize = 0x51C; // CHandle<CTriggerMultiple>
@@ -47786,6 +47789,7 @@ pub const dota2_dumper = struct {
                 pub const m_bAcceptingHeroes: usize = 0x639; // bool
                 pub const m_bSentButtonTimerWarning: usize = 0x63A; // bool
                 pub const m_bRoomExitBlockerActive: usize = 0x6D8; // bool
+                pub const m_nLootCount: usize = 0x6DC; // int32
             };
             // Parent: CDOTA_BaseNPC_Hero
             // Field count: 1
@@ -58825,7 +58829,7 @@ pub const dota2_dumper = struct {
                 pub const m_vecGoldEarned: usize = 0x620; // CNetworkUtlVectorBase<int32>
             };
             // Parent: CDOTABaseGameMode
-            // Field count: 141
+            // Field count: 142
             pub const CDOTA_DarkCarnival_GameMode = struct {
                 pub const m_vecLoadingSpawnGroups: usize = 0xAA8; // CNetworkUtlVectorBase<uint32>
                 pub const m_nCurrentRoundNumber: usize = 0xAC0; // int32
@@ -58927,16 +58931,17 @@ pub const dota2_dumper = struct {
                 pub const m_vTeleportSource: usize = 0x1874; // VectorWS
                 pub const m_flNextTeleportTime: usize = 0x1880; // GameTime_t
                 pub const m_vecUnitsToTeleport: usize = 0x1888; // CUtlVector<CHandle<CDOTA_BaseNPC>>
-                pub const m_hAnnouncer: usize = 0x18A0; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
-                pub const m_flAnnouncerHeroPickStartTime: usize = 0x18A4; // GameTime_t
-                pub const m_nAnnouncerEnemyAppearsRound: usize = 0x18A8; // int32
-                pub const m_nAnnouncerReadyLinesSpoken: usize = 0x18AC; // uint32
-                pub const m_bAnnouncerSpokePickScreenWaiting: usize = 0x18B0; // bool
-                pub const m_bAnnouncerSaferoomLinePending: usize = 0x18B1; // bool
-                pub const m_flHeroConversationEndTime: usize = 0x18B4; // GameTime_t
-                pub const m_bHeroConversationPending: usize = 0x18B8; // bool
-                pub const m_bAnnouncerRoundEndLineClaimed: usize = 0x18B9; // bool
-                pub const m_bSpeakingHeroGameEvent: usize = 0x18BA; // bool
+                pub const m_flPlayerIntroStartTime: usize = 0x18A0; // GameTime_t
+                pub const m_hAnnouncer: usize = 0x18A4; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
+                pub const m_flAnnouncerHeroPickStartTime: usize = 0x18A8; // GameTime_t
+                pub const m_nAnnouncerEnemyAppearsRound: usize = 0x18AC; // int32
+                pub const m_nAnnouncerReadyLinesSpoken: usize = 0x18B0; // uint32
+                pub const m_bAnnouncerSpokePickScreenWaiting: usize = 0x18B4; // bool
+                pub const m_bAnnouncerSaferoomLinePending: usize = 0x18B5; // bool
+                pub const m_flHeroConversationEndTime: usize = 0x18B8; // GameTime_t
+                pub const m_bHeroConversationPending: usize = 0x18BC; // bool
+                pub const m_bAnnouncerRoundEndLineClaimed: usize = 0x18BD; // bool
+                pub const m_bSpeakingHeroGameEvent: usize = 0x18BE; // bool
                 pub const m_nEventID_OnHeroFinishSpawn: usize = 0x18E8; // int32
                 pub const m_nEventID_EntityKilled: usize = 0x18EC; // int32
                 pub const m_nEventID_EntityHurt: usize = 0x18F0; // int32
@@ -64344,7 +64349,7 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Ability_Special_Bonus_Attack_Speed_15 = struct {
             };
             // Parent: CDOTA_DarkCarnival_FunhouseLogicEntity
-            // Field count: 12
+            // Field count: 13
             pub const CDOTA_DarkCarnival_Logic_StartingRoom = struct {
                 pub const m_hDoorPrizeSpawner: usize = 0x518; // CHandle<CBaseEntity>
                 pub const m_arrPlayerSpawners: usize = 0x51C; // VectorWS[4]
@@ -64354,10 +64359,11 @@ pub const dota2_dumper = struct {
                 pub const m_bCreatedDoorPrize: usize = 0x584; // bool
                 pub const m_bIntroCurtainsClosed: usize = 0x585; // bool
                 pub const m_bQueueAnnouncerFirstSaferoom: usize = 0x586; // bool
-                pub const m_hDoorPrize: usize = 0x588; // CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>
-                pub const m_nDoorPrizeStageObjective: usize = 0x58C; // int32
-                pub const m_nPressurePlateStageObjective: usize = 0x590; // int32
-                pub const m_nDoorPrizeViewerID: usize = 0x594; // int32
+                pub const m_hInteriorVolume: usize = 0x588; // CHandle<CTriggerMultiple>
+                pub const m_hDoorPrize: usize = 0x58C; // CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>
+                pub const m_nDoorPrizeStageObjective: usize = 0x590; // int32
+                pub const m_nPressurePlateStageObjective: usize = 0x594; // int32
+                pub const m_nDoorPrizeViewerID: usize = 0x598; // int32
             };
             // Parent: None
             // Field count: 2

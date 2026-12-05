@@ -20084,7 +20084,8 @@
       },
       "CDOTA_Buff_Souvenir": {
         "fields": {
-          "m_hBonusLevelUltimate": 6936
+          "m_hBonusLevelUltimate": 6936,
+          "m_hEarlyUltimate": 6940
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -20395,9 +20396,9 @@
         "fields": {
           "m_bAdvanceGameState": 5793,
           "m_bAllBossesDefeatedThisRound": 6044,
-          "m_bAnnouncerRoundEndLineClaimed": 6329,
-          "m_bAnnouncerSaferoomLinePending": 6321,
-          "m_bAnnouncerSpokePickScreenWaiting": 6320,
+          "m_bAnnouncerRoundEndLineClaimed": 6333,
+          "m_bAnnouncerSaferoomLinePending": 6325,
+          "m_bAnnouncerSpokePickScreenWaiting": 6324,
           "m_bAscensionUnlockTicketsGranted": 5190,
           "m_bBossAggroPending": 5809,
           "m_bBossCinematicIsIntro": 6149,
@@ -20410,7 +20411,7 @@
           "m_bFirstFormTicketsGranted": 5188,
           "m_bHasNewPlayers": 4408,
           "m_bHeroAvailabilityHasEventData": 5191,
-          "m_bHeroConversationPending": 6328,
+          "m_bHeroConversationPending": 6332,
           "m_bInitialSpawnEnemiesAggroed": 4712,
           "m_bPostGameFirstFormVictory": 5074,
           "m_bPostGameReportValid": 5072,
@@ -20419,14 +20420,14 @@
           "m_bRoomEntranceDoorOpenForCinematic": 6150,
           "m_bRoshanMusicPlaying": 6036,
           "m_bSecondFormTicketsGranted": 5189,
-          "m_bSpeakingHeroGameEvent": 6330,
+          "m_bSpeakingHeroGameEvent": 6334,
           "m_bStartedGame": 6256,
           "m_bvBlockedTiles": 3332,
           "m_bvPropWallTiles": 3844,
           "m_eCurrentGameState": 3188,
           "m_flAirlockButtonTimerLastUpdateTime": 5804,
           "m_flAirlockButtonTimerProgress": 5800,
-          "m_flAnnouncerHeroPickStartTime": 6308,
+          "m_flAnnouncerHeroPickStartTime": 6312,
           "m_flBossIntroCameraBlendDuration": 3164,
           "m_flBossIntroCameraYaw": 3156,
           "m_flBossIntroEndTime": 6152,
@@ -20435,19 +20436,20 @@
           "m_flCombatXPRoundedUpExcess": 2828,
           "m_flFractionalEnemyReduction": 4584,
           "m_flGameStateStartTime": 5796,
-          "m_flHeroConversationEndTime": 6324,
+          "m_flHeroConversationEndTime": 6328,
           "m_flNextTeleportTime": 6272,
+          "m_flPlayerIntroStartTime": 6304,
           "m_flPreviousAirlockZapTimer": 6208,
           "m_hAffixManager": 3320,
           "m_hAirlockEntranceIndicator": 5900,
-          "m_hAnnouncer": 6304,
+          "m_hAnnouncer": 6308,
           "m_hBossIntroTarget": 3152,
           "m_hOptionalObjectiveLogic": 3324,
           "m_mapGlobalGameAttributes": 5928,
           "m_mapRoundMapIDs": 5856,
           "m_mapSelectedEncounterIDs": 5816,
-          "m_nAnnouncerEnemyAppearsRound": 6312,
-          "m_nAnnouncerReadyLinesSpoken": 6316,
+          "m_nAnnouncerEnemyAppearsRound": 6316,
+          "m_nAnnouncerReadyLinesSpoken": 6320,
           "m_nBossBattleMusicTrack": 6028,
           "m_nClientLoadingTimeout": 3328,
           "m_nCombatGoldRolledOverIntoRound": 2840,
@@ -20569,6 +20571,7 @@
           "m_hPressurePlateObjectiveOwner": 1556,
           "m_nFirstEliteChestStageObjective": 1552,
           "m_nFirstEventNPCStageObjective": 1520,
+          "m_nLootCount": 1756,
           "m_nPressurePlateOwnerObjective": 1560,
           "m_nPressurePlateStageObjective": 1524,
           "m_vecCampSpaces": 1400,
@@ -20629,13 +20632,14 @@
           "m_bCreatedDoorPrize": 1412,
           "m_bIntroCurtainsClosed": 1413,
           "m_bQueueAnnouncerFirstSaferoom": 1414,
-          "m_hDoorPrize": 1416,
+          "m_hDoorPrize": 1420,
           "m_hDoorPrizeSpawner": 1304,
+          "m_hInteriorVolume": 1416,
           "m_hIntroCameraPosition": 1408,
           "m_hIntroCurtains": 1404,
-          "m_nDoorPrizeStageObjective": 1420,
-          "m_nDoorPrizeViewerID": 1428,
-          "m_nPressurePlateStageObjective": 1424
+          "m_nDoorPrizeStageObjective": 1424,
+          "m_nDoorPrizeViewerID": 1432,
+          "m_nPressurePlateStageObjective": 1428
         },
         "metadata": [],
         "parent": "CDOTA_DarkCarnival_FunhouseLogicEntity"
@@ -42428,7 +42432,8 @@
         "fields": {
           "cooldown": 6944,
           "duration": 6940,
-          "kill_count": 6936
+          "kill_count": 6936,
+          "m_nDragonProjectileSpeedBonus": 6948
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -43905,8 +43910,9 @@
           "m_vBeamDirection": 6948,
           "min_tick_interval": 6936,
           "str_damage_pct": 6972,
-          "tick_interval": 6984,
-          "turn_rate_slow_pct": 6980
+          "str_heal_pct": 6980,
+          "tick_interval": 6988,
+          "turn_rate_slow_pct": 6984
         },
         "metadata": [],
         "parent": "CDOTA_Buff"

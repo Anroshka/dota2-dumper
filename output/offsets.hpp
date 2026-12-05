@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-04 02:19:06.736412 UTC
+// 2026-12-05 06:33:53.429829100 UTC
 
 #pragma once
 
@@ -10,16 +10,16 @@ namespace dota2_dumper {
     namespace offsets {
         // Module: client.dll
         namespace client_dll {
-            constexpr std::ptrdiff_t dwEntityList = 0x7174E30;
-            constexpr std::ptrdiff_t dwGameEntitySystem = 0x7174E30;
+            constexpr std::ptrdiff_t dwEntityList = 0x7175F30;
+            constexpr std::ptrdiff_t dwGameEntitySystem = 0x7175F30;
             constexpr std::ptrdiff_t dwGameEntitySystem_entityCount = 0x20C0;
-            constexpr std::ptrdiff_t dwGameRules = 0x6DDC7B0;
-            constexpr std::ptrdiff_t dwGlobalVars = 0x6599440;
-            constexpr std::ptrdiff_t dwViewRender = 0x6DE3638;
+            constexpr std::ptrdiff_t dwGameRules = 0x6DDD8B0;
+            constexpr std::ptrdiff_t dwGlobalVars = 0x659A4C0;
+            constexpr std::ptrdiff_t dwViewRender = 0x6DE4738;
         }
         // Module: engine2.dll
         namespace engine2_dll {
-            constexpr std::ptrdiff_t dwNetworkGameClient = 0x91A400;
+            constexpr std::ptrdiff_t dwNetworkGameClient = 0x91A3E0;
             constexpr std::ptrdiff_t dwNetworkGameClient_clientTickCount = 0x3A0;
             constexpr std::ptrdiff_t dwNetworkGameClient_deltaTick = 0x254;
             constexpr std::ptrdiff_t dwNetworkGameClient_isBackgroundMap = 0x2C1447;
@@ -27,8 +27,8 @@ namespace dota2_dumper {
             constexpr std::ptrdiff_t dwNetworkGameClient_maxClients = 0x240;
             constexpr std::ptrdiff_t dwNetworkGameClient_serverTickCount = 0x254;
             constexpr std::ptrdiff_t dwNetworkGameClient_signOnState = 0x238;
-            constexpr std::ptrdiff_t dwWindowHeight = 0x91EBA4;
-            constexpr std::ptrdiff_t dwWindowWidth = 0x91EBA0;
+            constexpr std::ptrdiff_t dwWindowHeight = 0x91EB84;
+            constexpr std::ptrdiff_t dwWindowWidth = 0x91EB80;
         }
         // Module: inputsystem.dll
         namespace inputsystem_dll {

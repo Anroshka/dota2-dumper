@@ -23830,7 +23830,8 @@
         "fields": {
           "cooldown": 6944,
           "duration": 6940,
-          "kill_count": 6936
+          "kill_count": 6936,
+          "m_nDragonProjectileSpeedBonus": 6948
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -25210,8 +25211,9 @@
           "m_vBeamDirection": 6944,
           "min_tick_interval": 6936,
           "str_damage_pct": 6968,
-          "tick_interval": 6980,
-          "turn_rate_slow_pct": 6976
+          "str_heal_pct": 6976,
+          "tick_interval": 6984,
+          "turn_rate_slow_pct": 6980
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -72691,6 +72693,8 @@
         "alignment": 4,
         "members": {
           "k_eOverworldFortuneReward_BalloonCharges": 14,
+          "k_eOverworldFortuneReward_BlessingsCurrencyAct1Large": 26,
+          "k_eOverworldFortuneReward_BlessingsCurrencyAct1Small": 25,
           "k_eOverworldFortuneReward_BlessingsCurrencyLarge": 24,
           "k_eOverworldFortuneReward_BlessingsCurrencySmall": 23,
           "k_eOverworldFortuneReward_CandyBag": 3,
