@@ -1,10 +1,10 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-05 06:33:53.429829100 UTC
+// 2026-12-07 07:50:13.722640400 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
         // Module: server.dll
-        // Class count: 9475
+        // Class count: 9476
         // Enum count: 464
         pub const server_dll = struct {
             // Alignment: 4
@@ -20649,6 +20649,10 @@ pub const dota2_dumper = struct {
             // Field count: 0
             pub const CDOTA_Item_Recipe_Pirate_Hat = struct {
             };
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub const CDOTA_Modifier_Item_Necronomicon_Summon_Scale = struct {
+            };
             // Parent: CDOTA_Buff_Item
             // Field count: 2
             pub const CDOTA_Modifier_Item_Headdress = struct {
@@ -27521,15 +27525,16 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability = struct {
             };
             // Parent: CDOTA_Buff
-            // Field count: 8
+            // Field count: 9
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc = struct {
                 pub const radius: usize = 0x1B18; // float32
                 pub const jump_count: usize = 0x1B1C; // int32
                 pub const jump_delay: usize = 0x1B20; // float32
-                pub const int_damage_multiplier: usize = 0x1B24; // float32
-                pub const m_flArcDamage: usize = 0x1B28; // float32
-                pub const m_iCurJumpCount: usize = 0x1B2C; // int32
-                pub const m_vCurTargetLoc: usize = 0x1B30; // VectorWS
+                pub const base_damage: usize = 0x1B24; // float32
+                pub const int_damage_pct: usize = 0x1B28; // float32
+                pub const m_flArcDamage: usize = 0x1B2C; // float32
+                pub const m_iCurJumpCount: usize = 0x1B30; // int32
+                pub const m_vCurTargetLoc: usize = 0x1B34; // VectorWS
                 pub const m_hHitEntities: usize = 0x1B40; // CUtlVector<CHandle<CBaseEntity>>
             };
             // Parent: CFuncBrush
@@ -63303,10 +63308,9 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Ability_Invoker_SunStrike_DC = struct {
             };
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 2
+            // Field count: 1
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind = struct {
                 pub const duration: usize = 0x1B20; // float32
-                pub const max_stacks: usize = 0x1B24; // int32
             };
             // Parent: CBaseTrigger
             // Field count: 14

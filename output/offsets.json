@@ -1,11 +1,11 @@
 {
   "client.dll": {
-    "dwEntityList": 118972208,
-    "dwGameEntitySystem": 118972208,
+    "dwEntityList": 118976432,
+    "dwGameEntitySystem": 118976432,
     "dwGameEntitySystem_entityCount": 8384,
-    "dwGameRules": 115202224,
-    "dwGlobalVars": 106538176,
-    "dwViewRender": 115230520
+    "dwGameRules": 115206448,
+    "dwGlobalVars": 106542400,
+    "dwViewRender": 115234744
   },
   "engine2.dll": {
     "dwNetworkGameClient": 9544672,

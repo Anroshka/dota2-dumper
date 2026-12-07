@@ -1,9 +1,9 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-05 06:33:53.429829100 UTC
+// 2026-12-07 07:50:13.722640400 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: server.dll
-    // Class count: 9475
+    // Class count: 9476
     // Enum count: 464
     public static class ServerDll {
         // Alignment: 4
@@ -20681,6 +20681,10 @@ namespace Dota2Dumper.Schemas {
         // Field count: 0
         public static class CDOTA_Item_Recipe_Pirate_Hat {
         }
+        // Parent: CDOTA_Buff
+        // Field count: 0
+        public static class CDOTA_Modifier_Item_Necronomicon_Summon_Scale {
+        }
         // Parent: CDOTA_Buff_Item
         // Field count: 2
         public static class CDOTA_Modifier_Item_Headdress {
@@ -27553,15 +27557,16 @@ namespace Dota2Dumper.Schemas {
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability {
         }
         // Parent: CDOTA_Buff
-        // Field count: 8
+        // Field count: 9
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc {
             public const nint radius = 0x1B18; // float32
             public const nint jump_count = 0x1B1C; // int32
             public const nint jump_delay = 0x1B20; // float32
-            public const nint int_damage_multiplier = 0x1B24; // float32
-            public const nint m_flArcDamage = 0x1B28; // float32
-            public const nint m_iCurJumpCount = 0x1B2C; // int32
-            public const nint m_vCurTargetLoc = 0x1B30; // VectorWS
+            public const nint base_damage = 0x1B24; // float32
+            public const nint int_damage_pct = 0x1B28; // float32
+            public const nint m_flArcDamage = 0x1B2C; // float32
+            public const nint m_iCurJumpCount = 0x1B30; // int32
+            public const nint m_vCurTargetLoc = 0x1B34; // VectorWS
             public const nint m_hHitEntities = 0x1B40; // CUtlVector<CHandle<CBaseEntity>>
         }
         // Parent: CFuncBrush
@@ -63335,10 +63340,9 @@ namespace Dota2Dumper.Schemas {
         public static class CDOTA_Ability_Invoker_SunStrike_DC {
         }
         // Parent: CDOTA_Buff_Souvenir
-        // Field count: 2
+        // Field count: 1
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind {
             public const nint duration = 0x1B20; // float32
-            public const nint max_stacks = 0x1B24; // int32
         }
         // Parent: CBaseTrigger
         // Field count: 14

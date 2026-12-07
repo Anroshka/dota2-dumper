@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-05 06:33:53.429829100 UTC
+// 2026-12-07 07:50:13.722640400 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: worldrenderer.dll

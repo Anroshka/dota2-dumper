@@ -1,12 +1,12 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-05 06:33:53.429829100 UTC
+// 2026-12-07 07:50:13.722640400 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
 pub mod dota2_dumper {
     pub mod schemas {
         // Module: server.dll
-        // Class count: 9475
+        // Class count: 9476
         // Enum count: 464
         pub mod server_dll {
             // Alignment: 4
@@ -21115,6 +21115,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_Recipe_Pirate_Hat {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_Necronomicon_Summon_Scale {
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 2
             pub mod CDOTA_Modifier_Item_Headdress {
@@ -27987,15 +27991,16 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability {
             }
             // Parent: CDOTA_Buff
-            // Field count: 8
+            // Field count: 9
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc {
                 pub const radius: usize = 0x1B18; // float32
                 pub const jump_count: usize = 0x1B1C; // int32
                 pub const jump_delay: usize = 0x1B20; // float32
-                pub const int_damage_multiplier: usize = 0x1B24; // float32
-                pub const m_flArcDamage: usize = 0x1B28; // float32
-                pub const m_iCurJumpCount: usize = 0x1B2C; // int32
-                pub const m_vCurTargetLoc: usize = 0x1B30; // VectorWS
+                pub const base_damage: usize = 0x1B24; // float32
+                pub const int_damage_pct: usize = 0x1B28; // float32
+                pub const m_flArcDamage: usize = 0x1B2C; // float32
+                pub const m_iCurJumpCount: usize = 0x1B30; // int32
+                pub const m_vCurTargetLoc: usize = 0x1B34; // VectorWS
                 pub const m_hHitEntities: usize = 0x1B40; // CUtlVector<CHandle<CBaseEntity>>
             }
             // Parent: CFuncBrush
@@ -63769,10 +63774,9 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_Invoker_SunStrike_DC {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 2
+            // Field count: 1
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind {
                 pub const duration: usize = 0x1B20; // float32
-                pub const max_stacks: usize = 0x1B24; // int32
             }
             // Parent: CBaseTrigger
             // Field count: 14

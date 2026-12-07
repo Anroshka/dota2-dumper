@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-05 06:33:53.429829100 UTC
+// 2026-12-07 07:50:13.722640400 UTC
 
 #pragma once
 
@@ -9,7 +9,7 @@
 namespace dota2_dumper {
     namespace schemas {
         // Module: client.dll
-        // Class count: 9034
+        // Class count: 9035
         // Enum count: 118
         namespace client_dll {
             // Alignment: 4
@@ -11636,6 +11636,10 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_Item_RedLedger_Bounty {
                 constexpr std::ptrdiff_t m_hBountyTarget = 0x1B18; // CHandle<C_BaseEntity>
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            namespace CDOTA_Modifier_Item_Necronomicon_Summon_Scale {
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 2
             namespace CDOTA_Modifier_Item_Headdress {
@@ -17826,15 +17830,16 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability {
             }
             // Parent: CDOTA_Buff
-            // Field count: 8
+            // Field count: 9
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc {
                 constexpr std::ptrdiff_t radius = 0x1B18; // float32
                 constexpr std::ptrdiff_t jump_count = 0x1B1C; // int32
                 constexpr std::ptrdiff_t jump_delay = 0x1B20; // float32
-                constexpr std::ptrdiff_t int_damage_multiplier = 0x1B24; // float32
-                constexpr std::ptrdiff_t m_flArcDamage = 0x1B28; // float32
-                constexpr std::ptrdiff_t m_iCurJumpCount = 0x1B2C; // int32
-                constexpr std::ptrdiff_t m_vCurTargetLoc = 0x1B30; // VectorWS
+                constexpr std::ptrdiff_t base_damage = 0x1B24; // float32
+                constexpr std::ptrdiff_t int_damage_pct = 0x1B28; // float32
+                constexpr std::ptrdiff_t m_flArcDamage = 0x1B2C; // float32
+                constexpr std::ptrdiff_t m_iCurJumpCount = 0x1B30; // int32
+                constexpr std::ptrdiff_t m_vCurTargetLoc = 0x1B34; // VectorWS
                 constexpr std::ptrdiff_t m_hHitEntities = 0x1B40; // CUtlVector<CHandle<C_BaseEntity>>
             }
             // Parent: C_SoundOpvarSetPrecipitationEntity
@@ -50436,10 +50441,9 @@ namespace dota2_dumper {
             namespace CDOTA_Item_DarkCarnival_Relic_PocketMirror {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 2
+            // Field count: 1
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind {
                 constexpr std::ptrdiff_t duration = 0x1B18; // float32
-                constexpr std::ptrdiff_t max_stacks = 0x1B1C; // int32
             }
             // Parent: C_DOTABaseAbility
             // Field count: 0
