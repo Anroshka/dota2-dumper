@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-07 07:50:13.722640400 UTC
+// 2026-12-08 07:11:44.994153900 UTC
 
 namespace Dota2Dumper {
     // Module: client.dll
@@ -11,7 +11,7 @@ namespace Dota2Dumper {
         public const nint forward = 0x65A0320;
         public const nint jump = 0x65A05F0;
         public const nint left = 0x65A0440;
-        public const nint query = 0x6E1C7F0;
+        public const nint query = 0x6E1C770;
         public const nint reload = 0x65A0050;
         public const nint right = 0x65A04D0;
         public const nint sprint = 0x659FFC0;

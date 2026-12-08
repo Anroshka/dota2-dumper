@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-07 07:50:13.722640400 UTC
+// 2026-12-08 07:11:44.994153900 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: server.dll
@@ -58866,7 +58866,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_vecGoldEarned = 0x620; // CNetworkUtlVectorBase<int32>
         }
         // Parent: CDOTABaseGameMode
-        // Field count: 142
+        // Field count: 143
         public static class CDOTA_DarkCarnival_GameMode {
             public const nint m_vecLoadingSpawnGroups = 0xAA8; // CNetworkUtlVectorBase<uint32>
             public const nint m_nCurrentRoundNumber = 0xAC0; // int32
@@ -58930,86 +58930,87 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nRoundsPlayedThisGame = 0x1440; // int32
             public const nint m_bFirstFormTicketsGranted = 0x1444; // bool
             public const nint m_bSecondFormTicketsGranted = 0x1445; // bool
-            public const nint m_bAscensionUnlockTicketsGranted = 0x1446; // bool
-            public const nint m_bHeroAvailabilityHasEventData = 0x1447; // bool
-            public const nint m_bCogliacciFirstFormDefeated = 0x16A0; // bool
-            public const nint m_bAdvanceGameState = 0x16A1; // bool
-            public const nint m_flGameStateStartTime = 0x16A4; // GameTime_t
-            public const nint m_flAirlockButtonTimerProgress = 0x16A8; // float32
-            public const nint m_flAirlockButtonTimerLastUpdateTime = 0x16AC; // GameTime_t
-            public const nint m_bEventRoundSetupForced = 0x16B0; // bool
-            public const nint m_bBossAggroPending = 0x16B1; // bool
-            public const nint m_mapSelectedEncounterIDs = 0x16B8; // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
-            public const nint m_mapRoundMapIDs = 0x16E0; // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
-            public const nint m_hAirlockEntranceIndicator = 0x170C; // CHandle<CDOTA_BaseNPC>
-            public const nint m_vecCurrentAirlockEventNPCs = 0x1710; // CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
-            public const nint m_mapGlobalGameAttributes = 0x1728; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
-            public const nint m_bBossIntroPlayed = 0x1788; // bool
-            public const nint m_nBossBattleMusicTrack = 0x178C; // int32
-            public const nint m_nPreviousBossBattleMusicTrack = 0x1790; // int32
-            public const nint m_bRoshanMusicPlaying = 0x1794; // bool
-            public const nint m_nDefeatedBossMaxHealth = 0x1798; // int32
-            public const nint m_bAllBossesDefeatedThisRound = 0x179C; // bool
-            public const nint m_sOptionalObjectiveRewardEventNPC = 0x17A0; // CUtlString
-            public const nint m_vecUsedOptionalObjectiveVIPs = 0x17A8; // CUtlVector<int32>
-            public const nint m_nPendingOptionalObjectiveVIPIndex = 0x17D8; // int32
-            public const nint m_nNextEventNPCGoldReward = 0x17DC; // int32
-            public const nint m_nSouvenirDealerVisits = 0x17E0; // int32
-            public const nint m_bBossIntroActive = 0x1804; // bool
-            public const nint m_bBossCinematicIsIntro = 0x1805; // bool
-            public const nint m_bRoomEntranceDoorOpenForCinematic = 0x1806; // bool
-            public const nint m_flBossIntroEndTime = 0x1808; // GameTime_t
-            public const nint m_flPreviousAirlockZapTimer = 0x1840; // float32
-            public const nint m_bPreviousAirlockSealed = 0x1844; // bool
-            public const nint m_nEliteBudgetAct = 0x1848; // int32
-            public const nint m_nEliteBudgetRemaining = 0x184C; // int32
-            public const nint m_nSpawnedEliteTypeMask = 0x1850; // uint32
-            public const nint m_bStartedGame = 0x1870; // bool
-            public const nint m_vTeleportSource = 0x1874; // VectorWS
-            public const nint m_flNextTeleportTime = 0x1880; // GameTime_t
-            public const nint m_vecUnitsToTeleport = 0x1888; // CUtlVector<CHandle<CDOTA_BaseNPC>>
-            public const nint m_flPlayerIntroStartTime = 0x18A0; // GameTime_t
-            public const nint m_hAnnouncer = 0x18A4; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
-            public const nint m_flAnnouncerHeroPickStartTime = 0x18A8; // GameTime_t
-            public const nint m_nAnnouncerEnemyAppearsRound = 0x18AC; // int32
-            public const nint m_nAnnouncerReadyLinesSpoken = 0x18B0; // uint32
-            public const nint m_bAnnouncerSpokePickScreenWaiting = 0x18B4; // bool
-            public const nint m_bAnnouncerSaferoomLinePending = 0x18B5; // bool
-            public const nint m_flHeroConversationEndTime = 0x18B8; // GameTime_t
-            public const nint m_bHeroConversationPending = 0x18BC; // bool
-            public const nint m_bAnnouncerRoundEndLineClaimed = 0x18BD; // bool
-            public const nint m_bSpeakingHeroGameEvent = 0x18BE; // bool
-            public const nint m_nEventID_OnHeroFinishSpawn = 0x18E8; // int32
-            public const nint m_nEventID_EntityKilled = 0x18EC; // int32
-            public const nint m_nEventID_EntityHurt = 0x18F0; // int32
-            public const nint m_nEventID_NPCSpawned = 0x18F4; // int32
-            public const nint m_nEventID_InventoryItemChange = 0x18F8; // int32
-            public const nint m_nEventID_OnTriggerStartTouch = 0x18FC; // int32
-            public const nint m_nEventID_OnTriggerEndTouch = 0x1900; // int32
-            public const nint m_nEventID_GameStateChange = 0x1904; // int32
-            public const nint m_nEventID_PlayerUsedAbility = 0x1908; // int32
-            public const nint m_nEventID_HeroSelected = 0x190C; // int32
-            public const nint m_nCustomEventListener_BuyItem = 0x1910; // int32
-            public const nint m_nCustomEventListener_RerollShop = 0x1914; // int32
-            public const nint m_nCustomEventListener_PurchaseTome = 0x1918; // int32
-            public const nint m_nCustomEventListener_PurchaseLife = 0x191C; // int32
-            public const nint m_nCustomEventListener_DismissAutoReviveNotice = 0x1920; // int32
-            public const nint m_nCustomEventListener_PickEventOption = 0x1924; // int32
-            public const nint m_nCustomEventListener_GiveEventNPCItem = 0x1928; // int32
-            public const nint m_nCustomEventListener_PickEnchantmentTarget = 0x192C; // int32
-            public const nint m_nCustomEventListener_PurchaseEnchantmentScroll = 0x1930; // int32
-            public const nint m_nCustomEventListener_PurchaseLimitedTimeOffer = 0x1934; // int32
-            public const nint m_nCustomEventListener_PurchaseShard = 0x1938; // int32
-            public const nint m_nCustomEventListener_PurchaseScepter = 0x193C; // int32
-            public const nint m_nCustomEventListener_ClientLoadingFinished = 0x1940; // int32
-            public const nint m_nCustomEventListener_LockItem = 0x1944; // int32
-            public const nint m_nCustomEventListener_MoveAffix = 0x1948; // int32
-            public const nint m_nCustomEventListener_UseSocketTool = 0x194C; // int32
-            public const nint m_nCustomEventListener_SetAffixViewerItem = 0x1950; // int32
-            public const nint m_nCustomEventListener_OpenShop = 0x1954; // int32
-            public const nint m_nCustomEventListener_PingRequest = 0x1958; // int32
-            public const nint m_nPurchasingShopItemIndex = 0x195C; // int32
-            public const nint m_nPurchasingShopComponentIndex = 0x1960; // int32
+            public const nint m_bAscensionLevelTicketBonusGranted = 0x1446; // bool
+            public const nint m_bAscensionUnlockTicketsGranted = 0x1447; // bool
+            public const nint m_bHeroAvailabilityHasEventData = 0x1448; // bool
+            public const nint m_bCogliacciFirstFormDefeated = 0x16A8; // bool
+            public const nint m_bAdvanceGameState = 0x16A9; // bool
+            public const nint m_flGameStateStartTime = 0x16AC; // GameTime_t
+            public const nint m_flAirlockButtonTimerProgress = 0x16B0; // float32
+            public const nint m_flAirlockButtonTimerLastUpdateTime = 0x16B4; // GameTime_t
+            public const nint m_bEventRoundSetupForced = 0x16B8; // bool
+            public const nint m_bBossAggroPending = 0x16B9; // bool
+            public const nint m_mapSelectedEncounterIDs = 0x16C0; // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
+            public const nint m_mapRoundMapIDs = 0x16E8; // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
+            public const nint m_hAirlockEntranceIndicator = 0x1714; // CHandle<CDOTA_BaseNPC>
+            public const nint m_vecCurrentAirlockEventNPCs = 0x1718; // CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
+            public const nint m_mapGlobalGameAttributes = 0x1730; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+            public const nint m_bBossIntroPlayed = 0x1790; // bool
+            public const nint m_nBossBattleMusicTrack = 0x1794; // int32
+            public const nint m_nPreviousBossBattleMusicTrack = 0x1798; // int32
+            public const nint m_bRoshanMusicPlaying = 0x179C; // bool
+            public const nint m_nDefeatedBossMaxHealth = 0x17A0; // int32
+            public const nint m_bAllBossesDefeatedThisRound = 0x17A4; // bool
+            public const nint m_sOptionalObjectiveRewardEventNPC = 0x17A8; // CUtlString
+            public const nint m_vecUsedOptionalObjectiveVIPs = 0x17B0; // CUtlVector<int32>
+            public const nint m_nPendingOptionalObjectiveVIPIndex = 0x17E0; // int32
+            public const nint m_nNextEventNPCGoldReward = 0x17E4; // int32
+            public const nint m_nSouvenirDealerVisits = 0x17E8; // int32
+            public const nint m_bBossIntroActive = 0x180C; // bool
+            public const nint m_bBossCinematicIsIntro = 0x180D; // bool
+            public const nint m_bRoomEntranceDoorOpenForCinematic = 0x180E; // bool
+            public const nint m_flBossIntroEndTime = 0x1810; // GameTime_t
+            public const nint m_flPreviousAirlockZapTimer = 0x1848; // float32
+            public const nint m_bPreviousAirlockSealed = 0x184C; // bool
+            public const nint m_nEliteBudgetAct = 0x1850; // int32
+            public const nint m_nEliteBudgetRemaining = 0x1854; // int32
+            public const nint m_nSpawnedEliteTypeMask = 0x1858; // uint32
+            public const nint m_bStartedGame = 0x1878; // bool
+            public const nint m_vTeleportSource = 0x187C; // VectorWS
+            public const nint m_flNextTeleportTime = 0x1888; // GameTime_t
+            public const nint m_vecUnitsToTeleport = 0x1890; // CUtlVector<CHandle<CDOTA_BaseNPC>>
+            public const nint m_flPlayerIntroStartTime = 0x18A8; // GameTime_t
+            public const nint m_hAnnouncer = 0x18AC; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
+            public const nint m_flAnnouncerHeroPickStartTime = 0x18B0; // GameTime_t
+            public const nint m_nAnnouncerEnemyAppearsRound = 0x18B4; // int32
+            public const nint m_nAnnouncerReadyLinesSpoken = 0x18B8; // uint32
+            public const nint m_bAnnouncerSpokePickScreenWaiting = 0x18BC; // bool
+            public const nint m_bAnnouncerSaferoomLinePending = 0x18BD; // bool
+            public const nint m_flHeroConversationEndTime = 0x18C0; // GameTime_t
+            public const nint m_bHeroConversationPending = 0x18C4; // bool
+            public const nint m_bAnnouncerRoundEndLineClaimed = 0x18C5; // bool
+            public const nint m_bSpeakingHeroGameEvent = 0x18C6; // bool
+            public const nint m_nEventID_OnHeroFinishSpawn = 0x18F0; // int32
+            public const nint m_nEventID_EntityKilled = 0x18F4; // int32
+            public const nint m_nEventID_EntityHurt = 0x18F8; // int32
+            public const nint m_nEventID_NPCSpawned = 0x18FC; // int32
+            public const nint m_nEventID_InventoryItemChange = 0x1900; // int32
+            public const nint m_nEventID_OnTriggerStartTouch = 0x1904; // int32
+            public const nint m_nEventID_OnTriggerEndTouch = 0x1908; // int32
+            public const nint m_nEventID_GameStateChange = 0x190C; // int32
+            public const nint m_nEventID_PlayerUsedAbility = 0x1910; // int32
+            public const nint m_nEventID_HeroSelected = 0x1914; // int32
+            public const nint m_nCustomEventListener_BuyItem = 0x1918; // int32
+            public const nint m_nCustomEventListener_RerollShop = 0x191C; // int32
+            public const nint m_nCustomEventListener_PurchaseTome = 0x1920; // int32
+            public const nint m_nCustomEventListener_PurchaseLife = 0x1924; // int32
+            public const nint m_nCustomEventListener_DismissAutoReviveNotice = 0x1928; // int32
+            public const nint m_nCustomEventListener_PickEventOption = 0x192C; // int32
+            public const nint m_nCustomEventListener_GiveEventNPCItem = 0x1930; // int32
+            public const nint m_nCustomEventListener_PickEnchantmentTarget = 0x1934; // int32
+            public const nint m_nCustomEventListener_PurchaseEnchantmentScroll = 0x1938; // int32
+            public const nint m_nCustomEventListener_PurchaseLimitedTimeOffer = 0x193C; // int32
+            public const nint m_nCustomEventListener_PurchaseShard = 0x1940; // int32
+            public const nint m_nCustomEventListener_PurchaseScepter = 0x1944; // int32
+            public const nint m_nCustomEventListener_ClientLoadingFinished = 0x1948; // int32
+            public const nint m_nCustomEventListener_LockItem = 0x194C; // int32
+            public const nint m_nCustomEventListener_MoveAffix = 0x1950; // int32
+            public const nint m_nCustomEventListener_UseSocketTool = 0x1954; // int32
+            public const nint m_nCustomEventListener_SetAffixViewerItem = 0x1958; // int32
+            public const nint m_nCustomEventListener_OpenShop = 0x195C; // int32
+            public const nint m_nCustomEventListener_PingRequest = 0x1960; // int32
+            public const nint m_nPurchasingShopItemIndex = 0x1964; // int32
+            public const nint m_nPurchasingShopComponentIndex = 0x1968; // int32
         }
         // Parent: None
         // Field count: 25
@@ -66935,7 +66936,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_unPeriodicResourceID = 0x10; // PeriodicResourceID_t
         }
         // Parent: NextBotCombatCharacter
-        // Field count: 276
+        // Field count: 277
         public static class CDOTA_BaseNPC {
             public const nint m_bPledgedOfrenda = 0xA58; // bool
             public const nint m_iUnitType = 0xA5C; // uint32
@@ -67178,6 +67179,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nScepterUpgradeID = 0x17D4; // uint32
             public const nint m_nShardUpgradeID = 0x17D8; // uint32
             public const nint m_bHasConsideredNPCController = 0x17DC; // bool
+            public const nint m_bDeleteNPCControllerAfterUpdate = 0x17DD; // bool
             public const nint m_strLastKillerAbility = 0x17E8; // CUtlString
             public const nint m_anglediff = 0x17F0; // int32
             public const nint m_NetworkActivity = 0x17F4; // int32
@@ -71450,7 +71452,7 @@ namespace Dota2Dumper.Schemas {
             public const nint m_list = 0x60; // CUtlVector<globalentity_t>
         }
         // Parent: None
-        // Field count: 163
+        // Field count: 164
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -71492,33 +71494,34 @@ namespace Dota2Dumper.Schemas {
             public const nint m_vecScoreThresholds = 0xC8; // CUtlVector<int32>
             public const nint m_nCarnivalTicketsForFirstForm = 0xE0; // int32
             public const nint m_nCarnivalTicketsForSecondForm = 0xE4; // int32
-            public const nint m_nCarnivalTicketsForAscensionUnlock = 0xE8; // int32
-            public const nint m_nCarnivalTicketsPerStar = 0xEC; // int32
-            public const nint m_nShopMaxItems = 0xF0; // int32
-            public const nint m_nShopMaxUpgradeOffers = 0xF4; // int32
-            public const nint m_nShopMinimumUpgradeCandidates = 0xF8; // int32
-            public const nint m_nShopMaxRelicOffers = 0xFC; // int32
-            public const nint m_flShopUpgradeItemWeightMultiplier = 0x100; // float32
-            public const nint m_nNumDiscountedItems = 0x104; // int32
-            public const nint m_flPriceDiscount = 0x108; // float32
-            public const nint m_flCompletableRecipeWeightMultiplier = 0x10C; // float32
-            public const nint m_flExcludedInCraftablesCompletableRecipeWeightMultiplier = 0x110; // float32
-            public const nint m_flNotAffordableWeightMultiplier = 0x114; // float32
-            public const nint m_flNotAffordableRerollWeightMultiplier = 0x118; // float32
-            public const nint m_flAlreadySeenNotBoughtWeightMultiplier = 0x11C; // float32
-            public const nint m_flSkippedAffordableItemsWeightMultiplier = 0x120; // float32
-            public const nint m_flLowCostUpgradedItemWeightMultiplier = 0x124; // float32
-            public const nint m_flLowCostThresholdPercentage = 0x128; // float32
-            public const nint m_flBaseLegendaryAffixChance = 0x12C; // float32
-            public const nint m_flEscalatingLegendaryAffixChance = 0x130; // float32
-            public const nint m_flRareAffixChance = 0x134; // float32
-            public const nint m_flUncommonAffixChance = 0x138; // float32
-            public const nint m_flAffixEnchantmentScrollPriceMultiplier = 0x13C; // float32
-            public const nint m_flTomeStartingChanceMultiplier = 0x140; // float32
-            public const nint m_flTomeIncrementingChanceMultiplier = 0x144; // float32
-            public const nint m_flAntiqueWeightMultiplier = 0x148; // float32
-            public const nint m_flAntiqueUpgradeItemWeightEffectiveness = 0x14C; // float32
-            public const nint m_nNumEnchantmentScrolls = 0x150; // int32
+            public const nint m_flCarnivalTicketsBonusPctPerAscensionLevel = 0xE8; // float32
+            public const nint m_nCarnivalTicketsForAscensionUnlock = 0xEC; // int32
+            public const nint m_nCarnivalTicketsPerStar = 0xF0; // int32
+            public const nint m_nShopMaxItems = 0xF4; // int32
+            public const nint m_nShopMaxUpgradeOffers = 0xF8; // int32
+            public const nint m_nShopMinimumUpgradeCandidates = 0xFC; // int32
+            public const nint m_nShopMaxRelicOffers = 0x100; // int32
+            public const nint m_flShopUpgradeItemWeightMultiplier = 0x104; // float32
+            public const nint m_nNumDiscountedItems = 0x108; // int32
+            public const nint m_flPriceDiscount = 0x10C; // float32
+            public const nint m_flCompletableRecipeWeightMultiplier = 0x110; // float32
+            public const nint m_flExcludedInCraftablesCompletableRecipeWeightMultiplier = 0x114; // float32
+            public const nint m_flNotAffordableWeightMultiplier = 0x118; // float32
+            public const nint m_flNotAffordableRerollWeightMultiplier = 0x11C; // float32
+            public const nint m_flAlreadySeenNotBoughtWeightMultiplier = 0x120; // float32
+            public const nint m_flSkippedAffordableItemsWeightMultiplier = 0x124; // float32
+            public const nint m_flLowCostUpgradedItemWeightMultiplier = 0x128; // float32
+            public const nint m_flLowCostThresholdPercentage = 0x12C; // float32
+            public const nint m_flBaseLegendaryAffixChance = 0x130; // float32
+            public const nint m_flEscalatingLegendaryAffixChance = 0x134; // float32
+            public const nint m_flRareAffixChance = 0x138; // float32
+            public const nint m_flUncommonAffixChance = 0x13C; // float32
+            public const nint m_flAffixEnchantmentScrollPriceMultiplier = 0x140; // float32
+            public const nint m_flTomeStartingChanceMultiplier = 0x144; // float32
+            public const nint m_flTomeIncrementingChanceMultiplier = 0x148; // float32
+            public const nint m_flAntiqueWeightMultiplier = 0x14C; // float32
+            public const nint m_flAntiqueUpgradeItemWeightEffectiveness = 0x150; // float32
+            public const nint m_nNumEnchantmentScrolls = 0x154; // int32
             public const nint m_vecEnchantmentScrollLevelWeights = 0x158; // CUtlVector<int32>
             public const nint m_vecDefaultAffixGoldCosts = 0x170; // CUtlVector<int32>
             public const nint m_nNumLimitedTimeOffers = 0x188; // int32

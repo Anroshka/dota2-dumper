@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-07 07:50:13.722640400 UTC
+// 2026-12-08 07:11:44.994153900 UTC
 
 #pragma once
 
@@ -16,7 +16,7 @@ namespace dota2_dumper {
         constexpr std::ptrdiff_t forward = 0x65A0320;
         constexpr std::ptrdiff_t jump = 0x65A05F0;
         constexpr std::ptrdiff_t left = 0x65A0440;
-        constexpr std::ptrdiff_t query = 0x6E1C7F0;
+        constexpr std::ptrdiff_t query = 0x6E1C770;
         constexpr std::ptrdiff_t reload = 0x65A0050;
         constexpr std::ptrdiff_t right = 0x65A04D0;
         constexpr std::ptrdiff_t sprint = 0x659FFC0;

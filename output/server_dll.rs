@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-07 07:50:13.722640400 UTC
+// 2026-12-08 07:11:44.994153900 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -59300,7 +59300,7 @@ pub mod dota2_dumper {
                 pub const m_vecGoldEarned: usize = 0x620; // CNetworkUtlVectorBase<int32>
             }
             // Parent: CDOTABaseGameMode
-            // Field count: 142
+            // Field count: 143
             pub mod CDOTA_DarkCarnival_GameMode {
                 pub const m_vecLoadingSpawnGroups: usize = 0xAA8; // CNetworkUtlVectorBase<uint32>
                 pub const m_nCurrentRoundNumber: usize = 0xAC0; // int32
@@ -59364,86 +59364,87 @@ pub mod dota2_dumper {
                 pub const m_nRoundsPlayedThisGame: usize = 0x1440; // int32
                 pub const m_bFirstFormTicketsGranted: usize = 0x1444; // bool
                 pub const m_bSecondFormTicketsGranted: usize = 0x1445; // bool
-                pub const m_bAscensionUnlockTicketsGranted: usize = 0x1446; // bool
-                pub const m_bHeroAvailabilityHasEventData: usize = 0x1447; // bool
-                pub const m_bCogliacciFirstFormDefeated: usize = 0x16A0; // bool
-                pub const m_bAdvanceGameState: usize = 0x16A1; // bool
-                pub const m_flGameStateStartTime: usize = 0x16A4; // GameTime_t
-                pub const m_flAirlockButtonTimerProgress: usize = 0x16A8; // float32
-                pub const m_flAirlockButtonTimerLastUpdateTime: usize = 0x16AC; // GameTime_t
-                pub const m_bEventRoundSetupForced: usize = 0x16B0; // bool
-                pub const m_bBossAggroPending: usize = 0x16B1; // bool
-                pub const m_mapSelectedEncounterIDs: usize = 0x16B8; // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
-                pub const m_mapRoundMapIDs: usize = 0x16E0; // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
-                pub const m_hAirlockEntranceIndicator: usize = 0x170C; // CHandle<CDOTA_BaseNPC>
-                pub const m_vecCurrentAirlockEventNPCs: usize = 0x1710; // CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
-                pub const m_mapGlobalGameAttributes: usize = 0x1728; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
-                pub const m_bBossIntroPlayed: usize = 0x1788; // bool
-                pub const m_nBossBattleMusicTrack: usize = 0x178C; // int32
-                pub const m_nPreviousBossBattleMusicTrack: usize = 0x1790; // int32
-                pub const m_bRoshanMusicPlaying: usize = 0x1794; // bool
-                pub const m_nDefeatedBossMaxHealth: usize = 0x1798; // int32
-                pub const m_bAllBossesDefeatedThisRound: usize = 0x179C; // bool
-                pub const m_sOptionalObjectiveRewardEventNPC: usize = 0x17A0; // CUtlString
-                pub const m_vecUsedOptionalObjectiveVIPs: usize = 0x17A8; // CUtlVector<int32>
-                pub const m_nPendingOptionalObjectiveVIPIndex: usize = 0x17D8; // int32
-                pub const m_nNextEventNPCGoldReward: usize = 0x17DC; // int32
-                pub const m_nSouvenirDealerVisits: usize = 0x17E0; // int32
-                pub const m_bBossIntroActive: usize = 0x1804; // bool
-                pub const m_bBossCinematicIsIntro: usize = 0x1805; // bool
-                pub const m_bRoomEntranceDoorOpenForCinematic: usize = 0x1806; // bool
-                pub const m_flBossIntroEndTime: usize = 0x1808; // GameTime_t
-                pub const m_flPreviousAirlockZapTimer: usize = 0x1840; // float32
-                pub const m_bPreviousAirlockSealed: usize = 0x1844; // bool
-                pub const m_nEliteBudgetAct: usize = 0x1848; // int32
-                pub const m_nEliteBudgetRemaining: usize = 0x184C; // int32
-                pub const m_nSpawnedEliteTypeMask: usize = 0x1850; // uint32
-                pub const m_bStartedGame: usize = 0x1870; // bool
-                pub const m_vTeleportSource: usize = 0x1874; // VectorWS
-                pub const m_flNextTeleportTime: usize = 0x1880; // GameTime_t
-                pub const m_vecUnitsToTeleport: usize = 0x1888; // CUtlVector<CHandle<CDOTA_BaseNPC>>
-                pub const m_flPlayerIntroStartTime: usize = 0x18A0; // GameTime_t
-                pub const m_hAnnouncer: usize = 0x18A4; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
-                pub const m_flAnnouncerHeroPickStartTime: usize = 0x18A8; // GameTime_t
-                pub const m_nAnnouncerEnemyAppearsRound: usize = 0x18AC; // int32
-                pub const m_nAnnouncerReadyLinesSpoken: usize = 0x18B0; // uint32
-                pub const m_bAnnouncerSpokePickScreenWaiting: usize = 0x18B4; // bool
-                pub const m_bAnnouncerSaferoomLinePending: usize = 0x18B5; // bool
-                pub const m_flHeroConversationEndTime: usize = 0x18B8; // GameTime_t
-                pub const m_bHeroConversationPending: usize = 0x18BC; // bool
-                pub const m_bAnnouncerRoundEndLineClaimed: usize = 0x18BD; // bool
-                pub const m_bSpeakingHeroGameEvent: usize = 0x18BE; // bool
-                pub const m_nEventID_OnHeroFinishSpawn: usize = 0x18E8; // int32
-                pub const m_nEventID_EntityKilled: usize = 0x18EC; // int32
-                pub const m_nEventID_EntityHurt: usize = 0x18F0; // int32
-                pub const m_nEventID_NPCSpawned: usize = 0x18F4; // int32
-                pub const m_nEventID_InventoryItemChange: usize = 0x18F8; // int32
-                pub const m_nEventID_OnTriggerStartTouch: usize = 0x18FC; // int32
-                pub const m_nEventID_OnTriggerEndTouch: usize = 0x1900; // int32
-                pub const m_nEventID_GameStateChange: usize = 0x1904; // int32
-                pub const m_nEventID_PlayerUsedAbility: usize = 0x1908; // int32
-                pub const m_nEventID_HeroSelected: usize = 0x190C; // int32
-                pub const m_nCustomEventListener_BuyItem: usize = 0x1910; // int32
-                pub const m_nCustomEventListener_RerollShop: usize = 0x1914; // int32
-                pub const m_nCustomEventListener_PurchaseTome: usize = 0x1918; // int32
-                pub const m_nCustomEventListener_PurchaseLife: usize = 0x191C; // int32
-                pub const m_nCustomEventListener_DismissAutoReviveNotice: usize = 0x1920; // int32
-                pub const m_nCustomEventListener_PickEventOption: usize = 0x1924; // int32
-                pub const m_nCustomEventListener_GiveEventNPCItem: usize = 0x1928; // int32
-                pub const m_nCustomEventListener_PickEnchantmentTarget: usize = 0x192C; // int32
-                pub const m_nCustomEventListener_PurchaseEnchantmentScroll: usize = 0x1930; // int32
-                pub const m_nCustomEventListener_PurchaseLimitedTimeOffer: usize = 0x1934; // int32
-                pub const m_nCustomEventListener_PurchaseShard: usize = 0x1938; // int32
-                pub const m_nCustomEventListener_PurchaseScepter: usize = 0x193C; // int32
-                pub const m_nCustomEventListener_ClientLoadingFinished: usize = 0x1940; // int32
-                pub const m_nCustomEventListener_LockItem: usize = 0x1944; // int32
-                pub const m_nCustomEventListener_MoveAffix: usize = 0x1948; // int32
-                pub const m_nCustomEventListener_UseSocketTool: usize = 0x194C; // int32
-                pub const m_nCustomEventListener_SetAffixViewerItem: usize = 0x1950; // int32
-                pub const m_nCustomEventListener_OpenShop: usize = 0x1954; // int32
-                pub const m_nCustomEventListener_PingRequest: usize = 0x1958; // int32
-                pub const m_nPurchasingShopItemIndex: usize = 0x195C; // int32
-                pub const m_nPurchasingShopComponentIndex: usize = 0x1960; // int32
+                pub const m_bAscensionLevelTicketBonusGranted: usize = 0x1446; // bool
+                pub const m_bAscensionUnlockTicketsGranted: usize = 0x1447; // bool
+                pub const m_bHeroAvailabilityHasEventData: usize = 0x1448; // bool
+                pub const m_bCogliacciFirstFormDefeated: usize = 0x16A8; // bool
+                pub const m_bAdvanceGameState: usize = 0x16A9; // bool
+                pub const m_flGameStateStartTime: usize = 0x16AC; // GameTime_t
+                pub const m_flAirlockButtonTimerProgress: usize = 0x16B0; // float32
+                pub const m_flAirlockButtonTimerLastUpdateTime: usize = 0x16B4; // GameTime_t
+                pub const m_bEventRoundSetupForced: usize = 0x16B8; // bool
+                pub const m_bBossAggroPending: usize = 0x16B9; // bool
+                pub const m_mapSelectedEncounterIDs: usize = 0x16C0; // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
+                pub const m_mapRoundMapIDs: usize = 0x16E8; // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
+                pub const m_hAirlockEntranceIndicator: usize = 0x1714; // CHandle<CDOTA_BaseNPC>
+                pub const m_vecCurrentAirlockEventNPCs: usize = 0x1718; // CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
+                pub const m_mapGlobalGameAttributes: usize = 0x1730; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+                pub const m_bBossIntroPlayed: usize = 0x1790; // bool
+                pub const m_nBossBattleMusicTrack: usize = 0x1794; // int32
+                pub const m_nPreviousBossBattleMusicTrack: usize = 0x1798; // int32
+                pub const m_bRoshanMusicPlaying: usize = 0x179C; // bool
+                pub const m_nDefeatedBossMaxHealth: usize = 0x17A0; // int32
+                pub const m_bAllBossesDefeatedThisRound: usize = 0x17A4; // bool
+                pub const m_sOptionalObjectiveRewardEventNPC: usize = 0x17A8; // CUtlString
+                pub const m_vecUsedOptionalObjectiveVIPs: usize = 0x17B0; // CUtlVector<int32>
+                pub const m_nPendingOptionalObjectiveVIPIndex: usize = 0x17E0; // int32
+                pub const m_nNextEventNPCGoldReward: usize = 0x17E4; // int32
+                pub const m_nSouvenirDealerVisits: usize = 0x17E8; // int32
+                pub const m_bBossIntroActive: usize = 0x180C; // bool
+                pub const m_bBossCinematicIsIntro: usize = 0x180D; // bool
+                pub const m_bRoomEntranceDoorOpenForCinematic: usize = 0x180E; // bool
+                pub const m_flBossIntroEndTime: usize = 0x1810; // GameTime_t
+                pub const m_flPreviousAirlockZapTimer: usize = 0x1848; // float32
+                pub const m_bPreviousAirlockSealed: usize = 0x184C; // bool
+                pub const m_nEliteBudgetAct: usize = 0x1850; // int32
+                pub const m_nEliteBudgetRemaining: usize = 0x1854; // int32
+                pub const m_nSpawnedEliteTypeMask: usize = 0x1858; // uint32
+                pub const m_bStartedGame: usize = 0x1878; // bool
+                pub const m_vTeleportSource: usize = 0x187C; // VectorWS
+                pub const m_flNextTeleportTime: usize = 0x1888; // GameTime_t
+                pub const m_vecUnitsToTeleport: usize = 0x1890; // CUtlVector<CHandle<CDOTA_BaseNPC>>
+                pub const m_flPlayerIntroStartTime: usize = 0x18A8; // GameTime_t
+                pub const m_hAnnouncer: usize = 0x18AC; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
+                pub const m_flAnnouncerHeroPickStartTime: usize = 0x18B0; // GameTime_t
+                pub const m_nAnnouncerEnemyAppearsRound: usize = 0x18B4; // int32
+                pub const m_nAnnouncerReadyLinesSpoken: usize = 0x18B8; // uint32
+                pub const m_bAnnouncerSpokePickScreenWaiting: usize = 0x18BC; // bool
+                pub const m_bAnnouncerSaferoomLinePending: usize = 0x18BD; // bool
+                pub const m_flHeroConversationEndTime: usize = 0x18C0; // GameTime_t
+                pub const m_bHeroConversationPending: usize = 0x18C4; // bool
+                pub const m_bAnnouncerRoundEndLineClaimed: usize = 0x18C5; // bool
+                pub const m_bSpeakingHeroGameEvent: usize = 0x18C6; // bool
+                pub const m_nEventID_OnHeroFinishSpawn: usize = 0x18F0; // int32
+                pub const m_nEventID_EntityKilled: usize = 0x18F4; // int32
+                pub const m_nEventID_EntityHurt: usize = 0x18F8; // int32
+                pub const m_nEventID_NPCSpawned: usize = 0x18FC; // int32
+                pub const m_nEventID_InventoryItemChange: usize = 0x1900; // int32
+                pub const m_nEventID_OnTriggerStartTouch: usize = 0x1904; // int32
+                pub const m_nEventID_OnTriggerEndTouch: usize = 0x1908; // int32
+                pub const m_nEventID_GameStateChange: usize = 0x190C; // int32
+                pub const m_nEventID_PlayerUsedAbility: usize = 0x1910; // int32
+                pub const m_nEventID_HeroSelected: usize = 0x1914; // int32
+                pub const m_nCustomEventListener_BuyItem: usize = 0x1918; // int32
+                pub const m_nCustomEventListener_RerollShop: usize = 0x191C; // int32
+                pub const m_nCustomEventListener_PurchaseTome: usize = 0x1920; // int32
+                pub const m_nCustomEventListener_PurchaseLife: usize = 0x1924; // int32
+                pub const m_nCustomEventListener_DismissAutoReviveNotice: usize = 0x1928; // int32
+                pub const m_nCustomEventListener_PickEventOption: usize = 0x192C; // int32
+                pub const m_nCustomEventListener_GiveEventNPCItem: usize = 0x1930; // int32
+                pub const m_nCustomEventListener_PickEnchantmentTarget: usize = 0x1934; // int32
+                pub const m_nCustomEventListener_PurchaseEnchantmentScroll: usize = 0x1938; // int32
+                pub const m_nCustomEventListener_PurchaseLimitedTimeOffer: usize = 0x193C; // int32
+                pub const m_nCustomEventListener_PurchaseShard: usize = 0x1940; // int32
+                pub const m_nCustomEventListener_PurchaseScepter: usize = 0x1944; // int32
+                pub const m_nCustomEventListener_ClientLoadingFinished: usize = 0x1948; // int32
+                pub const m_nCustomEventListener_LockItem: usize = 0x194C; // int32
+                pub const m_nCustomEventListener_MoveAffix: usize = 0x1950; // int32
+                pub const m_nCustomEventListener_UseSocketTool: usize = 0x1954; // int32
+                pub const m_nCustomEventListener_SetAffixViewerItem: usize = 0x1958; // int32
+                pub const m_nCustomEventListener_OpenShop: usize = 0x195C; // int32
+                pub const m_nCustomEventListener_PingRequest: usize = 0x1960; // int32
+                pub const m_nPurchasingShopItemIndex: usize = 0x1964; // int32
+                pub const m_nPurchasingShopComponentIndex: usize = 0x1968; // int32
             }
             // Parent: None
             // Field count: 25
@@ -67369,7 +67370,7 @@ pub mod dota2_dumper {
                 pub const m_unPeriodicResourceID: usize = 0x10; // PeriodicResourceID_t
             }
             // Parent: NextBotCombatCharacter
-            // Field count: 276
+            // Field count: 277
             pub mod CDOTA_BaseNPC {
                 pub const m_bPledgedOfrenda: usize = 0xA58; // bool
                 pub const m_iUnitType: usize = 0xA5C; // uint32
@@ -67612,6 +67613,7 @@ pub mod dota2_dumper {
                 pub const m_nScepterUpgradeID: usize = 0x17D4; // uint32
                 pub const m_nShardUpgradeID: usize = 0x17D8; // uint32
                 pub const m_bHasConsideredNPCController: usize = 0x17DC; // bool
+                pub const m_bDeleteNPCControllerAfterUpdate: usize = 0x17DD; // bool
                 pub const m_strLastKillerAbility: usize = 0x17E8; // CUtlString
                 pub const m_anglediff: usize = 0x17F0; // int32
                 pub const m_NetworkActivity: usize = 0x17F4; // int32
@@ -71884,7 +71886,7 @@ pub mod dota2_dumper {
                 pub const m_list: usize = 0x60; // CUtlVector<globalentity_t>
             }
             // Parent: None
-            // Field count: 163
+            // Field count: 164
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -71926,33 +71928,34 @@ pub mod dota2_dumper {
                 pub const m_vecScoreThresholds: usize = 0xC8; // CUtlVector<int32>
                 pub const m_nCarnivalTicketsForFirstForm: usize = 0xE0; // int32
                 pub const m_nCarnivalTicketsForSecondForm: usize = 0xE4; // int32
-                pub const m_nCarnivalTicketsForAscensionUnlock: usize = 0xE8; // int32
-                pub const m_nCarnivalTicketsPerStar: usize = 0xEC; // int32
-                pub const m_nShopMaxItems: usize = 0xF0; // int32
-                pub const m_nShopMaxUpgradeOffers: usize = 0xF4; // int32
-                pub const m_nShopMinimumUpgradeCandidates: usize = 0xF8; // int32
-                pub const m_nShopMaxRelicOffers: usize = 0xFC; // int32
-                pub const m_flShopUpgradeItemWeightMultiplier: usize = 0x100; // float32
-                pub const m_nNumDiscountedItems: usize = 0x104; // int32
-                pub const m_flPriceDiscount: usize = 0x108; // float32
-                pub const m_flCompletableRecipeWeightMultiplier: usize = 0x10C; // float32
-                pub const m_flExcludedInCraftablesCompletableRecipeWeightMultiplier: usize = 0x110; // float32
-                pub const m_flNotAffordableWeightMultiplier: usize = 0x114; // float32
-                pub const m_flNotAffordableRerollWeightMultiplier: usize = 0x118; // float32
-                pub const m_flAlreadySeenNotBoughtWeightMultiplier: usize = 0x11C; // float32
-                pub const m_flSkippedAffordableItemsWeightMultiplier: usize = 0x120; // float32
-                pub const m_flLowCostUpgradedItemWeightMultiplier: usize = 0x124; // float32
-                pub const m_flLowCostThresholdPercentage: usize = 0x128; // float32
-                pub const m_flBaseLegendaryAffixChance: usize = 0x12C; // float32
-                pub const m_flEscalatingLegendaryAffixChance: usize = 0x130; // float32
-                pub const m_flRareAffixChance: usize = 0x134; // float32
-                pub const m_flUncommonAffixChance: usize = 0x138; // float32
-                pub const m_flAffixEnchantmentScrollPriceMultiplier: usize = 0x13C; // float32
-                pub const m_flTomeStartingChanceMultiplier: usize = 0x140; // float32
-                pub const m_flTomeIncrementingChanceMultiplier: usize = 0x144; // float32
-                pub const m_flAntiqueWeightMultiplier: usize = 0x148; // float32
-                pub const m_flAntiqueUpgradeItemWeightEffectiveness: usize = 0x14C; // float32
-                pub const m_nNumEnchantmentScrolls: usize = 0x150; // int32
+                pub const m_flCarnivalTicketsBonusPctPerAscensionLevel: usize = 0xE8; // float32
+                pub const m_nCarnivalTicketsForAscensionUnlock: usize = 0xEC; // int32
+                pub const m_nCarnivalTicketsPerStar: usize = 0xF0; // int32
+                pub const m_nShopMaxItems: usize = 0xF4; // int32
+                pub const m_nShopMaxUpgradeOffers: usize = 0xF8; // int32
+                pub const m_nShopMinimumUpgradeCandidates: usize = 0xFC; // int32
+                pub const m_nShopMaxRelicOffers: usize = 0x100; // int32
+                pub const m_flShopUpgradeItemWeightMultiplier: usize = 0x104; // float32
+                pub const m_nNumDiscountedItems: usize = 0x108; // int32
+                pub const m_flPriceDiscount: usize = 0x10C; // float32
+                pub const m_flCompletableRecipeWeightMultiplier: usize = 0x110; // float32
+                pub const m_flExcludedInCraftablesCompletableRecipeWeightMultiplier: usize = 0x114; // float32
+                pub const m_flNotAffordableWeightMultiplier: usize = 0x118; // float32
+                pub const m_flNotAffordableRerollWeightMultiplier: usize = 0x11C; // float32
+                pub const m_flAlreadySeenNotBoughtWeightMultiplier: usize = 0x120; // float32
+                pub const m_flSkippedAffordableItemsWeightMultiplier: usize = 0x124; // float32
+                pub const m_flLowCostUpgradedItemWeightMultiplier: usize = 0x128; // float32
+                pub const m_flLowCostThresholdPercentage: usize = 0x12C; // float32
+                pub const m_flBaseLegendaryAffixChance: usize = 0x130; // float32
+                pub const m_flEscalatingLegendaryAffixChance: usize = 0x134; // float32
+                pub const m_flRareAffixChance: usize = 0x138; // float32
+                pub const m_flUncommonAffixChance: usize = 0x13C; // float32
+                pub const m_flAffixEnchantmentScrollPriceMultiplier: usize = 0x140; // float32
+                pub const m_flTomeStartingChanceMultiplier: usize = 0x144; // float32
+                pub const m_flTomeIncrementingChanceMultiplier: usize = 0x148; // float32
+                pub const m_flAntiqueWeightMultiplier: usize = 0x14C; // float32
+                pub const m_flAntiqueUpgradeItemWeightEffectiveness: usize = 0x150; // float32
+                pub const m_nNumEnchantmentScrolls: usize = 0x154; // int32
                 pub const m_vecEnchantmentScrollLevelWeights: usize = 0x158; // CUtlVector<int32>
                 pub const m_vecDefaultAffixGoldCosts: usize = 0x170; // CUtlVector<int32>
                 pub const m_nNumLimitedTimeOffers: usize = 0x188; // int32

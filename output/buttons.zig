@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-07 07:50:13.722640400 UTC
+// 2026-12-08 07:11:44.994153900 UTC
 
 pub const dota2_dumper = struct {
     // Module: client.dll
@@ -11,7 +11,7 @@ pub const dota2_dumper = struct {
         pub const forward: usize = 0x65A0320;
         pub const jump: usize = 0x65A05F0;
         pub const left: usize = 0x65A0440;
-        pub const query: usize = 0x6E1C7F0;
+        pub const query: usize = 0x6E1C770;
         pub const reload: usize = 0x65A0050;
         pub const right: usize = 0x65A04D0;
         pub const sprint: usize = 0x659FFC0;

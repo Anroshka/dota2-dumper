@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-07 07:50:13.722640400 UTC
+// 2026-12-08 07:11:44.994153900 UTC
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -7,12 +7,12 @@ pub mod dota2_dumper {
     pub mod offsets {
         // Module: client.dll
         pub mod client_dll {
-            pub const dwEntityList: usize = 0x7176FB0;
-            pub const dwGameEntitySystem: usize = 0x7176FB0;
+            pub const dwEntityList: usize = 0x7176F40;
+            pub const dwGameEntitySystem: usize = 0x7176F40;
             pub const dwGameEntitySystem_entityCount: usize = 0x20C0;
-            pub const dwGameRules: usize = 0x6DDE930;
+            pub const dwGameRules: usize = 0x6DDE8B0;
             pub const dwGlobalVars: usize = 0x659B540;
-            pub const dwViewRender: usize = 0x6DE57B8;
+            pub const dwViewRender: usize = 0x6DE5738;
         }
         // Module: engine2.dll
         pub mod engine2_dll {
