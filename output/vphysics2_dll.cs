@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-08 07:11:44.994153900 UTC
+// 2026-12-10 08:57:31.937160500 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: vphysics2.dll

@@ -1,15 +1,15 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-08 07:11:44.994153900 UTC
+// 2026-12-10 08:57:31.937160500 UTC
 
 namespace Dota2Dumper.Offsets {
     // Module: client.dll
     public static class ClientDll {
-        public const nint dwEntityList = 0x7176F40;
-        public const nint dwGameEntitySystem = 0x7176F40;
+        public const nint dwEntityList = 0x725B060;
+        public const nint dwGameEntitySystem = 0x725B060;
         public const nint dwGameEntitySystem_entityCount = 0x20C0;
-        public const nint dwGameRules = 0x6DDE8B0;
-        public const nint dwGlobalVars = 0x659B540;
-        public const nint dwViewRender = 0x6DE5738;
+        public const nint dwGameRules = 0x6EC2900;
+        public const nint dwGlobalVars = 0x6668650;
+        public const nint dwViewRender = 0x6EC9E88;
     }
     // Module: engine2.dll
     public static class Engine2Dll {

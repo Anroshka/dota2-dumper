@@ -1,12 +1,12 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-08 07:11:44.994153900 UTC
+// 2026-12-10 08:57:31.937160500 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
 pub mod dota2_dumper {
     pub mod schemas {
         // Module: server.dll
-        // Class count: 9476
+        // Class count: 9651
         // Enum count: 464
         pub mod server_dll {
             // Alignment: 4
@@ -4874,7 +4874,7 @@ pub mod dota2_dumper {
                 k_EHighPriorityMM_HighDemand = 0x44
             }
             // Alignment: 4
-            // Member count: 12
+            // Member count: 22
             #[repr(u32)]
             pub enum EEnemyEliteType {
                 EEnemyEliteType_Invalid = 0xFFFFFFFF,
@@ -4888,7 +4888,17 @@ pub mod dota2_dumper {
                 EEnemyEliteType_Bulwark = 0x7,
                 EEnemyEliteType_Shell = 0x8,
                 EEnemyEliteType_Swarm = 0x9,
-                EEnemyEliteType_Count = 0xA
+                EEnemyEliteType_Disable = 0xA,
+                EEnemyEliteType_Frenzy = 0xB,
+                EEnemyEliteType_Revival = 0xC,
+                EEnemyEliteType_Decay = 0xD,
+                EEnemyEliteType_Glimmer = 0xE,
+                EEnemyEliteType_Clumsy = 0xF,
+                EEnemyEliteType_Explosive = 0x10,
+                EEnemyEliteType_Drunk = 0x11,
+                EEnemyEliteType_Stone = 0x12,
+                EEnemyEliteType_Unstable = 0x13,
+                EEnemyEliteType_Count = 0x14
             }
             // Alignment: 4
             // Member count: 5
@@ -7656,7 +7666,7 @@ pub mod dota2_dumper {
                 k_ECandyShopUpgrade_ExtraExchangeRecipe = 0x2
             }
             // Alignment: 4
-            // Member count: 9
+            // Member count: 11
             #[repr(u32)]
             pub enum EDarkCarnivalAchievementCondition {
                 EDarkCarnivalAchievementCondition_None = 0x0,
@@ -7667,7 +7677,9 @@ pub mod dota2_dumper {
                 EDarkCarnivalAchievementCondition_BeatWithAllRoomStars = 0x7,
                 EDarkCarnivalAchievementCondition_ReachAbilityLevel = 0x8,
                 EDarkCarnivalAchievementCondition_WinEggKeeperDoubleOrNothing = 0x9,
-                EDarkCarnivalAchievementCondition_LastStandingInBigTopBrawl = 0xA
+                EDarkCarnivalAchievementCondition_LastStandingInBigTopBrawl = 0xA,
+                EDarkCarnivalAchievementCondition_BeatAghanim = 0xB,
+                EDarkCarnivalAchievementCondition_ReachAghanim = 0xC
             }
             // Alignment: 4
             // Member count: 3
@@ -7732,15 +7744,16 @@ pub mod dota2_dumper {
                 kEconItemOrigin_Max = 0x2F
             }
             // Alignment: 4
-            // Member count: 6
+            // Member count: 7
             #[repr(u32)]
             pub enum EDarkCarnivalLimitedTimeSlotType {
                 EDarkCarnivalLimitedTimeSlotType_Item = 0x0,
                 EDarkCarnivalLimitedTimeSlotType_Souvenir = 0x1,
                 EDarkCarnivalLimitedTimeSlotType_SouvenirUpgrade = 0x2,
-                EDarkCarnivalLimitedTimeSlotType_AugmentTool = 0x3,
+                EDarkCarnivalLimitedTimeSlotType_AugmentUpgrader = 0x3,
                 EDarkCarnivalLimitedTimeSlotType_Shard = 0x4,
-                EDarkCarnivalLimitedTimeSlotType_MAX = 0x5
+                EDarkCarnivalLimitedTimeSlotType_AugmentCleanser = 0x5,
+                EDarkCarnivalLimitedTimeSlotType_MAX = 0x6
             }
             // Alignment: 4
             // Member count: 5
@@ -11105,10 +11118,11 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_TheCallingSilence {
             }
             // Parent: CDOTA_Buff
-            // Field count: 2
+            // Field count: 3
             pub mod CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_Rage {
                 pub const rage_movespeed_bonus: usize = 0x1B18; // int32
                 pub const rage_model_scale_bonus: usize = 0x1B1C; // int32
+                pub const rage_outgoing_damage_pct: usize = 0x1B20; // float32
             }
             // Parent: CDOTA_Modifier_Invisible
             // Field count: 3
@@ -11290,11 +11304,18 @@ pub mod dota2_dumper {
                 pub const bIsBaseAbility: usize = 0x1B30; // bool
             }
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 5
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge_Barrage {
                 pub const radius: usize = 0x1B18; // float32
                 pub const rockets_per_second: usize = 0x1B1C; // float32
                 pub const rocket_damage: usize = 0x1B20; // float32
+                pub const m_flDamageMultiplier: usize = 0x1B24; // float32
+                pub const m_nMaxRocketFXPerTick: usize = 0x1B28; // int32
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SunwardArmor {
+                pub const m_iReplacedAttackRecord: usize = 0x1B20; // AttackRecord_t
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -11557,8 +11578,9 @@ pub mod dota2_dumper {
                 pub const spiderlings_per_egg: usize = 0x1B18; // int32
             }
             // Parent: CDOTABaseAbility
-            // Field count: 0
+            // Field count: 1
             pub mod CDOTA_Ability_DarkCarnival_Gaoler_MeleeSmash {
+                pub const m_flSwingEndTime: usize = 0x580; // GameTime_t
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -11613,6 +11635,13 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_ProximityMine {
             }
+            // Parent: CDOTA_Buff_Item
+            // Field count: 3
+            pub mod CDOTA_Modifier_Item_DC_AghanimScepter {
+                pub const bonus_all_stats: usize = 0x1B18; // int32
+                pub const bonus_health: usize = 0x1B1C; // int32
+                pub const bonus_mana: usize = 0x1B20; // int32
+            }
             // Parent: CPointEntity
             // Field count: 0
             pub mod CInfoTeleportDestination {
@@ -11644,6 +11673,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_BaseNPC_Hero
             // Field count: 0
             pub mod CDOTA_Unit_Hero_Venomancer {
+            }
+            // Parent: CDOTA_BaseNPC_CreatureDC
+            // Field count: 0
+            pub mod CDOTA_Unit_SlimeLauncher {
             }
             // Parent: CDOTA_Buff
             // Field count: 3
@@ -12346,6 +12379,18 @@ pub mod dota2_dumper {
                 pub const m_flStartZ: usize = 0x1B24; // float32
                 pub const m_flCurTime: usize = 0x1B28; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Frenzy {
+                pub const aura_radius: usize = 0x1B18; // float32
+                pub const attack_speed: usize = 0x1B1C; // float32
+                pub const move_speed_pct: usize = 0x1B20; // float32
+                pub const lifesteal_pct: usize = 0x1B24; // float32
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Techies_Suicide_Launch_DC {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_XP_Pickup {
@@ -12529,6 +12574,20 @@ pub mod dota2_dumper {
                 pub const m_flPoolDamage: usize = 0x1B1C; // float32
                 pub const m_nFXIndex: usize = 0x1B20; // ParticleIndex_t
             }
+            // Parent: CDOTA_Buff
+            // Field count: 10
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Stone {
+                pub const interval: usize = 0x1B18; // float32
+                pub const initial_cooldown: usize = 0x1B1C; // float32
+                pub const trigger_radius: usize = 0x1B20; // float32
+                pub const gaze_duration: usize = 0x1B24; // float32
+                pub const gaze_radius: usize = 0x1B28; // float32
+                pub const vision_cone: usize = 0x1B2C; // float32
+                pub const face_duration: usize = 0x1B30; // float32
+                pub const stone_duration: usize = 0x1B34; // float32
+                pub const bonus_physical_damage: usize = 0x1B38; // float32
+                pub const m_flNextGazeTime: usize = 0x1B3C; // GameTime_t
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Recipe_DC_Imp_Claw {
@@ -12547,6 +12606,11 @@ pub mod dota2_dumper {
                 pub const m_flDistance: usize = 0x1B38; // float32
                 pub const m_flRadius: usize = 0x1B3C; // float32
                 pub const m_bFinishedFiring: usize = 0x1B40; // bool
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FertileWraps {
+                pub const spawn_chance: usize = 0x1B20; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 7
@@ -12896,12 +12960,17 @@ pub mod dota2_dumper {
                 pub const m_nMostRecentMulticastCount: usize = 0x584; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 3
             pub mod CDOTA_Modifier_DarkCarnival_Gaoler_MeleeSmash_Thinker {
                 pub const impact_radius: usize = 0x1B18; // float32
                 pub const stun_duration: usize = 0x1B1C; // float32
-                pub const damage: usize = 0x1B20; // float32
-                pub const m_bCancelled: usize = 0x1B24; // bool
+                pub const m_bCancelled: usize = 0x1B20; // bool
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming {
+                pub const root_duration: usize = 0x1B18; // float32
+                pub const damage: usize = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -13155,13 +13224,16 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_Juggernaut_BladeDance {
             }
             // Parent: CDOTA_Buff
-            // Field count: 5
+            // Field count: 8
             pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_Spotlight_Darkness {
                 pub const darkness_dps: usize = 0x1B18; // int32
                 pub const darkness_dps_pct: usize = 0x1B1C; // int32
                 pub const damage_interval: usize = 0x1B20; // float32
                 pub const blind_vision: usize = 0x1B24; // float32
-                pub const m_flNextDamageSoundTime: usize = 0x1B28; // GameTime_t
+                pub const transformed_spotlight_heal_reduction_pct: usize = 0x1B28; // float32
+                pub const m_nHealReductionActive: usize = 0x1B2C; // int32
+                pub const m_flNextDamageSoundTime: usize = 0x1B30; // GameTime_t
+                pub const m_nHealReductionFXIndex: usize = 0x1B34; // ParticleIndex_t
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -13492,8 +13564,8 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud {
-                pub const evasion_pct: usize = 0x1B20; // float32
-                pub const duration_pct: usize = 0x1B24; // float32
+                pub const duration_pct: usize = 0x1B20; // float32
+                pub const barrier_pct: usize = 0x1B24; // float32
             }
             // Parent: CPhysHinge
             // Field count: 0
@@ -13656,6 +13728,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Mask_Spin_Crit {
+            }
+            // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphDawnbreakerStarbreaker {
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -14231,6 +14307,13 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_FrostyLocket {
             }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 3
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_BloatedBilesac {
+                pub const impact_pct: usize = 0x1B20; // float32
+                pub const slow_duration: usize = 0x1B24; // float32
+                pub const lesser_horror_pct: usize = 0x1B28; // float32
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_BloodyStew {
@@ -14560,9 +14643,21 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Shadowraze_Counter {
                 pub const shadowraze_cooldown: usize = 0x1B18; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_TidalWavePush {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessProjectileOverride {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_WhoopieBlast {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DC_Vindicators_Axe {
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -15015,7 +15110,7 @@ pub mod dota2_dumper {
             // Parent: CDOTABaseAbility
             // Field count: 6
             pub mod CDOTA_Ability_DarkCarnival_UndyingClown_Decay {
-                pub const decay_damage: usize = 0x580; // int32
+                pub const attack_damage_pct: usize = 0x580; // float32
                 pub const decay_duration: usize = 0x584; // float32
                 pub const radius: usize = 0x588; // float32
                 pub const delay: usize = 0x58C; // float32
@@ -15041,12 +15136,13 @@ pub mod dota2_dumper {
                 pub const m_hGladiatorsUnite: usize = 0x1B3C; // CHandle<CDOTABaseAbility>
             }
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 5
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_Pyrebrand_Burn {
                 pub const burn_regen_pct: usize = 0x1B18; // int32
                 pub const burn_radius: usize = 0x1B1C; // float32
                 pub const burn_interval: usize = 0x1B20; // float32
-                pub const m_flActiveThinkInterval: usize = 0x1B24; // float32
+                pub const max_health_regen_pct: usize = 0x1B24; // float32
+                pub const m_flActiveThinkInterval: usize = 0x1B28; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -15487,6 +15583,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_CraniumBasher {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_Engorge_Victim {
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -16147,7 +16247,7 @@ pub mod dota2_dumper {
             pub mod CDOTA_Unit_Hero_Furion {
             }
             // Parent: CDOTA_BaseNPC_CreatureDC
-            // Field count: 12
+            // Field count: 14
             pub mod CDOTA_Unit_Morphling_Automaton {
                 pub const m_hReplicatingOtherHeroModel: usize = 0x1BE8; // CHandle<CDOTA_BaseNPC_Hero>
                 pub const m_bTargetedBySpell: usize = 0x1BF0; // bool
@@ -16158,9 +16258,11 @@ pub mod dota2_dumper {
                 pub const m_bEnraged: usize = 0x1C0C; // bool
                 pub const m_nMorphsThisCycle: usize = 0x1C14; // int32
                 pub const m_nNextMorphIndex: usize = 0x1C1C; // int32
-                pub const m_nStrRingIndex: usize = 0x1C38; // int32
-                pub const m_bStrRingPending: usize = 0x1C3C; // bool
-                pub const m_StrRingImpactTime: usize = 0x1C40; // GameTime_t
+                pub const m_nMorphsCompleted: usize = 0x1C20; // int32
+                pub const m_bTidalWavePending: usize = 0x1C24; // bool
+                pub const m_nStrRingIndex: usize = 0x1C40; // int32
+                pub const m_bStrRingPending: usize = 0x1C44; // bool
+                pub const m_StrRingImpactTime: usize = 0x1C48; // GameTime_t
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 5
@@ -16208,6 +16310,26 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Eaglehorn {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 16
+            pub mod CDOTA_Modifier_Bex_Madness_Debuff {
+                pub const force_attack_buffer: usize = 0x1B18; // int32
+                pub const attack_speed: usize = 0x1B1C; // int32
+                pub const attack_damage: usize = 0x1B20; // int32
+                pub const attack_damage_pct: usize = 0x1B24; // int32
+                pub const attack_range_bonus: usize = 0x1B28; // int32
+                pub const attack_range_min: usize = 0x1B2C; // int32
+                pub const movement_speed_pct: usize = 0x1B30; // int32
+                pub const damage: usize = 0x1B34; // float32
+                pub const tick_interval: usize = 0x1B38; // float32
+                pub const fake_self_attack_lifetime: usize = 0x1B3C; // float32
+                pub const m_bForceAttackingEnemy: usize = 0x1B40; // bool
+                pub const m_hTarget: usize = 0x1B44; // CHandle<CBaseEntity>
+                pub const m_bOwnsForceAttackTarget: usize = 0x1B48; // bool
+                pub const m_bEffectsApplied: usize = 0x1B49; // bool
+                pub const m_iOriginalAttackCapability: usize = 0x1B4C; // int32
+                pub const m_nOriginalProjectileSpeed: usize = 0x1B50; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 6
@@ -16476,6 +16598,20 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_LifeStealerAutomaton_Rage {
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 2
+            pub mod CDOTA_Ability_Sandstinger_Stinger {
+                pub const m_vStrikeCenter: usize = 0x580; // VectorWS
+                pub const m_nTelegraphFXIndex: usize = 0x58C; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Unstable_Fuse {
+                pub const fuse_time: usize = 0x1B18; // float32
+                pub const radius: usize = 0x1B1C; // float32
+                pub const stun_duration: usize = 0x1B20; // float32
+                pub const damage_pct: usize = 0x1B24; // float32
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 2
             pub mod CDOTA_Modifier_Item_DC_Overwhelming_Odds_Tome {
@@ -16559,6 +16695,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_Demonicon {
                 pub const bonus_strength: usize = 0x1B18; // int32
                 pub const bonus_intellect: usize = 0x1B1C; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_Madness_Debuff_ProjectileOverride {
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -16666,6 +16806,24 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_FacelessVoid_TimeZone {
                 pub const zone_radius: usize = 0x1B18; // float32
+            }
+            // Parent: CDOTA_Modifier_DarkCarnival_MechaDonkey_Explosion
+            // Field count: 1
+            pub mod CDOTA_Modifier_DarkCarnival_SwarmBeetle_Explosion {
+                pub const pip_health: usize = 0x1B30; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 9
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Disable_Wave {
+                pub const wave_speed: usize = 0x1B18; // float32
+                pub const wave_distance: usize = 0x1B1C; // float32
+                pub const wave_radius: usize = 0x1B20; // float32
+                pub const disable_duration: usize = 0x1B24; // float32
+                pub const damage: usize = 0x1B28; // float32
+                pub const m_vDirection: usize = 0x1B2C; // Vector
+                pub const m_flTraveled: usize = 0x1B38; // float32
+                pub const m_flLastThink: usize = 0x1B3C; // GameTime_t
+                pub const m_vecEntitiesHit: usize = 0x1B40; // CUtlVector<CHandle<CBaseEntity>>
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 7
@@ -17633,6 +17791,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_Recipe_ForceStaff {
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Bex_EldritchGrasp {
+            }
             // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_Arc_Warden_Scepter {
@@ -17756,6 +17918,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FrostyLocket {
                 pub const global_cast_range: usize = 0x1B20; // int32
                 pub const nova_damage_pct: usize = 0x1B24; // int32
+            }
+            // Parent: CDOTA_Item_DarkCarnival_SocketTool
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_SocketTool_Cleanse {
             }
             // Parent: CDOTA_Modifier_DarkCarnival_EventNPCAffix
             // Field count: 0
@@ -19551,6 +19717,14 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Razor_PlasmaField_Slow {
                 pub const slow_amount: usize = 0x1B18; // int32
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_TidalWave {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_OracleFortunesEnd {
+            }
             // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_BerserkersRageMaim {
@@ -19576,6 +19750,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_VeilwalkersShroud {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Dawnbreaker_Luminosity_DC {
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -19774,6 +19952,11 @@ pub mod dota2_dumper {
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_Special_Bonus_Attack_Damage_65 {
+            }
+            // Parent: CDOTA_BaseNPC_Creep
+            // Field count: 1
+            pub mod CDOTA_Unit_Bex_CosmicHorror {
+                pub const m_ctRespawn: usize = 0x1A58; // CountdownTimer
             }
             // Parent: CDOTA_Unit_Hero_Beastmaster_Beasts
             // Field count: 0
@@ -19975,6 +20158,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_WeakManTonicVessel {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_WindrunnerFocusFire {
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -20215,6 +20402,10 @@ pub mod dota2_dumper {
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_Slark_EssenceShift {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_GleamingHammer {
             }
             // Parent: CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Counter
             // Field count: 0
@@ -20859,11 +21050,6 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_DC_Crusaders_Sabatons {
             }
-            // Parent: CDOTA_Buff
-            // Field count: 1
-            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Aura {
-                pub const health_restoration_pct: usize = 0x1B18; // float32
-            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_Axe_BattleHunger_DC {
@@ -21056,6 +21242,10 @@ pub mod dota2_dumper {
                 pub const freeze_duration: usize = 0x1B40; // float32
                 pub const slow_duration: usize = 0x1B44; // float32
             }
+            // Parent: CDOTA_Ability_DarkCarnival_MechaDonkey_Explosion
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_SwarmBeetle_Explosion {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_SawedOffBarrel {
@@ -21063,6 +21253,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_ResonantUchigatana {
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_GleamingHammer {
             }
             // Parent: CPointEntity
             // Field count: 3
@@ -21155,12 +21349,12 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_KeeperOfTheLight_Illuminate {
                 pub const m_hThinker: usize = 0x580; // CHandle<CBaseEntity>
                 pub const m_fStartTime: usize = 0x584; // GameTime_t
-                pub const m_iProjectile: usize = 0x588; // int32
-                pub const m_nFXIndex: usize = 0x58C; // ParticleIndex_t
-                pub const m_nFXIndexB: usize = 0x590; // ParticleIndex_t
-                pub const m_vPos: usize = 0x594; // Vector
-                pub const total_damage: usize = 0x5A0; // int32
-                pub const m_bStarted: usize = 0x5A4; // bool
+                pub const m_nFXIndex: usize = 0x588; // ParticleIndex_t
+                pub const m_nFXIndexB: usize = 0x58C; // ParticleIndex_t
+                pub const m_vPos: usize = 0x590; // Vector
+                pub const total_damage: usize = 0x59C; // int32
+                pub const m_bStarted: usize = 0x5A0; // bool
+                pub const m_hProjectile: usize = 0x5A4; // int32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -21725,6 +21919,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_Earthshaker_Slugger {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_Transformation {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 17
             pub mod CDOTA_Ability_DarkCarnival_UndeadTusk_BoneBall {
@@ -21937,6 +22135,20 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Marci_Grapple_DC_Held {
                 pub const m_vOffset: usize = 0x1B18; // Vector2D
                 pub const m_bDropOnDestroy: usize = 0x1B20; // bool
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Dawnbreaker_BreakOfDawn_DC {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 6
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_Launch {
+                pub const m_bKick: usize = 0x1B18; // bool
+                pub const m_flStartZ: usize = 0x1B1C; // float32
+                pub const m_flCurTime: usize = 0x1B20; // float32
+                pub const m_flHeight: usize = 0x1B24; // float32
+                pub const m_flPushLength: usize = 0x1B28; // float32
+                pub const m_vDirection: usize = 0x1B2C; // Vector
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -22279,6 +22491,10 @@ pub mod dota2_dumper {
                 pub const m_nFXIndex: usize = 0x1B2C; // ParticleIndex_t
             }
             // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_NagaSiren_EnsnareRoot {
+            }
+            // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_DarkCarnival_ReviveRelocation {
                 pub const m_hThinker: usize = 0x1B38; // CHandle<CBaseEntity>
@@ -22313,6 +22529,17 @@ pub mod dota2_dumper {
                 pub const trigger_chance: usize = 0x1B20; // int32
                 pub const bonus_damage: usize = 0x1B24; // float32
                 pub const spread_radius: usize = 0x1B28; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 7
+            pub mod CDOTA_Modifier_Dawnbreaker_BreakOfDawn_DC {
+                pub const health_pct_per_stack: usize = 0x1B18; // float32
+                pub const max_stacks: usize = 0x1B1C; // int32
+                pub const decay_delay: usize = 0x1B20; // float32
+                pub const decay_interval: usize = 0x1B24; // float32
+                pub const heal_amp: usize = 0x1B28; // bool
+                pub const m_flHealthLost: usize = 0x1B2C; // float32
+                pub const m_flNextDecayTime: usize = 0x1B30; // GameTime_t
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -22399,6 +22626,12 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_SobiMask {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_Bex_Madness_Debuff_Attack_Logic {
+                pub const bonus_magic_damage: usize = 0x1B18; // float32
+                pub const m_iRecord: usize = 0x1B1C; // AttackRecord_t
+            }
             // Parent: CDOTABaseAbility
             // Field count: 1
             pub mod CDOTA_Ability_Gyrocopter_Homing_Missile {
@@ -22474,6 +22707,10 @@ pub mod dota2_dumper {
                 pub const slow: usize = 0x1B18; // float32
                 pub const damage_per_second: usize = 0x1B1C; // float32
                 pub const tick_interval: usize = 0x1B20; // float32
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -22867,6 +23104,19 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Juggernaut_Duelist {
                 pub const front_angle: usize = 0x1B18; // int32
                 pub const front_damage_increase: usize = 0x1B1C; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_Sandstinger_BurrowStrikeTelegraph {
+                pub const radius: usize = 0x1B18; // float32
+                pub const m_nMarkerFXIndex: usize = 0x1B1C; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Explosive_Thinker {
+                pub const death_radius: usize = 0x1B18; // float32
+                pub const death_damage_pct: usize = 0x1B1C; // float32
+                pub const m_hMine: usize = 0x1B20; // CHandle<CBaseEntity>
             }
             // Parent: CDOTA_Modifier_Item_DC_Proximity_Mine_Tome
             // Field count: 6
@@ -23537,6 +23787,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_DC_Trident {
             }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DC_Vermillion_Robe {
+            }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 1
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets {
@@ -23769,6 +24023,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_SunBeam {
             }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_GoblinsGreed_BagOfGold {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_Greevil_Miniboss_Red_Earthshock {
@@ -23994,11 +24252,12 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_Recipe_DC_Ironwood_Tree {
             }
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 4
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_RedMistWarDrum_Call {
                 pub const m_vecTauntedEnemies: usize = 0x1B18; // CUtlVector<CHandle<CBaseEntity>>
-                pub const duration_per_taunt: usize = 0x1B30; // float32
-                pub const armor_per_taunt: usize = 0x1B34; // float32
+                pub const duration_per_taunt: usize = 0x1B38; // float32
+                pub const armor_per_taunt: usize = 0x1B3C; // float32
+                pub const max_bonus_duration_pct: usize = 0x1B40; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -24129,6 +24388,18 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_Caduceus_Haste {
                 pub const haste: usize = 0x1B18; // int32
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 8
+            pub mod CDOTA_Ability_Bex_Shriek {
+                pub const projectile_count: usize = 0x580; // int32
+                pub const projectile_width_start: usize = 0x584; // float32
+                pub const projectile_width_end: usize = 0x588; // float32
+                pub const damage: usize = 0x58C; // float32
+                pub const madness: usize = 0x590; // float32
+                pub const impact_radius: usize = 0x594; // float32
+                pub const projectile_vision: usize = 0x598; // float32
+                pub const debuff_duration: usize = 0x59C; // float32
+            }
             // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_VoidSpirit_AstralStep_Debuff {
@@ -24173,6 +24444,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_Visage_Stone_Form_Self_Cast_Cooldown_Manager {
+            }
+            // Parent: CDOTA_Modifier_Ogre_Magi_Item_Multicast
+            // Field count: 0
+            pub mod CDOTA_Modifier_Ogre_Magi_Multicast_AbilityDraft {
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -24561,6 +24836,10 @@ pub mod dota2_dumper {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
+            pub mod CDOTA_Ability_Bex_ShriekStop {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
             pub mod CDOTA_Ability_Ringmaster_SummonUnicycle {
             }
             // Parent: CDOTA_Buff
@@ -24827,6 +25106,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_AntiMage_Scepter {
             }
+            // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphBexShriek {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Modes {
@@ -25075,6 +25358,10 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_WheelOfWonderThinker {
                 pub const m_ProjectileHandle: usize = 0x1B18; // int32
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MarsSpear {
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -25655,6 +25942,15 @@ pub mod dota2_dumper {
                 pub const aura_movespeed_slow: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_Sandstinger_BurrowStrike {
+                pub const travel_speed: usize = 0x1B18; // float32
+                pub const early_emerge_radius: usize = 0x1B1C; // float32
+                pub const trail_interval: usize = 0x1B20; // float32
+                pub const m_vDirection: usize = 0x1B24; // Vector
+                pub const m_flDistanceRemaining: usize = 0x1B30; // float32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_EventRoundRetired {
             }
@@ -25905,15 +26201,19 @@ pub mod dota2_dumper {
             }
             // Parent: CDOTA_Item
             // Field count: 0
+            pub mod CDOTA_Item_Recipe_DC_Arcanists_Armor {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_BarbedPlate {
             }
             // Parent: CDOTA_Buff
             // Field count: 5
             pub mod CDOTA_Modifier_Mars_Dauntless_Effect_DC {
-                pub const m_nRegenBonusPct: usize = 0x1B18; // int32
-                pub const regen_pct_per_unit: usize = 0x1B1C; // int32
-                pub const regen_pct_per_captain: usize = 0x1B20; // int32
-                pub const regen_pct_per_boss: usize = 0x1B24; // int32
+                pub const m_flRegenBonusPct: usize = 0x1B18; // float32
+                pub const regen_pct_per_unit: usize = 0x1B1C; // float32
+                pub const regen_pct_per_captain: usize = 0x1B20; // float32
+                pub const regen_pct_per_boss: usize = 0x1B24; // float32
                 pub const radius: usize = 0x1B28; // float32
             }
             // Parent: CDOTA_Item
@@ -26057,6 +26357,14 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Juggernaut_Healing_Ward_Aura {
                 pub const healing_ward_movespeed_tooltip: usize = 0x1B18; // int32
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Sandstinger_BurrowStrike {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_Recipe_DC_Vermillion_Robe {
+            }
             // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_DrumMagazine_Buff {
@@ -26097,6 +26405,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_NapalmArray {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_BloatedBilesac {
             }
             // Parent: CDOTA_Modifier_Stunned
             // Field count: 2
@@ -26370,6 +26682,11 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_CrystalMaiden_FreezingField_DC_Center {
                 pub const radius: usize = 0x1B18; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_CurseWhistle_Lifesteal {
+                pub const lifesteal_pct: usize = 0x1B18; // float32
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Brewmaster_4 {
@@ -26543,10 +26860,11 @@ pub mod dota2_dumper {
                 pub const m_bFlyingRoared: usize = 0x1B1A; // bool
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 2
+            // Field count: 3
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_HypnoticSalts {
                 pub const duration_per_kill: usize = 0x1B20; // float32
                 pub const duration_per_captain_kill: usize = 0x1B24; // float32
+                pub const max_bonus_duration_pct: usize = 0x1B28; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -26623,6 +26941,16 @@ pub mod dota2_dumper {
                 pub const bonus_damage: usize = 0x1B1C; // int32
                 pub const duration: usize = 0x1B20; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 6
+            pub mod CDOTA_Modifier_Bex_EldritchGrasp_Pull {
+                pub const m_hGrasper: usize = 0x1B18; // CHandle<CBaseEntity>
+                pub const m_vPullLoc: usize = 0x1B1C; // VectorWS
+                pub const m_vPreviousPullLoc: usize = 0x1B28; // VectorWS
+                pub const pull_speed: usize = 0x1B34; // float32
+                pub const tentacle_pull_to_range: usize = 0x1B38; // float32
+                pub const pull_break_distance: usize = 0x1B3C; // float32
+            }
             // Parent: CDOTABaseAbility
             // Field count: 5
             pub mod CDOTA_Ability_Marci_Unleash {
@@ -26667,6 +26995,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Morphling_Morph_Str_Intrinsic {
                 pub const morph_rate: usize = 0x1B18; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net {
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 6
             pub mod CDOTA_Modifier_Item_DC_SlippersOfTheAbyss {
@@ -26676,6 +27008,10 @@ pub mod dota2_dumper {
                 pub const bonus_armor: usize = 0x1B24; // int32
                 pub const lifesteal_percent: usize = 0x1B28; // int32
                 pub const bonus_evasion: usize = 0x1B2C; // int32
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DC_Arcanists_Armor {
             }
             // Parent: CDOTA_Item
             // Field count: 3
@@ -27109,6 +27445,10 @@ pub mod dota2_dumper {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
+            pub mod CDOTA_Ability_Bex_UnstoppableMadness_DC {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
             pub mod CDOTA_Ability_ArcWarden_Flux_DC {
             }
             // Parent: CDOTA_Item
@@ -27195,6 +27535,11 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_OblivionStaff {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Bex_TendrilSlow {
+                pub const slow_pct: usize = 0x1B18; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 10
@@ -27527,6 +27872,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_Gyrocopter_HomingMissile_DC {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_SunwardArmor {
             }
             // Parent: CDOTABaseAbility
             // Field count: 1
@@ -28093,6 +28442,11 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_Dagon_Upgraded3 {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Bex_Madness_Intrinsic {
+                pub const m_InFlightAttackRecords: usize = 0x1B18; // CUtlVector<AttackRecord_t>
+            }
             // Parent: CDOTABaseAbility
             // Field count: 1
             pub mod CDOTA_Ability_DarkWillow_CursedCrown {
@@ -28291,6 +28645,11 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_NetherRaiment {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 1
+            pub mod CDOTA_Ability_Bex_Engorge {
+                pub const m_nFXIndex: usize = 0x580; // ParticleIndex_t
             }
             // Parent: CDOTA_Buff
             // Field count: 11
@@ -28553,6 +28912,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_DarkCarnival_Lich_Hypothermia_Gloat {
                 pub const m_NextLaughTime: usize = 0x1B18; // GameTime_t
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Sandstinger_Burrow {
+            }
             // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_DarkCarnival_Ascension {
@@ -28569,6 +28932,18 @@ pub mod dota2_dumper {
                 pub const m_nTempViewer: usize = 0x1B38; // int32
                 pub const m_nModelScale: usize = 0x1B3C; // int32
                 pub const m_bRespawnCage: usize = 0x1B40; // bool
+            }
+            // Parent: CDOTA_Buff_Item
+            // Field count: 8
+            pub mod CDOTA_Modifier_Item_DC_Vindicators_Axe {
+                pub const bonus_damage: usize = 0x1B18; // int32
+                pub const bonus_attack_speed: usize = 0x1B1C; // int32
+                pub const lifesteal_percent: usize = 0x1B20; // int32
+                pub const vengeance_bonus_damage: usize = 0x1B24; // int32
+                pub const vengeance_bonus_armor: usize = 0x1B28; // int32
+                pub const bonus_agility: usize = 0x1B2C; // int32
+                pub const movement_speed_percent_bonus: usize = 0x1B30; // int32
+                pub const m_nFxIndex: usize = 0x1B34; // ParticleIndex_t
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -29090,6 +29465,11 @@ pub mod dota2_dumper {
                 pub const bonus_all_stats: usize = 0x1B18; // int32
             }
             // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Bex_HowlingMass_Transform {
+                pub const m_nCastFXIndex: usize = 0x1B18; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
             // Field count: 13
             pub mod CDOTA_Modifier_Marci_Bodyguarded {
                 pub const bodyguard_attack_range_buffer: usize = 0x1B18; // int32
@@ -29208,6 +29588,11 @@ pub mod dota2_dumper {
                 pub const m_flChaseTimeRemaining: usize = 0x1B28; // float32
                 pub const box_travel_time: usize = 0x1B2C; // float32
                 pub const chase_hit_radius: usize = 0x1B30; // float32
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 1
+            pub mod CDOTA_Ability_SlimeLauncher_AreaIgnite {
+                pub const m_hThinker: usize = 0x580; // CHandle<CBaseEntity>
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -29365,6 +29750,16 @@ pub mod dota2_dumper {
                 pub const bonus_intellect: usize = 0x1B1C; // int32
                 pub const damage_per_burn: usize = 0x1B20; // float32
                 pub const feedback_mana_burn: usize = 0x1B24; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 6
+            pub mod CDOTA_Modifier_Bex_Shriek_Radial {
+                pub const radial_blast_radius: usize = 0x1B18; // float32
+                pub const radial_blast_penalty: usize = 0x1B1C; // float32
+                pub const damage: usize = 0x1B20; // float32
+                pub const madness: usize = 0x1B24; // float32
+                pub const m_flInterval: usize = 0x1B28; // float32
+                pub const m_nShriekFXIndex: usize = 0x1B40; // ParticleIndex_t
             }
             // Parent: CDOTA_Ability_Largo_AmphibianRhapsody_Song
             // Field count: 4
@@ -29526,16 +29921,17 @@ pub mod dota2_dumper {
                 pub const m_OnEndLook: usize = 0xA98; // CEntityIOOutput
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 8
+            // Field count: 9
             pub mod CDOTA_Modifier_Item_DarkCarnival_AdmiralsCutlass {
                 pub const m_bTidebringerAttack: usize = 0x1B20; // bool
                 pub const cleave_starting_width: usize = 0x1B24; // float32
                 pub const cleave_ending_width: usize = 0x1B28; // float32
                 pub const cleave_distance: usize = 0x1B2C; // float32
                 pub const damage_bonus: usize = 0x1B30; // float32
-                pub const m_nFXIndex: usize = 0x1B34; // ParticleIndex_t
-                pub const cleave_damage: usize = 0x1B38; // float32
-                pub const cooldown_reduction_per_hero_hit: usize = 0x1B3C; // float32
+                pub const str_damage_pct: usize = 0x1B34; // float32
+                pub const m_nFXIndex: usize = 0x1B38; // ParticleIndex_t
+                pub const cleave_damage: usize = 0x1B3C; // float32
+                pub const cooldown_reduction_per_hero_hit: usize = 0x1B40; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -29590,6 +29986,10 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_Item_OgreAxe {
                 pub const bonus_strength: usize = 0x1B18; // int32
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Bex_Madness {
             }
             // Parent: CDOTA_Buff
             // Field count: 3
@@ -29699,9 +30099,10 @@ pub mod dota2_dumper {
                 pub const stun_duration: usize = 0x1B24; // float32
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 1
+            // Field count: 2
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong {
                 pub const radial_count: usize = 0x1B20; // int32
+                pub const confusion_duration_pct: usize = 0x1B24; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 7
@@ -30184,6 +30585,18 @@ pub mod dota2_dumper {
                 pub const m_hKiller: usize = 0x1B18; // CHandle<CDOTA_BaseNPC>
             }
             // Parent: CDOTA_Buff
+            // Field count: 8
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Revival {
+                pub const revive_time: usize = 0x1B18; // float32
+                pub const skeleton_count: usize = 0x1B1C; // float32
+                pub const skeleton_count_per_ascension: usize = 0x1B20; // float32
+                pub const skeleton_base_ascension: usize = 0x1B24; // float32
+                pub const skeleton_radius: usize = 0x1B28; // float32
+                pub const skeleton_health_pct: usize = 0x1B2C; // float32
+                pub const skeleton_damage_pct: usize = 0x1B30; // float32
+                pub const m_bRevived: usize = 0x1B34; // bool
+            }
+            // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_Elite_Shell_Counterspell {
             }
@@ -30407,10 +30820,13 @@ pub mod dota2_dumper {
                 pub const tick_interval: usize = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 2
+            // Field count: 5
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_TrainingScope {
                 pub const captain_agility_gain: usize = 0x1B20; // int32
                 pub const captain_damage_gain: usize = 0x1B24; // float32
+                pub const max_stacks_per_round: usize = 0x1B28; // int32
+                pub const m_nCaptainsRound: usize = 0x1B2C; // int32
+                pub const m_nCaptainsThisRound: usize = 0x1B30; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -31089,6 +31505,49 @@ pub mod dota2_dumper {
                 pub const m_nPreviewFX: usize = 0x5DC; // ParticleIndex_t
             }
             // Parent: CDOTA_Buff
+            // Field count: 39
+            pub mod CDOTA_Modifier_Bex_HowlingMass {
+                pub const damage_tick_rate: usize = 0x1B18; // float32
+                pub const damage_per_second: usize = 0x1B1C; // float32
+                pub const madness_per_second: usize = 0x1B20; // float32
+                pub const m_vPreviousLocation: usize = 0x1B24; // VectorWS
+                pub const m_vDesiredLocation: usize = 0x1B30; // VectorWS
+                pub const m_flLastTentacleLaunchTime: usize = 0x1B3C; // GameTime_t
+                pub const tentacle_cooldown: usize = 0x1B40; // float32
+                pub const m_nLastSentTentacleIndex: usize = 0x1B60; // int32
+                pub const m_nTentacleToDestroyIndex: usize = 0x1B64; // int32
+                pub const m_vCurrentTentacleLocation: usize = 0x1B68; // VectorWS
+                pub const break_distance: usize = 0x1B74; // int32
+                pub const shield_base: usize = 0x1B78; // int32
+                pub const total_shield: usize = 0x1B7C; // int32
+                pub const m_nDamageAbsorbed: usize = 0x1B80; // int32
+                pub const status_resistance: usize = 0x1B84; // int32
+                pub const model_scale_animate_time: usize = 0x1B88; // float32
+                pub const m_bEnableMotionController: usize = 0x1B8C; // bool
+                pub const damage_radius: usize = 0x1B90; // float32
+                pub const shriek_radius: usize = 0x1B94; // float32
+                pub const shrieks_per_second: usize = 0x1B98; // float32
+                pub const permanent_radial_shriek: usize = 0x1B9C; // int32
+                pub const tentacle_spring_k: usize = 0x1BA0; // float32
+                pub const resistance_coefficient: usize = 0x1BA4; // float32
+                pub const resistance_power: usize = 0x1BA8; // float32
+                pub const constant_movement_force: usize = 0x1BAC; // float32
+                pub const resistance_coefficient_while_engorging: usize = 0x1BB0; // float32
+                pub const mass_while_engorging: usize = 0x1BB4; // float32
+                pub const max_velocity: usize = 0x1BB8; // float32
+                pub const m_flLastDamageTime: usize = 0x1BBC; // GameTime_t
+                pub const horror_release_threshold: usize = 0x1BC0; // float32
+                pub const m_flBarrierLossAccumulated: usize = 0x1BC4; // float32
+                pub const m_vPosLastTick: usize = 0x1BC8; // VectorWS
+                pub const m_flLastTick: usize = 0x1BD4; // GameTime_t
+                pub const m_arrVelocityTracker: usize = 0x1BD8; // Vector[3]
+                pub const m_bLastTickHadControl: usize = 0x1BFC; // bool
+                pub const m_bWasTeleport: usize = 0x1BFD; // bool
+                pub const m_bExtendedForEngorge: usize = 0x1BFE; // bool
+                pub const m_bInAggressiveStance: usize = 0x1BFF; // bool
+                pub const m_qBallOrientation: usize = 0x1C00; // Quaternion
+            }
+            // Parent: CDOTA_Buff
             // Field count: 2
             pub mod CDOTA_Modifier_Muerta_PierceTheVeil {
                 pub const bonus_damage: usize = 0x1B18; // int32
@@ -31218,6 +31677,17 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_Pudge_Swallow_Effect {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 7
+            pub mod CDOTA_Modifier_Sandstinger_BurrowStrikeEmerge {
+                pub const emerge_delay: usize = 0x1B18; // float32
+                pub const emerge_animation_rate: usize = 0x1B1C; // float32
+                pub const attack_damage_pct: usize = 0x1B20; // float32
+                pub const radius: usize = 0x1B24; // float32
+                pub const stun_duration: usize = 0x1B28; // float32
+                pub const knockback_distance: usize = 0x1B2C; // float32
+                pub const knockback_height: usize = 0x1B30; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -31826,10 +32296,17 @@ pub mod dota2_dumper {
             pub mod CIngameEvent_FM2016 {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 2
+            // Field count: 9
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam {
                 pub const m_nFXIndex: usize = 0x1B20; // ParticleIndex_t
                 pub const m_hSigil: usize = 0x1B24; // CHandle<CBaseEntity>
+                pub const punch_chance_pct: usize = 0x1B28; // int32
+                pub const punch_crit_pct: usize = 0x1B2C; // float32
+                pub const air_time: usize = 0x1B30; // float32
+                pub const kick_chance_pct: usize = 0x1B34; // int32
+                pub const kick_crit_pct: usize = 0x1B38; // float32
+                pub const m_PunchRecords: usize = 0x1B40; // CUtlVector<AttackRecord_t>
+                pub const m_KickRecords: usize = 0x1B58; // CUtlVector<AttackRecord_t>
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -32529,13 +33006,14 @@ pub mod dota2_dumper {
                 pub const m_bLastRollSuccess: usize = 0x1B2E; // bool
             }
             // Parent: CDOTA_Buff
-            // Field count: 5
+            // Field count: 6
             pub mod CDOTA_Modifier_Oracle_DivinersDeck_Intrinsic_DC {
                 pub const enabled: usize = 0x1B50; // bool
                 pub const cards_pulled: usize = 0x1B54; // int32
-                pub const spell_amplification: usize = 0x1B58; // float32
-                pub const gold_bonus_pct: usize = 0x1B5C; // float32
-                pub const int_bonus_pct: usize = 0x1B60; // float32
+                pub const scepter_bonus_cards: usize = 0x1B58; // int32
+                pub const spell_amplification: usize = 0x1B5C; // float32
+                pub const gold_bonus_pct: usize = 0x1B60; // float32
+                pub const int_bonus_pct: usize = 0x1B64; // float32
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -32701,7 +33179,7 @@ pub mod dota2_dumper {
                 pub const hero_duration: usize = 0x1B18; // float32
                 pub const creep_duration: usize = 0x1B1C; // float32
                 pub const hero_movespeed_percent: usize = 0x1B20; // int32
-                pub const creep_movespeed_percent: usize = 0x1B24; // int32
+                pub const creep_movespeed_percent: usize = 0x1B24; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -32729,6 +33207,10 @@ pub mod dota2_dumper {
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_Storm_Spirit_Electric_Rave {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessTimeout {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -32983,6 +33465,33 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_Boots_Of_Bearing_Aura {
                 pub const aura_movement_speed: usize = 0x1B18; // int32
                 pub const aura_health_regen: usize = 0x1B1C; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_Bex_Engorge {
+                pub const m_vecEngorgedEnemies: usize = 0x1B18; // CUtlVector<CHandle<CBaseEntity>>
+                pub const radius: usize = 0x1B30; // float32
+                pub const modelscale: usize = 0x1B34; // float32
+                pub const break_distance: usize = 0x1B38; // int32
+                pub const m_vPreviousPosition: usize = 0x1B3C; // VectorWS
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 14
+            pub mod CDOTA_Modifier_Bex_EldritchGrasp_Latch {
+                pub const latch_range: usize = 0x1B18; // float32
+                pub const madness_per_second: usize = 0x1B1C; // float32
+                pub const damage_per_second: usize = 0x1B20; // float32
+                pub const latch_first_tick_delay: usize = 0x1B24; // float32
+                pub const latch_tick_count: usize = 0x1B28; // int32
+                pub const duration: usize = 0x1B2C; // float32
+                pub const m_flNextTickTime: usize = 0x1B30; // GameTime_t
+                pub const m_flTickInterval: usize = 0x1B34; // float32
+                pub const m_nTicksApplied: usize = 0x1B38; // int32
+                pub const slow_pct: usize = 0x1B3C; // float32
+                pub const attackspeed_slow: usize = 0x1B40; // int32
+                pub const m_hGrasper: usize = 0x1B44; // CHandle<CBaseEntity>
+                pub const m_nTentacleFXIndex: usize = 0x1B48; // ParticleIndex_t
+                pub const m_bPullFailure: usize = 0x1B4C; // bool
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -33285,6 +33794,10 @@ pub mod dota2_dumper {
                 pub const m_bScepterCast: usize = 0x1B48; // bool
                 pub const m_bReflection: usize = 0x1B49; // bool
                 pub const m_bEndNext: usize = 0x1B4A; // bool
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_Defeat {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -33767,6 +34280,19 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_AirlockNPCBlind {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 9
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Unstable {
+                pub const initial_delay: usize = 0x1B18; // float32
+                pub const interval: usize = 0x1B1C; // float32
+                pub const trigger_radius: usize = 0x1B20; // float32
+                pub const fuse_time: usize = 0x1B24; // float32
+                pub const radius: usize = 0x1B28; // float32
+                pub const stun_duration: usize = 0x1B2C; // float32
+                pub const damage_pct: usize = 0x1B30; // float32
+                pub const m_bFuseActive: usize = 0x1B34; // bool
+                pub const m_flNextFuseTime: usize = 0x1B38; // GameTime_t
+            }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 0
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SunbreezeTwine {
@@ -33895,19 +34421,20 @@ pub mod dota2_dumper {
             // Parent: CDOTABaseAbility
             // Field count: 1
             pub mod CDOTA_Ability_DarkCarnival_Aghanim_SpellSwap {
-                pub const m_nChannelFXIndex: usize = 0x5B0; // ParticleIndex_t
+                pub const m_nChannelFXIndex: usize = 0x5C8; // ParticleIndex_t
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_AxeCullingBlade {
             }
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 5
             pub mod CDOTA_Modifier_SpiritBreaker_GreaterBash_DC {
                 pub const chance_pct: usize = 0x1B18; // int32
                 pub const bonus_chance_pct: usize = 0x1B1C; // int32
                 pub const bonus_chance_duration: usize = 0x1B20; // float32
                 pub const damage: usize = 0x1B24; // float32
+                pub const debuff_immune_bonus_damage_pct: usize = 0x1B28; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -34470,6 +34997,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_Special_Bonus_Gold_lvl10_l {
             }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath {
+            }
             // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_BotChallenge_SkeletonKing_BoneGuard_DamageTracker {
@@ -34592,6 +35123,10 @@ pub mod dota2_dumper {
                 pub const tick_rate: usize = 0x1B1C; // float32
                 pub const base_damage: usize = 0x1B20; // int32
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_DawnbreakerStarbreaker {
+            }
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_RunActivityModifier {
@@ -34617,10 +35152,6 @@ pub mod dota2_dumper {
                 pub const currentEffectSpeed: usize = 0x1B28; // float32
                 pub const particleLingerInfo: usize = 0x1B2C; // Vector
                 pub const m_nFXIndex: usize = 0x1B38; // ParticleIndex_t
-            }
-            // Parent: CDOTA_Buff_Souvenir
-            // Field count: 0
-            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath {
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -34823,6 +35354,10 @@ pub mod dota2_dumper {
                 pub const bonus_cooldown: usize = 0x1B1C; // float32
                 pub const bonus_health_regen: usize = 0x1B20; // float32
                 pub const bonus_mana_regen: usize = 0x1B24; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DC_Devils_Will_Mark {
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -35091,6 +35626,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Oracle_DivinersDeck_TheFool_DC {
                 pub const gold_bonus_pct: usize = 0x1B18; // float32
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_EventNPC_RubickPortal {
+            }
             // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_ChangeTreeModel_Thinker {
@@ -35252,11 +35791,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_InfestExitStun {
             }
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 2
             pub mod CDOTA_Modifier_Windrunner_Windrun_DC {
                 pub const movespeed_bonus_pct: usize = 0x1B18; // int32
                 pub const m_bDispellable: usize = 0x1B1C; // bool
-                pub const m_nAuraFXIndex: usize = 0x1B20; // ParticleIndex_t
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -35476,6 +36014,13 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_DisposeSlow {
                 pub const movement_slow_pct: usize = 0x1B18; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Glimmer {
+                pub const interval: usize = 0x1B18; // float32
+                pub const invis_duration: usize = 0x1B1C; // float32
+                pub const fade_time: usize = 0x1B20; // float32
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_OgreSealTotem {
@@ -35557,6 +36102,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_Recipe_MagicWand {
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Bex_Tendril {
+            }
             // Parent: CDOTA_Buff
             // Field count: 2
             pub mod CDOTA_Modifier_Muerta_PierceTheVeil_Buff {
@@ -35625,9 +36174,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Undying_CeaselessDirge {
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             pub mod CDOTA_Modifier_Ogre_Magi_Item_Multicast {
                 pub const strength_for_one_pct: usize = 0x1B18; // float32
+                pub const multicast_radius: usize = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -35887,6 +36437,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Modifier_AntiMage_Empowered_ManaBreak_Debuff {
             }
+            // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphWindrunnerFocusFire {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 11
             pub mod CDOTA_Ability_DarkCarnival_Flamethrower {
@@ -35915,6 +36469,15 @@ pub mod dota2_dumper {
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_Marci_Bodyguard_DC {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_FertileWraps {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant_Immolation {
+                pub const immolation_tick_interval: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 2
@@ -36622,9 +37185,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_Special_Bonus_Gold_lvl15_r {
             }
             // Parent: None
-            // Field count: 2
+            // Field count: 3
             pub mod DarkCarnivalPlayerEventOptions_t {
                 pub const m_bInteracted: usize = 0x30; // bool
+                pub const m_bShowPointer: usize = 0x31; // bool
                 pub const m_vecEventOptions: usize = 0x38; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalEventOption_t>
             }
             // Parent: CDOTABaseCustomHeroPickRules
@@ -37220,7 +37784,7 @@ pub mod dota2_dumper {
                 pub const m_hCrystal: usize = 0x1B18; // CHandle<CBaseEntity>
                 pub const m_hDisabledAbility: usize = 0x1B1C; // CHandle<CBaseEntity>
                 pub const m_hDummyAbility: usize = 0x1B20; // CHandle<CBaseEntity>
-                pub const m_nDisabledAbilityIndex: usize = 0x1B24; // int32
+                pub const m_bSwappingAbilities: usize = 0x1B24; // bool
             }
             // Parent: CDOTABaseAbility
             // Field count: 7
@@ -37771,6 +38335,15 @@ pub mod dota2_dumper {
                 pub const damage: usize = 0x1B20; // float32
                 pub const m_bCancelled: usize = 0x1B24; // bool
             }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_Item_DC_Vindicators_Axe_Berserk {
+                pub const berserk_bonus_attack_speed: usize = 0x1B18; // int32
+                pub const berserk_bonus_movement_speed: usize = 0x1B1C; // int32
+                pub const berserk_bonus_movement_speed_melee: usize = 0x1B20; // int32
+                pub const berserk_slow_resist: usize = 0x1B24; // float32
+                pub const berserk_slow_resist_melee: usize = 0x1B28; // float32
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 6
             pub mod CDOTA_Modifier_Item_DC_Enchanted_Quiver {
@@ -37780,6 +38353,21 @@ pub mod dota2_dumper {
                 pub const bonus_attack_damage: usize = 0x1B24; // int32
                 pub const bonus_intellect: usize = 0x1B28; // int32
                 pub const m_InFlightAttackRecords: usize = 0x1B30; // CUtlVector<AttackRecord_t>
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 11
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong_Madness {
+                pub const confusion_damage_pct: usize = 0x1B18; // float32
+                pub const confusion_attack_speed: usize = 0x1B1C; // int32
+                pub const confusion_attack_range_bonus: usize = 0x1B20; // int32
+                pub const confusion_attack_range_min: usize = 0x1B24; // int32
+                pub const confusion_movement_speed_pct: usize = 0x1B28; // int32
+                pub const confusion_force_attack_buffer: usize = 0x1B2C; // int32
+                pub const confusion_fake_self_attack_lifetime: usize = 0x1B30; // float32
+                pub const m_hTarget: usize = 0x1B34; // CHandle<CBaseEntity>
+                pub const m_bYieldedForceAttack: usize = 0x1B38; // bool
+                pub const m_iOriginalAttackCapability: usize = 0x1B3C; // int32
+                pub const m_nOriginalProjectileSpeed: usize = 0x1B40; // int32
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -38148,11 +38736,12 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Oracle_FortunesEnd_PurgeRepeatedly_DC {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 3
+            // Field count: 4
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_VeilwalkersShroud {
                 pub const bonus_movespeed_pct: usize = 0x1B20; // float32
                 pub const captain_kill_extension: usize = 0x1B24; // float32
                 pub const kill_extension: usize = 0x1B28; // float32
+                pub const max_bonus_duration_pct: usize = 0x1B2C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 8
@@ -38614,6 +39203,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Modifier_KeeperOfTheLight_RadiantBind_DC_Tracker {
             }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_PulsarExplosion {
+            }
             // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_Spellslinger_Restore {
@@ -39024,6 +39617,17 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_Recipe_CraniumBasher {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 7
+            pub mod CDOTA_Modifier_Bex_Madness_Tracker {
+                pub const m_flCurrentMadness: usize = 0x1B18; // float32
+                pub const display_overhead_numbers: usize = 0x1B1C; // int32
+                pub const display_health_bar_fx: usize = 0x1B20; // int32
+                pub const max_madness: usize = 0x1B24; // float32
+                pub const madness_recovery_delay: usize = 0x1B28; // float32
+                pub const madness_recovery_rate: usize = 0x1B2C; // float32
+                pub const magic_resist_debuff_per_stack: usize = 0x1B30; // float32
+            }
             // Parent: CDOTABaseAbility
             // Field count: 3
             pub mod CDOTA_Ability_Largo_AmphibianRhapsody_Song {
@@ -39179,11 +39783,6 @@ pub mod dota2_dumper {
                 pub const focusfire_damage_reduction: usize = 0x1B1C; // int32
                 pub const bonus_range: usize = 0x1B20; // int32
             }
-            // Parent: CDOTA_Buff
-            // Field count: 1
-            pub mod CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC {
-                pub const stun_damage_amp_pct: usize = 0x1B18; // float32
-            }
             // Parent: CDOTA_Modifier_Stunned
             // Field count: 2
             pub mod CDOTA_Modifier_Windrunner_ShackleShot_DC {
@@ -39280,7 +39879,7 @@ pub mod dota2_dumper {
             pub mod CDOTA_Unit_Hero_Axe {
             }
             // Parent: CDOTA_BaseNPC_CreatureDCBoss
-            // Field count: 24
+            // Field count: 35
             pub mod CDOTA_Unit_Cogliacci {
                 pub const m_vRidePosN: usize = 0x1CF0; // VectorWS
                 pub const m_vRidePosE: usize = 0x1CFC; // VectorWS
@@ -39305,7 +39904,18 @@ pub mod dota2_dumper {
                 pub const m_bUsesTransformedHealth: usize = 0x1D61; // bool
                 pub const m_bHasEndingCameraYaw: usize = 0x1D62; // bool
                 pub const m_flEndingCameraYaw: usize = 0x1D64; // float32
-                pub const m_BoxBreakWaitEndTime: usize = 0x1D98; // GameTime_t
+                pub const m_bEndingSceneStarted: usize = 0x1D98; // bool
+                pub const m_bHowlingMassRanOver: usize = 0x1D99; // bool
+                pub const m_bAwaitingTransformedIntro: usize = 0x1D9A; // bool
+                pub const m_bTransformedIntroStarted: usize = 0x1D9B; // bool
+                pub const m_bTransformationHealComplete: usize = 0x1D9C; // bool
+                pub const m_flTransformationReactionEndTime: usize = 0x1DA0; // GameTime_t
+                pub const m_flTransformedIntroStartTime: usize = 0x1DA4; // GameTime_t
+                pub const m_flTransformedIntroEndTime: usize = 0x1DA8; // GameTime_t
+                pub const m_BoxBreakWaitEndTime: usize = 0x1DAC; // GameTime_t
+                pub const m_nRunOverMadnessFX: usize = 0x1DB0; // ParticleIndex_t
+                pub const m_bTransformed: usize = 0x1DB4; // bool
+                pub const m_flFrustrationGestureStartTime: usize = 0x1DB8; // GameTime_t
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 6
@@ -39372,6 +39982,30 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_CrellasCrozier_Movespeed_Debuff {
                 pub const movespeed_steal_pct: usize = 0x1B18; // float32
                 pub const m_nFXIndex: usize = 0x1B1C; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_Bex_HowlingMass_HorrorRetaliate_Tracker {
+                pub const horror_release_interval: usize = 0x1B18; // float32
+                pub const m_vecHorrorTargets: usize = 0x1B20; // CUtlVector<CHandle<CDOTA_BaseNPC>>
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 14
+            pub mod CDOTA_Modifier_Bex_Shriek {
+                pub const m_flNextProjectileTime: usize = 0x1B18; // GameTime_t
+                pub const m_flInterval: usize = 0x1B1C; // float32
+                pub const m_flFacingTarget: usize = 0x1B20; // float32
+                pub const m_nProjectilesLaunched: usize = 0x1B24; // int32
+                pub const m_nProjectilesToLaunch: usize = 0x1B28; // int32
+                pub const m_hShriekEndPoint: usize = 0x1B2C; // CHandle<CBaseEntity>
+                pub const m_nShriekFXIndex: usize = 0x1B30; // ParticleIndex_t
+                pub const projectile_count: usize = 0x1B34; // int32
+                pub const projectile_speed: usize = 0x1B38; // float32
+                pub const projectile_width_start: usize = 0x1B3C; // float32
+                pub const projectile_width_end: usize = 0x1B40; // float32
+                pub const projectile_vision: usize = 0x1B44; // float32
+                pub const turn_rate: usize = 0x1B48; // float32
+                pub const min_range: usize = 0x1B4C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -39693,6 +40327,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Modifier_Mirana_Leap_Root {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Aghanim_ReviveCrystal_Prisoner {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_AxeAutomaton_BerserkersCall {
@@ -39739,6 +40377,11 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_TinyBoat {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_PunchVisual {
+                pub const punch_air_height: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Modifier_Rune_DoubleDamage
             // Field count: 1
@@ -40207,7 +40850,7 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_Special_Mars_Spear_Burning_Trail_Burn_DC {
-                pub const shard_dps: usize = 0x1B18; // int32
+                pub const m_flShardDPS: usize = 0x1B18; // float32
                 pub const shard_move_slow_pct: usize = 0x1B1C; // int32
                 pub const shard_interval: usize = 0x1B20; // float32
             }
@@ -40442,6 +41085,10 @@ pub mod dota2_dumper {
                 pub const m_flWindMapMin: usize = 0x580; // float32
                 pub const m_flWindMapMax: usize = 0x584; // float32
             }
+            // Parent: CDOTA_BaseNPC_Creature
+            // Field count: 0
+            pub mod CDOTA_Unit_Cogliacci_HowlingMass {
+            }
             // Parent: CDOTA_BaseNPC_CreatureDC
             // Field count: 0
             pub mod CDOTA_Unit_DarkCarnival_FrogMystic {
@@ -40582,6 +41229,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_Lion_FingerOfDeath {
                 pub const m_nFXIndex: usize = 0x580; // ParticleIndex_t
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_EldritchDeath {
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_DarkSeerIonShell {
@@ -40597,16 +41248,26 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_VoidSpirit_IntrinsicEdge_DC {
             }
-            // Parent: CDOTA_Item
-            // Field count: 0
-            pub mod CDOTA_Item_DarkCarnival_Relic_WhirlingDeath {
-            }
             // Parent: CDOTA_Buff
             // Field count: 3
             pub mod CDOTA_Modifier_LegionCommander_GladiatorsUnite_Thinker {
                 pub const initial_max_health_heal: usize = 0x1B18; // int32
                 pub const radius: usize = 0x1B1C; // float32
                 pub const m_nFXIndex: usize = 0x1B20; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 6
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_EngorgersOrb {
+                pub const aoe_per_kill: usize = 0x1B20; // int32
+                pub const captain_duration: usize = 0x1B24; // float32
+                pub const unit_duration: usize = 0x1B28; // float32
+                pub const kill_radius: usize = 0x1B2C; // float32
+                pub const max_bonus_duration_pct: usize = 0x1B30; // float32
+                pub const m_bMassActive: usize = 0x1B34; // bool
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_WhirlingDeath {
             }
             // Parent: CDOTA_Buff
             // Field count: 3
@@ -40807,6 +41468,10 @@ pub mod dota2_dumper {
                 pub const damage: usize = 0x1B20; // float32
                 pub const pulse_interval: usize = 0x1B24; // float32
                 pub const num_pulses: usize = 0x1B28; // int32
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_Recipe_DC_Vindicators_Axe {
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -41227,6 +41892,13 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_CrystalMaiden_FrozenExpanse {
                 pub const aoe_bonus: usize = 0x1B18; // float32
                 pub const self_cast_range_bonus: usize = 0x1B1C; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FocusFireShot {
+                pub const shot_radius: usize = 0x1B18; // float32
+                pub const shot_delay: usize = 0x1B1C; // float32
+                pub const shot_damage: usize = 0x1B20; // float32
             }
             // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
             // Field count: 0
@@ -41721,6 +42393,11 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Ability_DarkCarnival_Aghanim_Blink {
                 pub const m_vStartLocation: usize = 0x580; // VectorWS
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FocusFire {
+                pub const shot_interval: usize = 0x1B18; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -42669,6 +43346,11 @@ pub mod dota2_dumper {
                 pub const m_nHealthLostPct: usize = 0x1B18; // int32
             }
             // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Stone_Stone {
+                pub const bonus_physical_damage: usize = 0x1B18; // float32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 6
             pub mod CDOTA_Modifier_VoidSpirit_AetherRemnant_Pull_DC {
                 pub const m_nPlayerID: usize = 0x1B18; // PlayerID_t
@@ -42831,6 +43513,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_Bloodseeker_Bloodrage {
                 pub const m_hTarget: usize = 0x580; // CHandle<CBaseEntity>
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_BexShriek {
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 11
             pub mod CDOTA_Modifier_Item_DC_Ballista {
@@ -42896,6 +43582,21 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_Item_Diadem {
                 pub const bonus_all_stats: usize = 0x1B18; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 11
+            pub mod CDOTA_Modifier_Bex_CosmicHorrorBehavior {
+                pub const split: usize = 0x1B18; // bool
+                pub const large: usize = 0x1B19; // bool
+                pub const horror_search_radius: usize = 0x1B1C; // float32
+                pub const building_damage_multiplier: usize = 0x1B20; // float32
+                pub const horror_attack_speed: usize = 0x1B24; // int32
+                pub const m_flMadnessOnHit: usize = 0x1B28; // float32
+                pub const m_hPriorityTarget: usize = 0x1B2C; // CHandle<CBaseEntity>
+                pub const m_hSecondaryTarget: usize = 0x1B30; // CHandle<CBaseEntity>
+                pub const armor: usize = 0x1B34; // float32
+                pub const magic_resist: usize = 0x1B38; // float32
+                pub const horror_resistance_share_percent: usize = 0x1B3C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 4
@@ -43040,6 +43741,14 @@ pub mod dota2_dumper {
                 pub const m_vClownPosition: usize = 0x1B1C; // VectorWS
             }
             // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_NagaSiren_EnsnareThinker {
+                pub const attack_damage_pct: usize = 0x1B18; // float32
+                pub const root_duration: usize = 0x1B1C; // float32
+                pub const radius: usize = 0x1B20; // float32
+                pub const m_nMarkerFXIndex: usize = 0x1B24; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
             // Field count: 7
             pub mod CDOTA_Modifier_DarkCarnival_FacelessVoid_TimeZone_Effect {
                 pub const enemy_move_slow: usize = 0x1B18; // float32
@@ -43137,6 +43846,10 @@ pub mod dota2_dumper {
             }
             // Parent: CDOTA_BaseNPC_Hero
             // Field count: 0
+            pub mod CDOTA_Unit_Hero_Bex {
+            }
+            // Parent: CDOTA_BaseNPC_Hero
+            // Field count: 0
             pub mod CDOTA_Unit_Hero_Mars {
             }
             // Parent: CDOTA_BaseNPC_CreatureDC
@@ -43205,6 +43918,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Recipe_SheepStick {
+            }
+            // Parent: CDOTA_Modifier_Rooted
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_CosmicHorrors_Rooted {
             }
             // Parent: CDOTA_Modifier_DebuffImmune
             // Field count: 2
@@ -43413,6 +44130,19 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_OrchidMalevolence {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_TendrilDeath {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_Bex_TendrilBehavior {
+                pub const tentacle_health: usize = 0x1B18; // int32
+                pub const tentacle_armor: usize = 0x1B1C; // float32
+                pub const madness_on_hit: usize = 0x1B20; // float32
+                pub const slow_duration: usize = 0x1B24; // float32
+                pub const m_nFXIndex: usize = 0x1B28; // ParticleIndex_t
             }
             // Parent: CDOTA_Buff
             // Field count: 4
@@ -43810,7 +44540,7 @@ pub mod dota2_dumper {
                 pub const max_slashes: usize = 0x1B30; // int32
             }
             // Parent: CDOTABaseAbility
-            // Field count: 21
+            // Field count: 22
             pub mod CDOTA_Ability_DarkCarnival_Cogliacci_WheelOfWonder {
                 pub const m_nCastFXIndex: usize = 0x580; // ParticleIndex_t
                 pub const num_wheels: usize = 0x584; // int32
@@ -43826,13 +44556,14 @@ pub mod dota2_dumper {
                 pub const wheel_wave_interval: usize = 0x5AC; // float32
                 pub const rear_wheel_distance: usize = 0x5B0; // float32
                 pub const m_flWheelLineLength: usize = 0x5B4; // float32
-                pub const m_flWheelCountPct: usize = 0x5B8; // float32
-                pub const m_flEscalationPct: usize = 0x5BC; // float32
-                pub const m_flCastEscalationPct: usize = 0x5C0; // float32
-                pub const m_nWavesLeft: usize = 0x5C4; // int32
-                pub const m_NextWave: usize = 0x5C8; // GameTime_t
-                pub const m_NextWheelCreate: usize = 0x5CC; // GameTime_t
-                pub const m_nLastWaveSource: usize = 0x600; // int32
+                pub const m_bTransformedWaves: usize = 0x5B8; // bool
+                pub const m_flWheelCountPct: usize = 0x5BC; // float32
+                pub const m_flEscalationPct: usize = 0x5C0; // float32
+                pub const m_flCastEscalationPct: usize = 0x5C4; // float32
+                pub const m_nWavesLeft: usize = 0x5C8; // int32
+                pub const m_NextWave: usize = 0x5CC; // GameTime_t
+                pub const m_NextWheelCreate: usize = 0x5D0; // GameTime_t
+                pub const m_nLastWaveSource: usize = 0x608; // int32
             }
             // Parent: CDOTABaseAbility
             // Field count: 5
@@ -43842,6 +44573,15 @@ pub mod dota2_dumper {
                 pub const bolt_stun_duration: usize = 0x588; // float32
                 pub const vision_radius: usize = 0x58C; // float32
                 pub const vision_duration: usize = 0x590; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Stone_Gaze {
+                pub const gaze_radius: usize = 0x1B18; // float32
+                pub const vision_cone: usize = 0x1B1C; // float32
+                pub const face_duration: usize = 0x1B20; // float32
+                pub const stone_duration: usize = 0x1B24; // float32
+                pub const bonus_physical_damage: usize = 0x1B28; // float32
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -43858,6 +44598,10 @@ pub mod dota2_dumper {
             }
             // Parent: CDOTA_Item
             // Field count: 0
+            pub mod CDOTA_Item_Recipe_DC_Apex {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_RiftAidKit {
             }
             // Parent: CDOTA_Item
@@ -43871,6 +44615,33 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_Gyrocopter_RocketBarrage_Turret_DC {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 23
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_PulsarExplosion_Hammer {
+                pub const m_hHammer: usize = 0x1B18; // CHandle<CDOTABaseAbility>
+                pub const m_bLanded: usize = 0x1B1C; // bool
+                pub const m_bReturning: usize = 0x1B1D; // bool
+                pub const m_vDirection: usize = 0x1B20; // Vector
+                pub const m_vStart: usize = 0x1B2C; // VectorWS
+                pub const m_vLastTrailLocation: usize = 0x1B38; // VectorWS
+                pub const m_flLastThinkTime: usize = 0x1B44; // GameTime_t
+                pub const m_flReturnTime: usize = 0x1B48; // GameTime_t
+                pub const m_flTravelled: usize = 0x1B4C; // float32
+                pub const m_flRange: usize = 0x1B50; // float32
+                pub const m_flSpeed: usize = 0x1B54; // float32
+                pub const m_flRadius: usize = 0x1B58; // float32
+                pub const m_flDamage: usize = 0x1B5C; // float32
+                pub const m_flFlareRadius: usize = 0x1B60; // float32
+                pub const m_flFlareDuration: usize = 0x1B64; // float32
+                pub const m_flPauseDuration: usize = 0x1B68; // float32
+                pub const m_bTrailStarted: usize = 0x1B6C; // bool
+                pub const m_nSolarGuardianRadius: usize = 0x1B70; // int32
+                pub const m_nSolarGuardianEffectivenessPct: usize = 0x1B74; // int32
+                pub const m_hSolarGuardianThinker: usize = 0x1B78; // CHandle<CBaseEntity>
+                pub const m_hOutwardHits: usize = 0x1B80; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_hReturnHits: usize = 0x1B98; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_nFXIndex: usize = 0x1BB0; // ParticleIndex_t
             }
             // Parent: CDOTABaseAbility
             // Field count: 1
@@ -43958,7 +44729,7 @@ pub mod dota2_dumper {
                 pub const m_InFlightAttackRecords: usize = 0x1B38; // CUtlVector<AttackRecord_t>
             }
             // Parent: CDOTA_Buff
-            // Field count: 11
+            // Field count: 12
             pub mod CDOTA_Modifier_Largo_CroakOfGenius_Debuff {
                 pub const damage_portion_pct: usize = 0x1B18; // float32
                 pub const damage_per_second: usize = 0x1B1C; // float32
@@ -43967,8 +44738,9 @@ pub mod dota2_dumper {
                 pub const damage_duration: usize = 0x1B28; // float32
                 pub const m_flDamageInterval: usize = 0x1B2C; // float32
                 pub const damage_aoe: usize = 0x1B30; // float32
-                pub const m_hTriggerCaster: usize = 0x1B34; // CHandle<CBaseEntity>
-                pub const m_hBuffCaster: usize = 0x1B38; // CHandle<CBaseEntity>
+                pub const high_damage_speech_threshold: usize = 0x1B34; // float32
+                pub const m_hTriggerCaster: usize = 0x1B38; // CHandle<CBaseEntity>
+                pub const m_hBuffCaster: usize = 0x1B3C; // CHandle<CBaseEntity>
                 pub const m_vecDamageTicks: usize = 0x1B40; // CUtlVector<float32>
                 pub const m_bSpokeConcept: usize = 0x1B58; // bool
             }
@@ -44269,20 +45041,29 @@ pub mod dota2_dumper {
                 pub const attack_slow: usize = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff
+            // Field count: 7
+            pub mod CDOTA_Modifier_SlimeLauncher_AreaIgniteThinker {
+                pub const radius: usize = 0x1B18; // float32
+                pub const area_duration: usize = 0x1B1C; // float32
+                pub const area_tick_interval: usize = 0x1B20; // float32
+                pub const linger_duration: usize = 0x1B24; // float32
+                pub const m_bImpacted: usize = 0x1B28; // bool
+                pub const m_nMarkerFXIndex: usize = 0x1B2C; // ParticleIndex_t
+                pub const m_nLaunchFXIndex: usize = 0x1B30; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_UndyingClown_Zombie_Body {
                 pub const zombie_health: usize = 0x1B18; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 7
+            // Field count: 5
             pub mod CDOTA_Modifier_DarkCarnival_ShrineHeal {
-                pub const max_health_pct: usize = 0x1B18; // float32
-                pub const max_mana_pct: usize = 0x1B1C; // float32
-                pub const max_health_pct_reduction_per_insanity: usize = 0x1B20; // float32
-                pub const max_mana_pct_reduction_per_insanity: usize = 0x1B24; // float32
-                pub const health_regen_multiplier: usize = 0x1B28; // float32
-                pub const mana_regen_multiplier: usize = 0x1B2C; // float32
-                pub const m_flLastHealTime: usize = 0x1B30; // GameTime_t
+                pub const health_restore_pct: usize = 0x1B18; // float32
+                pub const mana_restore_pct: usize = 0x1B1C; // float32
+                pub const health_regen_multiplier: usize = 0x1B20; // float32
+                pub const mana_regen_multiplier: usize = 0x1B24; // float32
+                pub const m_flLastHealTime: usize = 0x1B28; // GameTime_t
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 1
@@ -44290,8 +45071,15 @@ pub mod dota2_dumper {
                 pub const bonus_cast_range: usize = 0x1B20; // int32
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 0
+            // Field count: 7
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror {
+                pub const sun_strike_bonus_radius: usize = 0x1B20; // float32
+                pub const sun_strike_delay: usize = 0x1B24; // float32
+                pub const sun_strike_charges: usize = 0x1B28; // int32
+                pub const charge_cooldown: usize = 0x1B2C; // float32
+                pub const charge_think_interval: usize = 0x1B30; // float32
+                pub const m_flActiveThinkInterval: usize = 0x1B34; // float32
+                pub const m_bChargesEnabled: usize = 0x1B38; // bool
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 1
@@ -44299,7 +45087,7 @@ pub mod dota2_dumper {
                 pub const acorn_shot_chance_pct: usize = 0x1B20; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 26
+            // Field count: 27
             pub mod CDOTA_Modifier_CrystalMaiden_FreezingField_DC {
                 pub const bonus_armor: usize = 0x1B18; // int32
                 pub const can_move: usize = 0x1B1C; // int32
@@ -44324,9 +45112,10 @@ pub mod dota2_dumper {
                 pub const m_flCastRange: usize = 0x1B68; // float32
                 pub const m_flCenterMoveSpeed: usize = 0x1B6C; // float32
                 pub const m_vCenterGoal: usize = 0x1B70; // VectorWS
-                pub const m_hCenter: usize = 0x1B7C; // CHandle<CBaseEntity>
-                pub const m_nFXIndex: usize = 0x1B80; // ParticleIndex_t
-                pub const m_hHitEntities: usize = 0x1B98; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_vCenterTarget: usize = 0x1B7C; // VectorWS
+                pub const m_hCenter: usize = 0x1B88; // CHandle<CBaseEntity>
+                pub const m_nFXIndex: usize = 0x1B8C; // ParticleIndex_t
+                pub const m_hHitEntities: usize = 0x1BA8; // CUtlVector<CHandle<CBaseEntity>>
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -44852,6 +45641,14 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphLegionCommanderPressTheAttack {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_Item_DC_Vermillion_Robe_Flames {
+                pub const nuke_base_damage: usize = 0x1B18; // float32
+                pub const nuke_max_hp_pct: usize = 0x1B1C; // float32
+                pub const nuke_delay: usize = 0x1B20; // float32
+                pub const bonus_aoe_radius: usize = 0x1B24; // float32
+            }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 0
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_TotalRebuke {
@@ -45119,10 +45916,11 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_BehemothsSinew {
             }
             // Parent: CDOTA_Buff
-            // Field count: 2
+            // Field count: 3
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful_Image {
                 pub const image_slash_delay: usize = 0x1B18; // float32
-                pub const image_raptor_factor_pct: usize = 0x1B1C; // float32
+                pub const image_radius_pct: usize = 0x1B1C; // float32
+                pub const image_damage_pct: usize = 0x1B20; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -45767,15 +46565,17 @@ pub mod dota2_dumper {
             pub mod CDOTA_Unit_Hero_Slark {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 7
+            // Field count: 9
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant {
                 pub const m_vecRemnants: usize = 0x1B20; // CUtlVector<CHandle<CBaseEntity>>
                 pub const m_vLastPosition: usize = 0x1B38; // VectorWS
                 pub const m_bWasMotionControlled: usize = 0x1B44; // bool
                 pub const m_nLastGameState: usize = 0x1B48; // int32
-                pub const remnant_duration: usize = 0x1B4C; // float32
-                pub const max_remnants: usize = 0x1B50; // int32
-                pub const teleport_distance: usize = 0x1B54; // float32
+                pub const m_nImmolationFXIndex: usize = 0x1B4C; // ParticleIndex_t
+                pub const remnant_duration: usize = 0x1B50; // float32
+                pub const max_remnants: usize = 0x1B54; // int32
+                pub const teleport_distance: usize = 0x1B58; // float32
+                pub const immolation_radius: usize = 0x1B5C; // float32
             }
             // Parent: CBaseFilter
             // Field count: 1
@@ -45896,6 +46696,15 @@ pub mod dota2_dumper {
                 pub const creep_lifesteal_reduction_pct: usize = 0x1B24; // int32
                 pub const deny_lifesteal_reduction_pct: usize = 0x1B28; // int32
                 pub const pure_damage_lifesteal_pct: usize = 0x1B2C; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MarsSpearVolley {
+                pub const m_nNextTarget: usize = 0x1B30; // int32
+                pub const m_nSoldiersSpawned: usize = 0x1B34; // int32
+                pub const m_nSoldierCount: usize = 0x1B38; // int32
+                pub const m_flSoldierInterval: usize = 0x1B3C; // float32
+                pub const m_flTelegraphDuration: usize = 0x1B40; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 14
@@ -47525,17 +48334,18 @@ pub mod dota2_dumper {
                 pub const speed: usize = 0x1B30; // int32
             }
             // Parent: CDOTABaseAbility
-            // Field count: 9
+            // Field count: 10
             pub mod CDOTA_Ability_Mars_Spear_DC {
                 pub const hAlreadyHitList: usize = 0x580; // CUtlVector<CHandle<CBaseEntity>>
-                pub const m_bBoomstickExploded: usize = 0x598; // bool
-                pub const damage: usize = 0x5B0; // int32
-                pub const hImpaledTargetList: usize = 0x5B8; // CUtlVector<CHandle<CBaseEntity>>
-                pub const m_nCaptainsImpaled: usize = 0x5D0; // int32
-                pub const m_nMaxImpaleCaptains: usize = 0x5D4; // int32
-                pub const m_bHadBulwarkEnabled: usize = 0x5D8; // bool
-                pub const m_vLastTrailThinkerLocation: usize = 0x5DC; // VectorWS
-                pub const bHasStartedBurning: usize = 0x5E8; // bool
+                pub const hBoomstickHitList: usize = 0x598; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_bBoomstickExploded: usize = 0x5B0; // bool
+                pub const damage: usize = 0x5C8; // int32
+                pub const hImpaledTargetList: usize = 0x5D0; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_nCaptainsImpaled: usize = 0x5E8; // int32
+                pub const m_nMaxImpaleCaptains: usize = 0x5EC; // int32
+                pub const m_bHadBulwarkEnabled: usize = 0x5F0; // bool
+                pub const m_vLastTrailThinkerLocation: usize = 0x5F4; // VectorWS
+                pub const bHasStartedBurning: usize = 0x600; // bool
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -47563,6 +48373,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant_Remnant {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DC_AghanimScepter {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -48217,9 +49031,15 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_DarkCarnival_Relic_SplinteredBolt {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 1
+            // Field count: 7
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff {
-                pub const aura_radius: usize = 0x1B20; // float32
+                pub const base_damage: usize = 0x1B20; // float32
+                pub const int_damage_pct: usize = 0x1B24; // float32
+                pub const radius: usize = 0x1B28; // float32
+                pub const tick_interval: usize = 0x1B2C; // float32
+                pub const empower_pct: usize = 0x1B30; // float32
+                pub const m_bBurnActive: usize = 0x1B34; // bool
+                pub const m_flTimeSinceBurn: usize = 0x1B38; // float32
             }
             // Parent: None
             // Field count: 4
@@ -48325,7 +49145,7 @@ pub mod dota2_dumper {
                 pub const spell_lifesteal: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 9
+            // Field count: 10
             pub mod CDOTA_Modifier_Tusk_WalrusPunch_AirTime {
                 pub const hp_threshold: usize = 0x1B18; // int32
                 pub const m_flStartZ: usize = 0x1B1C; // float32
@@ -48333,9 +49153,10 @@ pub mod dota2_dumper {
                 pub const m_flOldPitch: usize = 0x1B24; // float32
                 pub const m_qRotation: usize = 0x1B28; // QAngle
                 pub const m_nRotations: usize = 0x1B34; // int32
-                pub const m_vDirection: usize = 0x1B38; // Vector
-                pub const m_flEndTime: usize = 0x1B44; // float32
-                pub const air_time: usize = 0x1B48; // float32
+                pub const m_bMotionInterrupted: usize = 0x1B38; // bool
+                pub const m_vDirection: usize = 0x1B3C; // Vector
+                pub const m_flEndTime: usize = 0x1B48; // float32
+                pub const air_time: usize = 0x1B4C; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -48443,6 +49264,11 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_GravediggersCloak {
                 pub const max_health_heal_pct: usize = 0x1B20; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_BloatedBilesac_Slow {
+                pub const slow_pct: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -48880,6 +49706,10 @@ pub mod dota2_dumper {
                 pub const m_bActive: usize = 0x498; // bool
                 pub const m_nBinaryID: usize = 0x49C; // int32
             }
+            // Parent: CDOTA_BaseNPC_CreatureDC
+            // Field count: 0
+            pub mod CDOTA_Unit_DarkCarnival_NagaSiren {
+            }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 11
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_Bristleback {
@@ -48968,6 +49798,18 @@ pub mod dota2_dumper {
                 pub const m_nTargetDebuffSerialNumber: usize = 0x1B40; // int32
             }
             // Parent: CDOTA_Buff
+            // Field count: 8
+            pub mod CDOTA_Modifier_DarkCarnival_Aghanim_ReviveCrystal {
+                pub const num_crystal_hits: usize = 0x1B18; // int32
+                pub const revive_crystal_health_bar_offset: usize = 0x1B1C; // float32
+                pub const revive_crystal_vision: usize = 0x1B20; // float32
+                pub const revive_crystal_orbit_radius: usize = 0x1B24; // float32
+                pub const revive_crystal_orbit_period: usize = 0x1B28; // float32
+                pub const revive_crystal_height: usize = 0x1B2C; // float32
+                pub const m_hPrisoner: usize = 0x1B30; // CHandle<CBaseEntity>
+                pub const m_flRotation: usize = 0x1B34; // float32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 2
             pub mod CDOTA_Modifier_DarkCarnival_Lich_Hypothermia_Slow {
                 pub const slow_movement_speed: usize = 0x1B18; // float32
@@ -48998,6 +49840,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_DarkSeer_WallOfReplica_DC {
                 pub const width: usize = 0x580; // float32
                 pub const m_vEndpoint: usize = 0x584; // VectorWS
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_GoblinsGreed_Gold {
             }
             // Parent: CDOTA_Buff
             // Field count: 10
@@ -50119,6 +50965,12 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_Ring_Of_Basilius {
             }
             // Parent: CDOTABaseAbility
+            // Field count: 2
+            pub mod CDOTA_Ability_Bex_Tendril_Strike {
+                pub const strike_cast_range: usize = 0x580; // float32
+                pub const strike_radius: usize = 0x584; // float32
+            }
+            // Parent: CDOTABaseAbility
             // Field count: 9
             pub mod CDOTA_Ability_Ringmaster_TameTheBeasts {
                 pub const m_vCrackLocation: usize = 0x580; // VectorWS
@@ -50957,6 +51809,19 @@ pub mod dota2_dumper {
                 pub const model_scale_up: usize = 0x1B1C; // int32
                 pub const m_nHealthToRestore: usize = 0x1B20; // int32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 9
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Stone_Facing {
+                pub const gaze_radius: usize = 0x1B18; // float32
+                pub const vision_cone: usize = 0x1B1C; // float32
+                pub const face_duration: usize = 0x1B20; // float32
+                pub const stone_duration: usize = 0x1B24; // float32
+                pub const bonus_physical_damage: usize = 0x1B28; // float32
+                pub const m_flAccumulatedTime: usize = 0x1B2C; // float32
+                pub const m_flLastThink: usize = 0x1B30; // GameTime_t
+                pub const m_nFXIndex: usize = 0x1B34; // ParticleIndex_t
+                pub const m_nDebuffFXIndex: usize = 0x1B38; // ParticleIndex_t
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 9
             pub mod CDOTA_Modifier_Item_DC_Proximity_Mine_Tome {
@@ -51186,6 +52051,10 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_Item_Mask_Crit_Lifesteal {
                 pub const lifesteal_flat: usize = 0x1B18; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_BounceBurnTick {
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -51718,6 +52587,12 @@ pub mod dota2_dumper {
                 pub const max_execute_threshold: usize = 0x5BC; // float32
                 pub const m_nFXIndex: usize = 0x5C0; // ParticleIndex_t
             }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Barrier {
+                pub const m_nBarrierMax: usize = 0x1B18; // int32
+                pub const m_nBarrierRemaining: usize = 0x1B1C; // int32
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 6
             pub mod CDOTA_Modifier_Item_DC_Bandits_Arbalest {
@@ -51951,6 +52826,14 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_Cogliacci_Transformation {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_BexShriek {
+                pub const projectile_count: usize = 0x1B18; // int32
+                pub const projectile_width_start: usize = 0x1B1C; // float32
+                pub const projectile_width_end: usize = 0x1B20; // float32
+                pub const turn_rate: usize = 0x1B24; // float32
+            }
             // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphKeeperOfTheLightWillOWisp {
@@ -51959,6 +52842,11 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_EarthshockSlow {
                 pub const shock_slow_pct: usize = 0x1B18; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Sandstinger_CausticSlow {
+                pub const caustic_slow_pct: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -52206,6 +53094,14 @@ pub mod dota2_dumper {
                 pub const m_nFXIndex: usize = 0x1B20; // ParticleIndex_t
             }
             // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_Item_DC_Arcanists_Armor_Barrier {
+                pub const barrier_amount: usize = 0x1B18; // int32
+                pub const barrier_block: usize = 0x1B1C; // int32
+                pub const barrier_block_creep: usize = 0x1B20; // int32
+                pub const active_reflection_pct: usize = 0x1B24; // int32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 8
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_MiasmaFang_Thinker {
                 pub const radius: usize = 0x1B18; // float32
@@ -52411,6 +53307,10 @@ pub mod dota2_dumper {
                 pub const charges_per_death: usize = 0x1B24; // int32
                 pub const m_nCounter: usize = 0x1B28; // int32
             }
+            // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphMarsSpear {
+            }
             // Parent: CDOTA_Buff
             // Field count: 2
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PressTheAttack {
@@ -52482,6 +53382,13 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_StonehallGauntlet {
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 3
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_CurseWhistle {
+                pub const buff_duration: usize = 0x1B20; // float32
+                pub const m_bRadialActive: usize = 0x1B40; // bool
+                pub const m_nRadialWavesHandled: usize = 0x1B44; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -52924,7 +53831,7 @@ pub mod dota2_dumper {
                 pub const m_vRollDirection: usize = 0x600; // Vector
             }
             // Parent: CDOTA_Buff
-            // Field count: 9
+            // Field count: 10
             pub mod CDOTA_Modifier_Tusk_WalrusKick_AirTime {
                 pub const hp_threshold: usize = 0x1B18; // int32
                 pub const m_flStartZ: usize = 0x1B1C; // float32
@@ -52932,9 +53839,10 @@ pub mod dota2_dumper {
                 pub const m_flOldPitch: usize = 0x1B24; // float32
                 pub const m_qRotation: usize = 0x1B28; // QAngle
                 pub const m_nRotations: usize = 0x1B34; // int32
-                pub const m_vDirection: usize = 0x1B38; // Vector
-                pub const m_flEndTime: usize = 0x1B44; // float32
-                pub const push_length: usize = 0x1B48; // float32
+                pub const m_bMotionInterrupted: usize = 0x1B38; // bool
+                pub const m_vDirection: usize = 0x1B3C; // Vector
+                pub const m_flEndTime: usize = 0x1B48; // float32
+                pub const push_length: usize = 0x1B4C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -53171,6 +54079,12 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff_Item
             // Field count: 0
             pub mod CDOTA_Modifier_Item_Assault_Cuirass_Negative_Armor_Aura {
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 2
+            pub mod CDOTA_Ability_Bex_CosmicHorrors {
+                pub const m_vecHorrorsLarge: usize = 0x580; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_vecHorrorsSmall: usize = 0x598; // CUtlVector<CHandle<CBaseEntity>>
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -53515,6 +54429,19 @@ pub mod dota2_dumper {
                 pub const m_nWavesFired: usize = 0x1B20; // int32
             }
             // Parent: CDOTA_Buff
+            // Field count: 9
+            pub mod CDOTA_Modifier_Sandstinger_TailSlam {
+                pub const impact_delay: usize = 0x1B18; // float32
+                pub const radius: usize = 0x1B1C; // float32
+                pub const attack_damage_pct: usize = 0x1B20; // float32
+                pub const stun_duration: usize = 0x1B24; // float32
+                pub const impact_count: usize = 0x1B28; // int32
+                pub const m_vDirection: usize = 0x1B2C; // Vector
+                pub const m_flLength: usize = 0x1B38; // float32
+                pub const m_nTellFXIndex: usize = 0x1B3C; // ParticleIndex_t
+                pub const m_nTelegraphFXIndex: usize = 0x1B40; // ParticleIndex_t
+            }
+            // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_UndyingClown_Decay_Slow {
                 pub const movement_slow: usize = 0x1B18; // int32
@@ -53535,6 +54462,11 @@ pub mod dota2_dumper {
                 pub const slow_resistance: usize = 0x1B40; // int32
                 pub const manacost_reduction: usize = 0x1B44; // int32
                 pub const cast_speed_pct: usize = 0x1B48; // int32
+            }
+            // Parent: CDOTA_Item
+            // Field count: 1
+            pub mod CDOTA_Item_DC_Apex {
+                pub const m_iStat: usize = 0x660; // int32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -53726,6 +54658,15 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_DarkCarnival_NyxAssassin_Impale {
                 pub const m_vecAlreadyHit: usize = 0x580; // CUtlVector<CHandle<CBaseEntity>>
             }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Explosive {
+                pub const splash_radius: usize = 0x1B18; // float32
+                pub const splash_damage_pct: usize = 0x1B1C; // float32
+                pub const death_delay: usize = 0x1B20; // float32
+                pub const death_radius: usize = 0x1B24; // float32
+                pub const death_damage_pct: usize = 0x1B28; // float32
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 2
             pub mod CDOTA_Modifier_Item_DC_PreservedSkull {
@@ -53747,6 +54688,20 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful {
                 pub const lifesteal_pct: usize = 0x1B20; // int32
                 pub const image_duration: usize = 0x1B24; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle_Haste {
+                pub const move_speed_pct: usize = 0x1B18; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath_Armor {
+                pub const armor_stack_duration: usize = 0x1B18; // float32
+                pub const armor_max_stacks: usize = 0x1B1C; // int32
+                pub const armor_per_stack: usize = 0x1B20; // float32
+                pub const hp_regen_per_stack: usize = 0x1B24; // float32
+                pub const m_vecStackExpireTimes: usize = 0x1B28; // CUtlVector<GameTime_t>
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -54265,6 +55220,10 @@ pub mod dota2_dumper {
                 pub const trail_radius: usize = 0x1B18; // float32
                 pub const burn_duration: usize = 0x1B1C; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_UnstoppableMadness_DC {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_AggronsLuckyTibia {
@@ -54329,15 +55288,18 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Unit_Hero_KeeperOfTheLight {
             }
+            // Parent: CDOTA_BaseNPC_CreatureDC
+            // Field count: 0
+            pub mod CDOTA_Unit_Sandstinger {
+            }
             // Parent: CDOTA_BaseNPC
-            // Field count: 6
+            // Field count: 5
             pub mod CDOTA_DarkCarnival_FunhouseEventNPC {
                 pub const m_bShopMode: usize = 0x1A28; // bool
                 pub const m_vecPlayerEventOptions: usize = 0x1A30; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalPlayerEventOptions_t>
-                pub const m_mapPendingPlayerArrowFXIndex: usize = 0x1A98; // CUtlHashtable<PlayerID_t,ParticleIndex_t>
-                pub const m_mapInteractionStartPos: usize = 0x1AB8; // CUtlHashtable<PlayerID_t,VectorWS>
-                pub const m_mapPlayerGivenItem: usize = 0x1AD8; // CUtlHashtable<PlayerID_t,CHandle<CBaseEntity>>
-                pub const m_bOptionalObjectiveReward: usize = 0x1B18; // bool
+                pub const m_bOptionalObjectiveReward: usize = 0x1A98; // bool
+                pub const m_mapInteractionStartPos: usize = 0x1AC0; // CUtlHashtable<PlayerID_t,VectorWS>
+                pub const m_mapPlayerGivenItem: usize = 0x1AE0; // CUtlHashtable<PlayerID_t,CHandle<CBaseEntity>>
             }
             // Parent: CFuncPlat
             // Field count: 2
@@ -54365,6 +55327,10 @@ pub mod dota2_dumper {
                 pub const break_time: usize = 0x1B30; // int32
                 pub const break_count: usize = 0x1B34; // int32
                 pub const m_flResetTime: usize = 0x1B38; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_Howling_Mass_ForceUltDeathAnim {
             }
             // Parent: CDOTABaseAbility
             // Field count: 26
@@ -54491,6 +55457,20 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_Quickening_Charm {
+            }
+            // Parent: CDOTA_Buff_Item
+            // Field count: 10
+            pub mod CDOTA_Modifier_Item_DC_Apex {
+                pub const bonus_primary_stat: usize = 0x1B18; // int32
+                pub const bonus_secondary_stat: usize = 0x1B1C; // int32
+                pub const bonus_health: usize = 0x1B20; // int32
+                pub const bonus_health_regen: usize = 0x1B24; // float32
+                pub const bonus_max_mana_percentage: usize = 0x1B28; // int32
+                pub const bonus_mana_regen: usize = 0x1B2C; // float32
+                pub const bonus_armor: usize = 0x1B30; // float32
+                pub const bonus_attack_speed: usize = 0x1B34; // int32
+                pub const primary_stat: usize = 0x1B38; // int32
+                pub const primary_stat_universal: usize = 0x1B3C; // int32
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -54876,6 +55856,10 @@ pub mod dota2_dumper {
                 pub const large_donkies: usize = 0x1B24; // int32
                 pub const knockback_dist: usize = 0x1B28; // float32
                 pub const knockback_duration: usize = 0x1B2C; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DC_Vermillion_Robe_Armor_Aura {
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -55367,6 +56351,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_SkeletonKing_Reincarnation {
                 pub const m_bShouldUseResources: usize = 0x580; // bool
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_NagaSiren_Ensnare {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_GlimmerdarkShield {
@@ -55705,13 +56693,23 @@ pub mod dota2_dumper {
                 pub const m_nCastEscalationCount: usize = 0x5F0; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 5
+            // Field count: 6
             pub mod CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_RageMeter {
                 pub const damage_threshold_pct_of_max: usize = 0x1B18; // float32
                 pub const spell_hit_min_damage: usize = 0x1B1C; // float32
-                pub const drain_start_pct_per_sec: usize = 0x1B20; // float32
-                pub const drain_max_pct_per_sec: usize = 0x1B24; // float32
-                pub const drain_ramp_time: usize = 0x1B28; // float32
+                pub const drain_delay: usize = 0x1B20; // float32
+                pub const drain_start_pct_per_sec: usize = 0x1B24; // float32
+                pub const drain_max_pct_per_sec: usize = 0x1B28; // float32
+                pub const drain_ramp_time: usize = 0x1B2C; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_SlimeLauncher_AreaIgniteBurn {
+                pub const attack_damage_pct: usize = 0x1B18; // float32
+                pub const burn_interval: usize = 0x1B1C; // float32
+                pub const slow_movement_speed_pct: usize = 0x1B20; // int32
+                pub const armor_reduction: usize = 0x1B24; // float32
+                pub const m_flBurnDamage: usize = 0x1B28; // float32
             }
             // Parent: CDOTABaseAbility
             // Field count: 3
@@ -56579,6 +57577,19 @@ pub mod dota2_dumper {
             pub mod CDOTA_Ability_Nevermore_Shadowraze2 {
             }
             // Parent: CDOTA_Buff
+            // Field count: 9
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_Starbreaker {
+                pub const duration: usize = 0x1B18; // float32
+                pub const movement_distance: usize = 0x1B1C; // float32
+                pub const swipe_radius: usize = 0x1B20; // float32
+                pub const swing_damage: usize = 0x1B24; // float32
+                pub const sweep_slow_duration: usize = 0x1B28; // float32
+                pub const smash_radius: usize = 0x1B2C; // float32
+                pub const smash_distance_from_hero: usize = 0x1B30; // float32
+                pub const smash_stun_duration: usize = 0x1B34; // float32
+                pub const total_attacks: usize = 0x1B38; // int32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 6
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_StrMode {
                 pub const str_model_scale: usize = 0x1B18; // float32
@@ -56591,6 +57602,11 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_Lich_ImpendingGaze {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Sandstinger_Burrowed {
+                pub const m_nInGroundFXIndex: usize = 0x1B18; // ParticleIndex_t
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -57212,13 +58228,15 @@ pub mod dota2_dumper {
                 pub const m_bGrantedGem: usize = 0x5A8; // bool
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 5
+            // Field count: 7
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_MedicSpring {
                 pub const m_hPassengers: usize = 0x1B20; // CUtlVector<CHandle<CBaseEntity>>
                 pub const m_vDestination: usize = 0x1B38; // VectorWS
                 pub const m_bAirborne: usize = 0x1B44; // bool
+                pub const m_bPendingLaunch: usize = 0x1B45; // bool
                 pub const passenger_radius: usize = 0x1B48; // float32
                 pub const heal_pct: usize = 0x1B4C; // int32
+                pub const bonus_cast_range: usize = 0x1B50; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -57789,8 +58807,15 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_DC_Explosive_Spring {
             }
             // Parent: CDOTA_Buff
-            // Field count: 0
-            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Evasion {
+            // Field count: 7
+            pub mod CDOTA_Modifier_DarkCarnival_RubickPortalTravel {
+                pub const m_vDestination: usize = 0x1B18; // VectorWS
+                pub const m_bMoved: usize = 0x1B24; // bool
+                pub const m_nPortalFXIndex: usize = 0x1B28; // ParticleIndex_t
+                pub const portal_duration: usize = 0x1B2C; // float32
+                pub const portal_sink_start_time: usize = 0x1B30; // float32
+                pub const portal_move_time: usize = 0x1B34; // float32
+                pub const portal_sink_depth: usize = 0x1B38; // float32
             }
             // Parent: CPointEntity
             // Field count: 0
@@ -58196,9 +59221,29 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_Mirana_MoonlightShadow {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessAttackLogic {
+                pub const bonus_magic_damage: usize = 0x1B18; // float32
+                pub const victim_madness_on_hit: usize = 0x1B1C; // float32
+            }
+            // Parent: CDOTABaseAbility
+            // Field count: 5
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MarsSoldierSpear {
+                pub const hAlreadyHitList: usize = 0x580; // CUtlVector<CHandle<CBaseEntity>>
+                pub const damage: usize = 0x5AC; // int32
+                pub const hImpaledTargetList: usize = 0x5B0; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_nTargetsImpaled: usize = 0x5C8; // int32
+                pub const m_nMaxImpaleTargets: usize = 0x5CC; // int32
+            }
             // Parent: CDOTABaseAbility
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_CosmicJelly_AcidBurst {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Glimmer_Invisible {
+                pub const fade_time: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 1
@@ -58601,6 +59646,19 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Modifier_Morphling_Waveform {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_BounceBurnThinker {
+                pub const m_nFXIndex: usize = 0x1B18; // ParticleIndex_t
+                pub const burn_radius: usize = 0x1B1C; // float32
+                pub const burn_dps: usize = 0x1B20; // float32
+                pub const burn_tick_interval: usize = 0x1B24; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_DarkCarnival_AbilityAttackDamage {
+                pub const m_flDamage: usize = 0x1B18; // float32
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_Tranquil_Boots {
@@ -58788,6 +59846,32 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_DarkCarnival_UndyingClown_Zombie_Deathlust {
                 pub const bonus_move_speed: usize = 0x1B18; // int32
                 pub const bonus_attack_speed: usize = 0x1B1C; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 7
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Clumsy {
+                pub const interval: usize = 0x1B18; // float32
+                pub const radius: usize = 0x1B1C; // float32
+                pub const net_speed: usize = 0x1B20; // float32
+                pub const root_duration: usize = 0x1B24; // float32
+                pub const damage_pct: usize = 0x1B28; // float32
+                pub const m_hLastTarget: usize = 0x1B2C; // CHandle<CBaseEntity>
+                pub const m_flNextNetTime: usize = 0x1B30; // GameTime_t
+            }
+            // Parent: CDOTA_Buff_Item
+            // Field count: 11
+            pub mod CDOTA_Modifier_Item_DC_Arcanists_Armor {
+                pub const bonus_health: usize = 0x1B18; // int32
+                pub const bonus_all_stats: usize = 0x1B1C; // int32
+                pub const health_regen: usize = 0x1B20; // float32
+                pub const magic_resistance: usize = 0x1B24; // float32
+                pub const armor: usize = 0x1B28; // float32
+                pub const stack_threshold_damage: usize = 0x1B2C; // float32
+                pub const duration: usize = 0x1B30; // float32
+                pub const damage_must_be_player_owned_or_roshan: usize = 0x1B34; // bool
+                pub const wraps_max_stacks: usize = 0x1B38; // int32
+                pub const wraps_stack_restore_time: usize = 0x1B3C; // float32
+                pub const m_flNextStackRestoreTime: usize = 0x1B40; // GameTime_t
             }
             // Parent: CDOTA_Buff
             // Field count: 15
@@ -59242,16 +60326,26 @@ pub mod dota2_dumper {
                 pub const movement_speed: usize = 0x1B18; // int32
                 pub const negative_armor: usize = 0x1B1C; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MarsSoldier {
+                pub const m_nAimFXIndex: usize = 0x1B24; // ParticleIndex_t
+                pub const m_bThrown: usize = 0x1B28; // bool
+                pub const soldier_linger_duration: usize = 0x1B2C; // float32
+                pub const m_flSpearFlightTime: usize = 0x1B30; // float32
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_ElvenTunic {
             }
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 5
             pub mod CDOTA_Modifier_Mars_ArenaOfBlood_Kill_Buff_DC {
                 pub const arena_kill_buff_damage_pct: usize = 0x1B18; // int32
                 pub const arena_kill_buff_heal_pct: usize = 0x1B1C; // int32
                 pub const allied_reduction_pct: usize = 0x1B20; // int32
+                pub const arena_kill_buff_duration: usize = 0x1B24; // float32
+                pub const m_vecExpirationTimes: usize = 0x1B28; // CUtlVector<GameTime_t>
             }
             // Parent: CDOTA_Buff
             // Field count: 2
@@ -59300,7 +60394,7 @@ pub mod dota2_dumper {
                 pub const m_vecGoldEarned: usize = 0x620; // CNetworkUtlVectorBase<int32>
             }
             // Parent: CDOTABaseGameMode
-            // Field count: 143
+            // Field count: 146
             pub mod CDOTA_DarkCarnival_GameMode {
                 pub const m_vecLoadingSpawnGroups: usize = 0xAA8; // CNetworkUtlVectorBase<uint32>
                 pub const m_nCurrentRoundNumber: usize = 0xAC0; // int32
@@ -59325,126 +60419,129 @@ pub mod dota2_dumper {
                 pub const m_nCombatXPRolledOverIntoRound: usize = 0xB1C; // int32
                 pub const m_vecBosses: usize = 0xB20; // CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
                 pub const m_vecStolenItemCarriers: usize = 0xB38; // CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
-                pub const m_vecStaggeringUnits: usize = 0xB50; // CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
-                pub const m_vecStolenItems: usize = 0xB68; // CNetworkUtlVectorBase<CHandle<CDOTA_Item>>
-                pub const m_vecEliteObjectives: usize = 0xB80; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalEliteObjective_t>
-                pub const m_vecRoundProgress: usize = 0xBE8; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalRoundProgress_t>
-                pub const m_hBossIntroTarget: usize = 0xC50; // CHandle<CDOTA_BaseNPC>
-                pub const m_flBossIntroCameraYaw: usize = 0xC54; // float32
-                pub const m_bBossIntroCameraYawOverride: usize = 0xC58; // bool
-                pub const m_flBossIntroCameraBlendDuration: usize = 0xC5C; // float32
-                pub const m_bBossCinematicShowBossBar: usize = 0xC60; // bool
-                pub const m_flBossIntroStartTime: usize = 0xC64; // GameTime_t
-                pub const m_vIntroCameraPosition: usize = 0xC68; // VectorWS
-                pub const m_eCurrentGameState: usize = 0xC74; // EFunhouseGameState
-                pub const m_vecPlayerData: usize = 0xC78; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalPlayerData_t>
-                pub const m_vecLogicEntities: usize = 0xCE0; // CNetworkUtlVectorBase<CHandle<CDOTA_DarkCarnival_FunhouseLogicEntity>>
-                pub const m_hAffixManager: usize = 0xCF8; // CHandle<CDOTA_DarkCarnival_AffixManager>
-                pub const m_hOptionalObjectiveLogic: usize = 0xCFC; // CHandle<CBaseEntity>
-                pub const m_nClientLoadingTimeout: usize = 0xD00; // int32
-                pub const m_bvBlockedTiles: usize = 0xD04; // uint32[128]
-                pub const m_bvPropWallTiles: usize = 0xF04; // uint32[128]
-                pub const m_vecFakeGroundTiles: usize = 0x1108; // CNetworkUtlVectorBase<Vector>
-                pub const m_vecFakeDoors: usize = 0x1120; // CNetworkUtlVectorBase<Vector>
-                pub const m_bHasNewPlayers: usize = 0x1138; // bool
-                pub const m_nEnemiesSpawnedThisRound: usize = 0x1168; // int32
-                pub const m_flFractionalEnemyReduction: usize = 0x11E8; // float32
-                pub const m_bInitialSpawnEnemiesAggroed: usize = 0x1268; // bool
-                pub const m_bPostGameReportValid: usize = 0x13D0; // bool
-                pub const m_bPostGameVictory: usize = 0x13D1; // bool
-                pub const m_bPostGameFirstFormVictory: usize = 0x13D2; // bool
-                pub const m_nPostGameRoundsPlayed: usize = 0x13D4; // int32
-                pub const m_nPostGameAscensionLevel: usize = 0x13D8; // int32
-                pub const m_nEnemiesKilledThisGame: usize = 0x1428; // int32
-                pub const m_nEnemiesSpawnedThisGame: usize = 0x142C; // int32
-                pub const m_nGoldRewardedThisGame: usize = 0x1430; // int32
-                pub const m_nXPRewardedThisGame: usize = 0x1434; // int32
-                pub const m_nGoldPoolThisGame: usize = 0x1438; // int32
-                pub const m_nXPPoolThisGame: usize = 0x143C; // int32
-                pub const m_nRoundsPlayedThisGame: usize = 0x1440; // int32
-                pub const m_bFirstFormTicketsGranted: usize = 0x1444; // bool
-                pub const m_bSecondFormTicketsGranted: usize = 0x1445; // bool
-                pub const m_bAscensionLevelTicketBonusGranted: usize = 0x1446; // bool
-                pub const m_bAscensionUnlockTicketsGranted: usize = 0x1447; // bool
-                pub const m_bHeroAvailabilityHasEventData: usize = 0x1448; // bool
-                pub const m_bCogliacciFirstFormDefeated: usize = 0x16A8; // bool
-                pub const m_bAdvanceGameState: usize = 0x16A9; // bool
-                pub const m_flGameStateStartTime: usize = 0x16AC; // GameTime_t
-                pub const m_flAirlockButtonTimerProgress: usize = 0x16B0; // float32
-                pub const m_flAirlockButtonTimerLastUpdateTime: usize = 0x16B4; // GameTime_t
-                pub const m_bEventRoundSetupForced: usize = 0x16B8; // bool
-                pub const m_bBossAggroPending: usize = 0x16B9; // bool
-                pub const m_mapSelectedEncounterIDs: usize = 0x16C0; // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
-                pub const m_mapRoundMapIDs: usize = 0x16E8; // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
-                pub const m_hAirlockEntranceIndicator: usize = 0x1714; // CHandle<CDOTA_BaseNPC>
-                pub const m_vecCurrentAirlockEventNPCs: usize = 0x1718; // CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
-                pub const m_mapGlobalGameAttributes: usize = 0x1730; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
-                pub const m_bBossIntroPlayed: usize = 0x1790; // bool
-                pub const m_nBossBattleMusicTrack: usize = 0x1794; // int32
-                pub const m_nPreviousBossBattleMusicTrack: usize = 0x1798; // int32
-                pub const m_bRoshanMusicPlaying: usize = 0x179C; // bool
-                pub const m_nDefeatedBossMaxHealth: usize = 0x17A0; // int32
-                pub const m_bAllBossesDefeatedThisRound: usize = 0x17A4; // bool
-                pub const m_sOptionalObjectiveRewardEventNPC: usize = 0x17A8; // CUtlString
-                pub const m_vecUsedOptionalObjectiveVIPs: usize = 0x17B0; // CUtlVector<int32>
-                pub const m_nPendingOptionalObjectiveVIPIndex: usize = 0x17E0; // int32
-                pub const m_nNextEventNPCGoldReward: usize = 0x17E4; // int32
-                pub const m_nSouvenirDealerVisits: usize = 0x17E8; // int32
-                pub const m_bBossIntroActive: usize = 0x180C; // bool
-                pub const m_bBossCinematicIsIntro: usize = 0x180D; // bool
-                pub const m_bRoomEntranceDoorOpenForCinematic: usize = 0x180E; // bool
-                pub const m_flBossIntroEndTime: usize = 0x1810; // GameTime_t
-                pub const m_flPreviousAirlockZapTimer: usize = 0x1848; // float32
-                pub const m_bPreviousAirlockSealed: usize = 0x184C; // bool
-                pub const m_nEliteBudgetAct: usize = 0x1850; // int32
-                pub const m_nEliteBudgetRemaining: usize = 0x1854; // int32
-                pub const m_nSpawnedEliteTypeMask: usize = 0x1858; // uint32
-                pub const m_bStartedGame: usize = 0x1878; // bool
-                pub const m_vTeleportSource: usize = 0x187C; // VectorWS
-                pub const m_flNextTeleportTime: usize = 0x1888; // GameTime_t
-                pub const m_vecUnitsToTeleport: usize = 0x1890; // CUtlVector<CHandle<CDOTA_BaseNPC>>
-                pub const m_flPlayerIntroStartTime: usize = 0x18A8; // GameTime_t
-                pub const m_hAnnouncer: usize = 0x18AC; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
-                pub const m_flAnnouncerHeroPickStartTime: usize = 0x18B0; // GameTime_t
-                pub const m_nAnnouncerEnemyAppearsRound: usize = 0x18B4; // int32
-                pub const m_nAnnouncerReadyLinesSpoken: usize = 0x18B8; // uint32
-                pub const m_bAnnouncerSpokePickScreenWaiting: usize = 0x18BC; // bool
-                pub const m_bAnnouncerSaferoomLinePending: usize = 0x18BD; // bool
-                pub const m_flHeroConversationEndTime: usize = 0x18C0; // GameTime_t
-                pub const m_bHeroConversationPending: usize = 0x18C4; // bool
-                pub const m_bAnnouncerRoundEndLineClaimed: usize = 0x18C5; // bool
-                pub const m_bSpeakingHeroGameEvent: usize = 0x18C6; // bool
-                pub const m_nEventID_OnHeroFinishSpawn: usize = 0x18F0; // int32
-                pub const m_nEventID_EntityKilled: usize = 0x18F4; // int32
-                pub const m_nEventID_EntityHurt: usize = 0x18F8; // int32
-                pub const m_nEventID_NPCSpawned: usize = 0x18FC; // int32
-                pub const m_nEventID_InventoryItemChange: usize = 0x1900; // int32
-                pub const m_nEventID_OnTriggerStartTouch: usize = 0x1904; // int32
-                pub const m_nEventID_OnTriggerEndTouch: usize = 0x1908; // int32
-                pub const m_nEventID_GameStateChange: usize = 0x190C; // int32
-                pub const m_nEventID_PlayerUsedAbility: usize = 0x1910; // int32
-                pub const m_nEventID_HeroSelected: usize = 0x1914; // int32
-                pub const m_nCustomEventListener_BuyItem: usize = 0x1918; // int32
-                pub const m_nCustomEventListener_RerollShop: usize = 0x191C; // int32
-                pub const m_nCustomEventListener_PurchaseTome: usize = 0x1920; // int32
-                pub const m_nCustomEventListener_PurchaseLife: usize = 0x1924; // int32
-                pub const m_nCustomEventListener_DismissAutoReviveNotice: usize = 0x1928; // int32
-                pub const m_nCustomEventListener_PickEventOption: usize = 0x192C; // int32
-                pub const m_nCustomEventListener_GiveEventNPCItem: usize = 0x1930; // int32
-                pub const m_nCustomEventListener_PickEnchantmentTarget: usize = 0x1934; // int32
-                pub const m_nCustomEventListener_PurchaseEnchantmentScroll: usize = 0x1938; // int32
-                pub const m_nCustomEventListener_PurchaseLimitedTimeOffer: usize = 0x193C; // int32
-                pub const m_nCustomEventListener_PurchaseShard: usize = 0x1940; // int32
-                pub const m_nCustomEventListener_PurchaseScepter: usize = 0x1944; // int32
-                pub const m_nCustomEventListener_ClientLoadingFinished: usize = 0x1948; // int32
-                pub const m_nCustomEventListener_LockItem: usize = 0x194C; // int32
-                pub const m_nCustomEventListener_MoveAffix: usize = 0x1950; // int32
-                pub const m_nCustomEventListener_UseSocketTool: usize = 0x1954; // int32
-                pub const m_nCustomEventListener_SetAffixViewerItem: usize = 0x1958; // int32
-                pub const m_nCustomEventListener_OpenShop: usize = 0x195C; // int32
-                pub const m_nCustomEventListener_PingRequest: usize = 0x1960; // int32
-                pub const m_nPurchasingShopItemIndex: usize = 0x1964; // int32
-                pub const m_nPurchasingShopComponentIndex: usize = 0x1968; // int32
+                pub const m_vecPointerEventNPCs: usize = 0xB50; // CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
+                pub const m_vecStaggeringUnits: usize = 0xB68; // CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
+                pub const m_vecStolenItems: usize = 0xB80; // CNetworkUtlVectorBase<CHandle<CDOTA_Item>>
+                pub const m_vecEliteObjectives: usize = 0xB98; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalEliteObjective_t>
+                pub const m_vecRoundProgress: usize = 0xC00; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalRoundProgress_t>
+                pub const m_hBossIntroTarget: usize = 0xC68; // CHandle<CDOTA_BaseNPC>
+                pub const m_flBossIntroCameraYaw: usize = 0xC6C; // float32
+                pub const m_bBossIntroCameraYawOverride: usize = 0xC70; // bool
+                pub const m_flBossIntroCameraBlendDuration: usize = 0xC74; // float32
+                pub const m_bBossIntroCameraHeld: usize = 0xC78; // bool
+                pub const m_bBossCinematicShowBossBar: usize = 0xC79; // bool
+                pub const m_flBossIntroStartTime: usize = 0xC7C; // GameTime_t
+                pub const m_vIntroCameraPosition: usize = 0xC80; // VectorWS
+                pub const m_eCurrentGameState: usize = 0xC8C; // EFunhouseGameState
+                pub const m_vecPlayerData: usize = 0xC90; // CUtlVectorEmbeddedNetworkVar<DarkCarnivalPlayerData_t>
+                pub const m_vecLogicEntities: usize = 0xCF8; // CNetworkUtlVectorBase<CHandle<CDOTA_DarkCarnival_FunhouseLogicEntity>>
+                pub const m_hAffixManager: usize = 0xD10; // CHandle<CDOTA_DarkCarnival_AffixManager>
+                pub const m_hOptionalObjectiveLogic: usize = 0xD14; // CHandle<CBaseEntity>
+                pub const m_nClientLoadingTimeout: usize = 0xD18; // int32
+                pub const m_bvBlockedTiles: usize = 0xD1C; // uint32[128]
+                pub const m_bvPropWallTiles: usize = 0xF1C; // uint32[128]
+                pub const m_vecFakeGroundTiles: usize = 0x1120; // CNetworkUtlVectorBase<Vector>
+                pub const m_vecFakeDoors: usize = 0x1138; // CNetworkUtlVectorBase<Vector>
+                pub const m_bHasNewPlayers: usize = 0x1150; // bool
+                pub const m_nEnemiesSpawnedThisRound: usize = 0x1180; // int32
+                pub const m_flFractionalEnemyReduction: usize = 0x1200; // float32
+                pub const m_bInitialSpawnEnemiesAggroed: usize = 0x1280; // bool
+                pub const m_bPostGameReportValid: usize = 0x13E8; // bool
+                pub const m_bPostGameVictory: usize = 0x13E9; // bool
+                pub const m_bPostGameFirstFormVictory: usize = 0x13EA; // bool
+                pub const m_bPostGameReachedAghanim: usize = 0x13EB; // bool
+                pub const m_nPostGameRoundsPlayed: usize = 0x13EC; // int32
+                pub const m_nPostGameAscensionLevel: usize = 0x13F0; // int32
+                pub const m_nEnemiesKilledThisGame: usize = 0x1440; // int32
+                pub const m_nEnemiesSpawnedThisGame: usize = 0x1444; // int32
+                pub const m_nGoldRewardedThisGame: usize = 0x1448; // int32
+                pub const m_nXPRewardedThisGame: usize = 0x144C; // int32
+                pub const m_nGoldPoolThisGame: usize = 0x1450; // int32
+                pub const m_nXPPoolThisGame: usize = 0x1454; // int32
+                pub const m_nRoundsPlayedThisGame: usize = 0x1458; // int32
+                pub const m_bFirstFormTicketsGranted: usize = 0x145C; // bool
+                pub const m_bSecondFormTicketsGranted: usize = 0x145D; // bool
+                pub const m_bAscensionLevelTicketBonusGranted: usize = 0x145E; // bool
+                pub const m_bAscensionUnlockTicketsGranted: usize = 0x145F; // bool
+                pub const m_bHeroAvailabilityHasEventData: usize = 0x1460; // bool
+                pub const m_bCogliacciFirstFormDefeated: usize = 0x16C0; // bool
+                pub const m_bAdvanceGameState: usize = 0x16C1; // bool
+                pub const m_flGameStateStartTime: usize = 0x16C4; // GameTime_t
+                pub const m_flAirlockButtonTimerProgress: usize = 0x16C8; // float32
+                pub const m_flAirlockButtonTimerLastUpdateTime: usize = 0x16CC; // GameTime_t
+                pub const m_bEventRoundSetupForced: usize = 0x16D0; // bool
+                pub const m_bBossAggroPending: usize = 0x16D1; // bool
+                pub const m_mapSelectedEncounterIDs: usize = 0x16D8; // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
+                pub const m_mapRoundMapIDs: usize = 0x1700; // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
+                pub const m_hAirlockEntranceIndicator: usize = 0x172C; // CHandle<CDOTA_BaseNPC>
+                pub const m_vecCurrentAirlockEventNPCs: usize = 0x1730; // CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
+                pub const m_mapGlobalGameAttributes: usize = 0x1748; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+                pub const m_bBossIntroPlayed: usize = 0x17A8; // bool
+                pub const m_nBossBattleMusicTrack: usize = 0x17AC; // int32
+                pub const m_nPreviousBossBattleMusicTrack: usize = 0x17B0; // int32
+                pub const m_bRoshanMusicPlaying: usize = 0x17B4; // bool
+                pub const m_nDefeatedBossMaxHealth: usize = 0x17B8; // int32
+                pub const m_bAllBossesDefeatedThisRound: usize = 0x17BC; // bool
+                pub const m_sOptionalObjectiveRewardEventNPC: usize = 0x17C0; // CUtlString
+                pub const m_vecUsedOptionalObjectiveVIPs: usize = 0x17C8; // CUtlVector<int32>
+                pub const m_nPendingOptionalObjectiveVIPIndex: usize = 0x17F8; // int32
+                pub const m_nNextEventNPCGoldReward: usize = 0x17FC; // int32
+                pub const m_nSouvenirDealerVisits: usize = 0x1800; // int32
+                pub const m_bBossIntroActive: usize = 0x1824; // bool
+                pub const m_bBossCinematicIsIntro: usize = 0x1825; // bool
+                pub const m_bRoomEntranceDoorOpenForCinematic: usize = 0x1826; // bool
+                pub const m_flBossIntroEndTime: usize = 0x1828; // GameTime_t
+                pub const m_flPreviousAirlockZapTimer: usize = 0x1860; // float32
+                pub const m_bPreviousAirlockSealed: usize = 0x1864; // bool
+                pub const m_nEliteBudgetAct: usize = 0x1868; // int32
+                pub const m_nEliteBudgetRemaining: usize = 0x186C; // int32
+                pub const m_nSpawnedEliteTypeMask: usize = 0x1870; // uint32
+                pub const m_bStartedGame: usize = 0x1890; // bool
+                pub const m_vTeleportSource: usize = 0x1894; // VectorWS
+                pub const m_flNextTeleportTime: usize = 0x18A0; // GameTime_t
+                pub const m_vecUnitsToTeleport: usize = 0x18A8; // CUtlVector<CHandle<CDOTA_BaseNPC>>
+                pub const m_flPlayerIntroStartTime: usize = 0x18C0; // GameTime_t
+                pub const m_hAnnouncer: usize = 0x18C4; // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
+                pub const m_flAnnouncerHeroPickStartTime: usize = 0x18C8; // GameTime_t
+                pub const m_nAnnouncerEnemyAppearsRound: usize = 0x18CC; // int32
+                pub const m_nAnnouncerReadyLinesSpoken: usize = 0x18D0; // uint32
+                pub const m_bAnnouncerSpokePickScreenWaiting: usize = 0x18D4; // bool
+                pub const m_bAnnouncerSaferoomLinePending: usize = 0x18D5; // bool
+                pub const m_flHeroConversationEndTime: usize = 0x18D8; // GameTime_t
+                pub const m_bHeroConversationPending: usize = 0x18DC; // bool
+                pub const m_bAnnouncerRoundEndLineClaimed: usize = 0x18DD; // bool
+                pub const m_bSpeakingHeroGameEvent: usize = 0x18DE; // bool
+                pub const m_nEventID_OnHeroFinishSpawn: usize = 0x1908; // int32
+                pub const m_nEventID_EntityKilled: usize = 0x190C; // int32
+                pub const m_nEventID_EntityHurt: usize = 0x1910; // int32
+                pub const m_nEventID_NPCSpawned: usize = 0x1914; // int32
+                pub const m_nEventID_InventoryItemChange: usize = 0x1918; // int32
+                pub const m_nEventID_OnTriggerStartTouch: usize = 0x191C; // int32
+                pub const m_nEventID_OnTriggerEndTouch: usize = 0x1920; // int32
+                pub const m_nEventID_GameStateChange: usize = 0x1924; // int32
+                pub const m_nEventID_PlayerUsedAbility: usize = 0x1928; // int32
+                pub const m_nEventID_HeroSelected: usize = 0x192C; // int32
+                pub const m_nCustomEventListener_BuyItem: usize = 0x1930; // int32
+                pub const m_nCustomEventListener_RerollShop: usize = 0x1934; // int32
+                pub const m_nCustomEventListener_PurchaseTome: usize = 0x1938; // int32
+                pub const m_nCustomEventListener_PurchaseLife: usize = 0x193C; // int32
+                pub const m_nCustomEventListener_DismissAutoReviveNotice: usize = 0x1940; // int32
+                pub const m_nCustomEventListener_PickEventOption: usize = 0x1944; // int32
+                pub const m_nCustomEventListener_GiveEventNPCItem: usize = 0x1948; // int32
+                pub const m_nCustomEventListener_PickEnchantmentTarget: usize = 0x194C; // int32
+                pub const m_nCustomEventListener_PurchaseEnchantmentScroll: usize = 0x1950; // int32
+                pub const m_nCustomEventListener_PurchaseLimitedTimeOffer: usize = 0x1954; // int32
+                pub const m_nCustomEventListener_PurchaseShard: usize = 0x1958; // int32
+                pub const m_nCustomEventListener_PurchaseScepter: usize = 0x195C; // int32
+                pub const m_nCustomEventListener_ClientLoadingFinished: usize = 0x1960; // int32
+                pub const m_nCustomEventListener_LockItem: usize = 0x1964; // int32
+                pub const m_nCustomEventListener_MoveAffix: usize = 0x1968; // int32
+                pub const m_nCustomEventListener_UseSocketTool: usize = 0x196C; // int32
+                pub const m_nCustomEventListener_SetAffixViewerItem: usize = 0x1970; // int32
+                pub const m_nCustomEventListener_OpenShop: usize = 0x1974; // int32
+                pub const m_nCustomEventListener_PingRequest: usize = 0x1978; // int32
+                pub const m_nPurchasingShopItemIndex: usize = 0x197C; // int32
+                pub const m_nPurchasingShopComponentIndex: usize = 0x1980; // int32
             }
             // Parent: None
             // Field count: 25
@@ -59623,6 +60720,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Modifier_PersistentInvisibility
             // Field count: 0
             pub mod CDOTA_Modifier_SandKing_SandStorm_Invisibility {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Sandstinger_Unburrowing {
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -60559,6 +61660,13 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_OgreAxe {
             }
             // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_Bex_EldritchGrasp {
+                pub const tentacle_range: usize = 0x1B18; // float32
+                pub const latch_range: usize = 0x1B1C; // float32
+                pub const m_vecVictims: usize = 0x1B20; // CUtlVector<CHandle<CBaseEntity>>
+            }
+            // Parent: CDOTA_Buff
             // Field count: 1
             pub mod CDOTA_Modifier_Mars_Dauntless {
                 pub const radius: usize = 0x1B18; // float32
@@ -60654,9 +61762,10 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_DarkCarnival_Relic_FrenziedWhistle {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 1
+            // Field count: 2
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FluxRepulsor {
                 pub const push_damage_multiplier: usize = 0x1B20; // float32
+                pub const bonus_knockback_radius: usize = 0x1B24; // int32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -60788,6 +61897,16 @@ pub mod dota2_dumper {
                 pub const building_healing_pct: usize = 0x1B20; // float32
             }
             // Parent: CDOTA_Buff
+            // Field count: 6
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessTracker {
+                pub const display_overhead_numbers: usize = 0x1B18; // int32
+                pub const display_health_bar_fx: usize = 0x1B1C; // int32
+                pub const max_madness: usize = 0x1B20; // float32
+                pub const madness_recovery_delay: usize = 0x1B24; // float32
+                pub const madness_recovery_rate: usize = 0x1B28; // float32
+                pub const madness_warning_threshold: usize = 0x1B2C; // float32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_Primal_Beast_Onslaught_Counter {
             }
@@ -60802,6 +61921,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_AviatorsRadio {
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_SolarBattery {
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -61070,6 +62193,44 @@ pub mod dota2_dumper {
                 pub const duration: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
+            // Field count: 34
+            pub mod CDOTA_Modifier_DarkCarnival_Cogliacci_HowlingMass {
+                pub const m_flBallRadius: usize = 0x1B18; // float32
+                pub const m_flBallZDelta: usize = 0x1B1C; // float32
+                pub const m_flLastTentacleLaunchTime: usize = 0x1B38; // GameTime_t
+                pub const m_vVelocity: usize = 0x1B3C; // Vector
+                pub const m_flWobblePhase: usize = 0x1B48; // float32
+                pub const m_vStartPosition: usize = 0x1B4C; // VectorWS
+                pub const m_vDestination: usize = 0x1B58; // VectorWS
+                pub const m_nStage: usize = 0x1B64; // int32
+                pub const m_bRolling: usize = 0x1B68; // bool
+                pub const m_bArrived: usize = 0x1B69; // bool
+                pub const m_bRanOver: usize = 0x1B6A; // bool
+                pub const m_flPauseEndTime: usize = 0x1B6C; // GameTime_t
+                pub const howling_mass_run_over_radius: usize = 0x1B70; // float32
+                pub const howling_mass_run_through_distance: usize = 0x1B74; // float32
+                pub const howling_mass_pause_distance: usize = 0x1B78; // float32
+                pub const howling_mass_pause_duration: usize = 0x1B7C; // float32
+                pub const howling_mass_arrive_distance: usize = 0x1B80; // float32
+                pub const howling_mass_tentacle_spring_k: usize = 0x1B84; // float32
+                pub const howling_mass_constant_movement_force: usize = 0x1B88; // float32
+                pub const howling_mass_resistance_coefficient: usize = 0x1B8C; // float32
+                pub const howling_mass_resistance_power: usize = 0x1B90; // float32
+                pub const howling_mass_max_velocity: usize = 0x1B94; // float32
+                pub const howling_mass_tentacle_cooldown: usize = 0x1B98; // float32
+                pub const howling_mass_wobble_fade_start: usize = 0x1B9C; // float32
+                pub const howling_mass_wobble_fade_range: usize = 0x1BA0; // float32
+                pub const howling_mass_wobble_amplitude: usize = 0x1BA4; // float32
+                pub const howling_mass_wobble_period: usize = 0x1BA8; // float32
+                pub const howling_mass_wobble_jitter: usize = 0x1BAC; // float32
+                pub const howling_mass_tentacle_min_distance: usize = 0x1BB0; // float32
+                pub const howling_mass_tentacle_max_distance: usize = 0x1BB4; // float32
+                pub const howling_mass_tentacle_duration: usize = 0x1BB8; // float32
+                pub const howling_mass_tentacle_pull_delay: usize = 0x1BBC; // float32
+                pub const howling_mass_tentacle_strength_ramp_time: usize = 0x1BC0; // float32
+                pub const howling_mass_tentacle_initial_rest_length_mult: usize = 0x1BC4; // float32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_AxeAutomaton_BerserkersCall {
             }
@@ -61088,6 +62249,14 @@ pub mod dota2_dumper {
                 pub const m_vSourceLocation: usize = 0x1B1C; // VectorWS
                 pub const m_bVisible: usize = 0x1B28; // bool
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Decay {
+                pub const aura_radius: usize = 0x1B18; // float32
+                pub const strength_drain_per_second: usize = 0x1B1C; // float32
+                pub const min_strength_pct: usize = 0x1B20; // float32
+                pub const strength_recovery_per_second: usize = 0x1B24; // float32
+            }
             // Parent: CDOTA_Buff_Item
             // Field count: 4
             pub mod CDOTA_Modifier_Item_DC_Fairy_Trinket {
@@ -61097,13 +62266,14 @@ pub mod dota2_dumper {
                 pub const manacost_reduction: usize = 0x1B24; // int32
             }
             // Parent: CDOTABaseAbility
-            // Field count: 5
+            // Field count: 6
             pub mod CDOTA_Ability_Dazzle_ShadowWave_DC {
                 pub const bounce_radius: usize = 0x580; // float32
                 pub const damage_radius: usize = 0x584; // float32
                 pub const damage: usize = 0x588; // int32
                 pub const max_targets: usize = 0x58C; // int32
-                pub const scepter_heal_pct: usize = 0x590; // float32
+                pub const max_hits_per_unit: usize = 0x590; // int32
+                pub const scepter_heal_pct: usize = 0x594; // float32
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -62206,14 +63376,16 @@ pub mod dota2_dumper {
                 pub const m_flProjectileWidth: usize = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 6
+            // Field count: 8
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_FrostboundCompass {
                 pub const icicle_damage_pct: usize = 0x1B20; // float32
                 pub const icicle_speed: usize = 0x1B24; // float32
                 pub const icicle_width: usize = 0x1B28; // float32
                 pub const icicle_distance: usize = 0x1B2C; // float32
                 pub const cold_snap_bounce_radius: usize = 0x1B30; // float32
-                pub const m_bFireCardinal: usize = 0x1B34; // bool
+                pub const ice_wall_damage_pct: usize = 0x1B34; // float32
+                pub const ice_wall_slow_pct: usize = 0x1B38; // float32
+                pub const m_bFireCardinal: usize = 0x1B3C; // bool
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -62603,6 +63775,19 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_DarkCarnival_Lifestealer_Enraged_Pulse {
                 pub const slow: usize = 0x1B18; // int32
             }
+            // Parent: CDOTA_Buff_Item
+            // Field count: 9
+            pub mod CDOTA_Modifier_Item_DC_Vermillion_Robe {
+                pub const bonus_health: usize = 0x1B18; // int32
+                pub const bonus_health_regen: usize = 0x1B1C; // float32
+                pub const bonus_armor: usize = 0x1B20; // float32
+                pub const block_damage_ranged: usize = 0x1B24; // int32
+                pub const block_damage_melee: usize = 0x1B28; // int32
+                pub const block_chance: usize = 0x1B2C; // int32
+                pub const bonus_damage: usize = 0x1B30; // int32
+                pub const evasion: usize = 0x1B34; // int32
+                pub const m_bOwnerFXActive: usize = 0x1B38; // bool
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_BrightestCore {
@@ -62815,6 +64000,14 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PlagueWardStatus {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 4
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura {
+                pub const strength_drain_per_second: usize = 0x1B18; // float32
+                pub const min_strength_pct: usize = 0x1B1C; // float32
+                pub const strength_recovery_per_second: usize = 0x1B20; // float32
+                pub const m_flInitialDrain: usize = 0x1B24; // float32
+            }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SharpShredders {
@@ -63019,6 +64212,15 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_VengefulSpirit_Command_Negative_Aura {
                 pub const aura_radius: usize = 0x1B18; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 5
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Revival_Reviving {
+                pub const skeleton_count: usize = 0x1B18; // float32
+                pub const skeleton_radius: usize = 0x1B1C; // float32
+                pub const skeleton_health_pct: usize = 0x1B20; // float32
+                pub const skeleton_damage_pct: usize = 0x1B24; // float32
+                pub const m_nSkeletonsSpawned: usize = 0x1B28; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 11
@@ -63227,6 +64429,13 @@ pub mod dota2_dumper {
                 pub const bonus_throw_range: usize = 0x1B24; // float32
                 pub const hold_duration: usize = 0x1B28; // float32
                 pub const damage_per_thrown_enemy: usize = 0x1B2C; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Empower {
+                pub const empower_pct: usize = 0x1B18; // float32
+                pub const empower_duration: usize = 0x1B1C; // float32
+                pub const m_vecExpirationTimes: usize = 0x1B20; // CUtlVector<GameTime_t>
             }
             // Parent: CDOTA_Buff
             // Field count: 4
@@ -63483,6 +64692,10 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_DarkCarnival_Slark_ShadowDance_Aura {
                 pub const scepter_aoe: usize = 0x1B18; // int32
+            }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_EngorgersOrb {
             }
             // Parent: CDOTA_Buff
             // Field count: 4
@@ -63939,6 +65152,19 @@ pub mod dota2_dumper {
                 pub const duration: usize = 0x1B24; // float32
                 pub const m_bUsed: usize = 0x1B28; // bool
             }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery {
+                pub const strength_recovery_per_second: usize = 0x1B18; // float32
+                pub const m_flDrain: usize = 0x1B1C; // float32
+                pub const m_flLastThink: usize = 0x1B20; // GameTime_t
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Revival_Skeleton {
+                pub const m_flExtraHealth: usize = 0x1B18; // float32
+                pub const m_flBonusDamage: usize = 0x1B1C; // float32
+            }
             // Parent: CDOTA_Modifier_LegacyChargeCounter
             // Field count: 0
             pub mod CDOTA_Modifier_Windrunner_Windrun_ChargeCounter_DC {
@@ -63948,6 +65174,11 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Muerta_Supernatural_DC {
                 pub const spell_amp_per_round: usize = 0x1B18; // float32
                 pub const m_bDiedThisRound: usize = 0x1B1C; // bool
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 1
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active {
+                pub const m_bHadLuminosityAttackBuff: usize = 0x1B18; // bool
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -64390,9 +65621,10 @@ pub mod dota2_dumper {
                 pub const ally_radius: usize = 0x1B18; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 2
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets_Burn {
                 pub const burn_dps: usize = 0x1B18; // float32
+                pub const damage_type: usize = 0x1B1C; // int32
             }
             // Parent: CDOTA_Item
             // Field count: 1
@@ -65219,6 +66451,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_LegionCommander_OverwhelmingOdds_DC {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Burn {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_PrayerBeads {
@@ -65367,17 +66603,15 @@ pub mod dota2_dumper {
                 pub const m_nDamageAbsorbed: usize = 0x1B1C; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 9
+            // Field count: 7
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror_Swap {
                 pub const radius: usize = 0x1B18; // float32
                 pub const burn_dps: usize = 0x1B1C; // float32
                 pub const burn_duration: usize = 0x1B20; // float32
                 pub const burn_interval: usize = 0x1B24; // float32
-                pub const chill_slow: usize = 0x1B28; // float32
-                pub const chill_dps: usize = 0x1B2C; // float32
-                pub const chill_interval: usize = 0x1B30; // float32
-                pub const chill_duration: usize = 0x1B34; // float32
-                pub const m_vOtherPos: usize = 0x1B38; // VectorWS
+                pub const meteor_damage: usize = 0x1B28; // float32
+                pub const meteor_burn_duration: usize = 0x1B2C; // float32
+                pub const m_vOtherPos: usize = 0x1B30; // VectorWS
             }
             // Parent: CPathSimple
             // Field count: 5
@@ -65488,6 +66722,19 @@ pub mod dota2_dumper {
                 pub const stun_duration: usize = 0x1B24; // float32
                 pub const stone_duration: usize = 0x1B28; // float32
                 pub const m_iIntervalCount: usize = 0x1B2C; // int32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 9
+            pub mod CDOTA_Modifier_Ogre_Magi_Multicast_AbilityDraft_Casts {
+                pub const m_hCastAbility: usize = 0x1B18; // CHandle<CBaseEntity>
+                pub const m_hMainTarget: usize = 0x1B1C; // CHandle<CBaseEntity>
+                pub const m_hLastTarget: usize = 0x1B20; // CHandle<CBaseEntity>
+                pub const m_vCenter: usize = 0x1B24; // VectorWS
+                pub const m_nTeamFilter: usize = 0x1B30; // int32
+                pub const m_nFlagFilter: usize = 0x1B34; // int32
+                pub const m_nCastsLeft: usize = 0x1B38; // int32
+                pub const ability_draft_multicast_delay: usize = 0x1B3C; // float32
+                pub const multicast_radius: usize = 0x1B40; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -65789,6 +67036,11 @@ pub mod dota2_dumper {
                 pub const m_InFlightAttackRecords: usize = 0x1B40; // CUtlVector<AttackRecord_t>
                 pub const m_ChainTimer: usize = 0x1B58; // CountdownTimer
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 1
+            pub mod CDOTA_Ability_Bex_HowlingMass {
+                pub const m_nPreCastFXIndex: usize = 0x580; // ParticleIndex_t
+            }
             // Parent: CDOTA_Modifier_Silence
             // Field count: 0
             pub mod CDOTA_Modifier_Kez_TalonToss_Silence {
@@ -66078,6 +67330,10 @@ pub mod dota2_dumper {
                 pub const attack_range_bonus: usize = 0x1B24; // int32
                 pub const m_InFlightAttackRecords: usize = 0x1B28; // CUtlVector<AttackRecord_t>
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FortunesEndRoot {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_Unknown_Antique {
@@ -66173,7 +67429,7 @@ pub mod dota2_dumper {
                 pub const m_flDamageChannelPct: usize = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff
-            // Field count: 7
+            // Field count: 8
             pub mod CDOTA_Modifier_PrimalBeast_Pulverize {
                 pub const m_nFXIndex: usize = 0x1B18; // ParticleIndex_t
                 pub const m_flOffset: usize = 0x1B1C; // float32
@@ -66182,6 +67438,7 @@ pub mod dota2_dumper {
                 pub const animation_rate: usize = 0x1B38; // float32
                 pub const m_bInterrupted: usize = 0x1B3C; // bool
                 pub const m_bHasBeenDestroyed: usize = 0x1B3D; // bool
+                pub const m_bApplyingMotionControllers: usize = 0x1B3E; // bool
             }
             // Parent: CDOTA_Modifier_Stunned
             // Field count: 0
@@ -66268,6 +67525,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_DarkCarnival_FacelessVoid_TimeWalk {
             }
+            // Parent: CDOTA_Buff
+            // Field count: 0
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Disable_Debuff {
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Recipe_DC_Trident {
@@ -66277,17 +67538,18 @@ pub mod dota2_dumper {
             pub mod CDOTA_Item_DC_BogduggsCudgel {
             }
             // Parent: CDOTA_Buff
-            // Field count: 9
+            // Field count: 10
             pub mod CDOTA_Modifier_Mars_Bulwark_Active_DC {
                 pub const redirect_chance: usize = 0x1B18; // int32
                 pub const redirect_range: usize = 0x1B1C; // float32
                 pub const forward_angle: usize = 0x1B20; // float32
                 pub const side_angle: usize = 0x1B24; // float32
                 pub const redirect_speed_penatly: usize = 0x1B28; // float32
-                pub const redirect_close_range: usize = 0x1B2C; // float32
-                pub const attack_redirection_grace_distance: usize = 0x1B30; // int32
-                pub const forced_movement_immunity: usize = 0x1B34; // bool
-                pub const m_vFacing: usize = 0x1B38; // Vector
+                pub const bonus_armor: usize = 0x1B2C; // float32
+                pub const redirect_close_range: usize = 0x1B30; // float32
+                pub const attack_redirection_grace_distance: usize = 0x1B34; // int32
+                pub const forced_movement_immunity: usize = 0x1B38; // bool
+                pub const m_vFacing: usize = 0x1B3C; // Vector
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -66642,21 +67904,28 @@ pub mod dota2_dumper {
                 pub const m_bShivAttack: usize = 0x1B18; // bool
                 pub const duration: usize = 0x1B1C; // float32
             }
+            // Parent: CDOTA_Buff
+            // Field count: 2
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon_Strike {
+                pub const m_flPowerPct: usize = 0x1B18; // float32
+                pub const m_flRadius: usize = 0x1B1C; // float32
+            }
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_DC_Acorn_Shot_Tome {
             }
             // Parent: CDOTA_Buff
-            // Field count: 8
+            // Field count: 9
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash {
                 pub const swiftslash_attack_speed: usize = 0x1B18; // float32
                 pub const swiftslash_radius: usize = 0x1B1C; // float32
                 pub const swiftslash_attack_rate_multiplier: usize = 0x1B20; // float32
-                pub const m_hTarget: usize = 0x1B24; // CHandle<CBaseEntity>
-                pub const m_nJumps: usize = 0x1B28; // int32
-                pub const m_bFirstHit: usize = 0x1B2C; // bool
-                pub const m_bEndNext: usize = 0x1B2D; // bool
-                pub const m_fNextAttackTime: usize = 0x1B30; // GameTime_t
+                pub const post_swiftslash_invulnerability_duration: usize = 0x1B24; // float32
+                pub const m_hTarget: usize = 0x1B28; // CHandle<CBaseEntity>
+                pub const m_nJumps: usize = 0x1B2C; // int32
+                pub const m_bFirstHit: usize = 0x1B30; // bool
+                pub const m_bEndNext: usize = 0x1B31; // bool
+                pub const m_fNextAttackTime: usize = 0x1B34; // GameTime_t
             }
             // Parent: CDOTA_Buff
             // Field count: 6
@@ -66806,6 +68075,18 @@ pub mod dota2_dumper {
             // Field count: 1
             pub mod CDOTA_Modifier_Enigma_DemonicConversion_ModelScale {
                 pub const self_modelscale: usize = 0x1B18; // float32
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 8
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Disable {
+                pub const interval: usize = 0x1B18; // float32
+                pub const search_radius: usize = 0x1B1C; // float32
+                pub const wave_speed: usize = 0x1B20; // float32
+                pub const wave_distance: usize = 0x1B24; // float32
+                pub const wave_radius: usize = 0x1B28; // float32
+                pub const disable_duration: usize = 0x1B2C; // float32
+                pub const damage_pct: usize = 0x1B30; // float32
+                pub const m_flNextBlastTime: usize = 0x1B34; // GameTime_t
             }
             // Parent: CDOTA_Item
             // Field count: 0
@@ -66979,7 +68260,7 @@ pub mod dota2_dumper {
                 pub const long_travel_time: usize = 0x1B1C; // float32
                 pub const path_radius: usize = 0x1B20; // float32
                 pub const burst_radius: usize = 0x1B24; // float32
-                pub const damage: usize = 0x1B28; // float32
+                pub const remnant_primary_pct: usize = 0x1B28; // float32
                 pub const m_hRemnant: usize = 0x1B2C; // CHandle<CBaseEntity>
                 pub const m_flCurrentSpeed: usize = 0x1B30; // float32
                 pub const m_vecHitEnemies: usize = 0x1B38; // CUtlVector<CHandle<CBaseEntity>>
@@ -67264,6 +68545,10 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Ability_AntiMage_ManaVoid {
             }
+            // Parent: CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Morph
+            // Field count: 0
+            pub mod CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphOracleFortunesEnd {
+            }
             // Parent: CDOTA_Buff
             // Field count: 0
             pub mod CDOTA_Modifier_DarkCarnival_SvenAutomaton_SelfStun {
@@ -67302,6 +68587,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Recipe_DC_Ofrenda {
+            }
+            // Parent: CDOTA_Buff_Souvenir
+            // Field count: 0
+            pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_PulsarExplosion {
             }
             // Parent: CDOTA_Buff
             // Field count: 6
@@ -67370,7 +68659,7 @@ pub mod dota2_dumper {
                 pub const m_unPeriodicResourceID: usize = 0x10; // PeriodicResourceID_t
             }
             // Parent: NextBotCombatCharacter
-            // Field count: 277
+            // Field count: 278
             pub mod CDOTA_BaseNPC {
                 pub const m_bPledgedOfrenda: usize = 0xA58; // bool
                 pub const m_iUnitType: usize = 0xA5C; // uint32
@@ -67612,8 +68901,9 @@ pub mod dota2_dumper {
                 pub const m_bShouldDrawPath: usize = 0x17D0; // bool
                 pub const m_nScepterUpgradeID: usize = 0x17D4; // uint32
                 pub const m_nShardUpgradeID: usize = 0x17D8; // uint32
-                pub const m_bHasConsideredNPCController: usize = 0x17DC; // bool
-                pub const m_bDeleteNPCControllerAfterUpdate: usize = 0x17DD; // bool
+                pub const m_bIsCurrentlyThinking: usize = 0x17DC; // bool
+                pub const m_bForceKillWhenThinkEnds: usize = 0x17DD; // bool
+                pub const m_bHasConsideredNPCController: usize = 0x17DE; // bool
                 pub const m_strLastKillerAbility: usize = 0x17E8; // CUtlString
                 pub const m_anglediff: usize = 0x17F0; // int32
                 pub const m_NetworkActivity: usize = 0x17F4; // int32
@@ -67808,9 +69098,11 @@ pub mod dota2_dumper {
                 pub const m_flCurTime: usize = 0x1B28; // float32
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 1
+            // Field count: 3
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle {
                 pub const solar_bind_duration: usize = 0x1B20; // float32
+                pub const move_speed_duration: usize = 0x1B24; // float32
+                pub const m_hTrackedProjectile: usize = 0x1B28; // int32
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
@@ -68020,6 +69312,17 @@ pub mod dota2_dumper {
                 pub const gale_interval: usize = 0x1B18; // float32
                 pub const acquisition_range: usize = 0x1B1C; // float32
             }
+            // Parent: CDOTABaseAbility
+            // Field count: 0
+            pub mod CDOTA_Ability_Sandstinger_TailSlam {
+            }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub mod CDOTA_Modifier_DarkCarnival_Elite_Frenzy_Aura {
+                pub const attack_speed: usize = 0x1B18; // float32
+                pub const move_speed_pct: usize = 0x1B1C; // float32
+                pub const lifesteal_pct: usize = 0x1B20; // float32
+            }
             // Parent: CDOTA_Buff
             // Field count: 14
             pub mod CDOTA_Modifier_Item_DC_Explosive_Spring_Hop {
@@ -68043,8 +69346,9 @@ pub mod dota2_dumper {
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_SawedOffBarrel {
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 0
+            // Field count: 1
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_Colosseum {
+                pub const bonus_duration: usize = 0x1B20; // float32
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 0
@@ -68348,9 +69652,11 @@ pub mod dota2_dumper {
                 pub const dispel_count: usize = 0x1B24; // int32
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 1
+            // Field count: 3
             pub mod CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge {
                 pub const wingman_count: usize = 0x1B20; // int32
+                pub const max_spawned_wingmen: usize = 0x1B24; // int32
+                pub const max_rocket_fx_per_tick: usize = 0x1B28; // int32
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -68583,6 +69889,20 @@ pub mod dota2_dumper {
                 pub const attack_range_bonus: usize = 0x1B20; // int32
             }
             // Parent: CDOTA_Buff
+            // Field count: 10
+            pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessDebuff {
+                pub const force_attack_buffer: usize = 0x1B18; // int32
+                pub const attack_speed: usize = 0x1B1C; // int32
+                pub const attack_damage_pct: usize = 0x1B20; // int32
+                pub const attack_range_bonus: usize = 0x1B24; // int32
+                pub const attack_range_min: usize = 0x1B28; // int32
+                pub const movement_speed_pct: usize = 0x1B2C; // int32
+                pub const attack_projectile_speed: usize = 0x1B30; // int32
+                pub const tick_interval: usize = 0x1B34; // float32
+                pub const pierces_debuff_immunity: usize = 0x1B38; // bool
+                pub const fake_self_attack_lifetime: usize = 0x1B3C; // float32
+            }
+            // Parent: CDOTA_Buff
             // Field count: 13
             pub mod CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_HomingMissile {
                 pub const model_scale: usize = 0x1B18; // float32
@@ -68614,10 +69934,18 @@ pub mod dota2_dumper {
             // Field count: 0
             pub mod CDOTA_Item_DarkCarnival_Relic_SpareCoil {
             }
+            // Parent: CDOTA_Item
+            // Field count: 0
+            pub mod CDOTA_Item_DarkCarnival_Relic_CurseWhistle {
+            }
             // Parent: CDOTA_Buff
-            // Field count: 1
+            // Field count: 5
             pub mod CDOTA_Modifier_DarkCarnival_PlayerBattle_DamageTally {
                 pub const m_hArena: usize = 0x1B18; // CHandle<CDOTA_DarkCarnival_FunhouseEvent_PlayerBattleArena>
+                pub const m_flDamageDealt: usize = 0x1B1C; // float32
+                pub const m_nGoldEarned: usize = 0x1B20; // int32
+                pub const m_nPreDamageRecord: usize = 0x1B24; // AttackRecord_t
+                pub const m_flPreDamageManaAndBarrier: usize = 0x1B28; // float32
             }
             // Parent: CMarkupVolume
             // Field count: 7
@@ -68767,6 +70095,10 @@ pub mod dota2_dumper {
             // Parent: CDOTA_Item
             // Field count: 0
             pub mod CDOTA_Item_Recipe_OrchidMalevolence {
+            }
+            // Parent: CDOTA_Modifier_Knockback
+            // Field count: 0
+            pub mod CDOTA_Modifier_Bex_HowlingMass_Ejection_Knockback {
             }
             // Parent: CDOTABaseAbility
             // Field count: 0
@@ -69353,7 +70685,7 @@ pub mod dota2_dumper {
             pub mod EventStartTimestamp_t {
             }
             // Parent: None
-            // Field count: 8
+            // Field count: 9
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -69366,6 +70698,7 @@ pub mod dota2_dumper {
                 pub const m_nReturnVisitRoundDelay: usize = 0x34; // int32
                 pub const m_vecSecondReturnVisitRounds: usize = 0x38; // CUtlVector<int32>
                 pub const m_nMinAscensionLevel: usize = 0x50; // int32
+                pub const m_bRequiresHiddenRound: usize = 0x54; // bool
             }
             // Parent: None
             // Field count: 3
@@ -70387,6 +71720,14 @@ pub mod dota2_dumper {
                 pub const m_unParamInt2: usize = 0x1C; // uint32
                 pub const m_unParamInt3: usize = 0x20; // uint32
                 pub const m_strParamString: usize = 0x28; // CUtlString
+            }
+            // Parent: None
+            // Field count: 1
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod DarkCarnivalBossEliteTypes_t {
+                pub const m_vecEliteTypes: usize = 0x0; // CUtlVector<EEnemyEliteType>
             }
             // Parent: None
             // Field count: 4
@@ -71886,7 +73227,7 @@ pub mod dota2_dumper {
                 pub const m_list: usize = 0x60; // CUtlVector<globalentity_t>
             }
             // Parent: None
-            // Field count: 164
+            // Field count: 183
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -71960,102 +73301,121 @@ pub mod dota2_dumper {
                 pub const m_vecDefaultAffixGoldCosts: usize = 0x170; // CUtlVector<int32>
                 pub const m_nNumLimitedTimeOffers: usize = 0x188; // int32
                 pub const m_LimitedTimeOfferItems: usize = 0x190; // DarkCarnivalItemPool_t
-                pub const m_LimitedTimeOfferAugmentTools: usize = 0x1A8; // DarkCarnivalItemPool_t
-                pub const m_mapLimitedTimeSlotTypeToWeight: usize = 0x1C0; // CUtlOrderedMap<EDarkCarnivalLimitedTimeSlotType,float32>
-                pub const m_flLimitedTimeOfferPriceDiscount: usize = 0x1E8; // float32
-                pub const m_flLimitedTimeOfferSouvenirChance: usize = 0x1EC; // float32
-                pub const m_flLimitedTimeOfferShardChance: usize = 0x1F0; // float32
-                pub const m_flLimitedTimeOfferMaxCostPercentOfGold: usize = 0x1F4; // float32
-                pub const m_nLimitedTimeOfferLateRoundStart: usize = 0x1F8; // int32
-                pub const m_nLimitedTimeOfferLateRoundMinItemCost: usize = 0x1FC; // int32
-                pub const m_nAirlockTimeLimit: usize = 0x200; // int32
-                pub const m_vecRoundNameLocTokens: usize = 0x208; // CUtlVector<CUtlString>
-                pub const m_flPreviousAirlockZapGracePeriod: usize = 0x220; // float32
-                pub const m_flPreviousAirlockZapInterval: usize = 0x224; // float32
-                pub const m_flPreviousAirlockZapMaxHealthPct: usize = 0x228; // float32
-                pub const m_vecAirlockButtonTimerDurations: usize = 0x230; // CUtlVector<float32>
-                pub const m_nAirlockButtonTimerWarningSeconds: usize = 0x248; // int32
-                pub const m_nMaxEnemiesAlive: usize = 0x24C; // int32
-                pub const m_nHoldoutTrashAliveTarget: usize = 0x250; // int32
-                pub const m_flHoldoutPredictedTrashPerSecond: usize = 0x254; // float32
-                pub const m_vecHoldoutHeavySpawnTimes: usize = 0x258; // CUtlVector<float32>
-                pub const m_nHoldoutTrashWaveGroupSplit: usize = 0x270; // int32
-                pub const m_nHoldoutAirlockFloodTrash: usize = 0x274; // int32
-                pub const m_nHoldoutAirlockFloodGroups: usize = 0x278; // int32
-                pub const m_nHoldoutAirlockFloodCaptainsPerGroup: usize = 0x27C; // int32
-                pub const m_flAscensionBonusDamagePerLevel: usize = 0x280; // float32
-                pub const m_flAscensionBonusHealthPerLevel: usize = 0x284; // float32
-                pub const m_nAscensionReducedScalingStartLevel: usize = 0x288; // int32
-                pub const m_flAscensionReducedScalingFactor: usize = 0x28C; // float32
-                pub const m_nAscensionAffixGoldCostIncreaseMinLevel: usize = 0x290; // int32
-                pub const m_nAscensionAffixGoldCostIncrease: usize = 0x294; // int32
-                pub const m_nSouvenirEldritchStartingAscension: usize = 0x298; // int32
-                pub const m_nAugmentEldritchStartingAscension: usize = 0x29C; // int32
-                pub const m_flEliteBonusHealth: usize = 0x2A0; // float32
-                pub const m_flEliteBonusHealthPerRound: usize = 0x2A4; // float32
-                pub const m_flEliteBonusModelScalePct: usize = 0x2A8; // float32
-                pub const m_ElitesPerAct: usize = 0x2B0; // DarkCarnivalElitesPerAct_t
-                pub const m_ElitesPerActPerAscensionLevel: usize = 0x2C8; // DarkCarnivalElitesPerAct_t
-                pub const m_vecEliteNameLocTokens: usize = 0x2E0; // CUtlVector<CUtlString>
-                pub const m_vecEliteSurnameLocTokens: usize = 0x2F8; // CUtlVector<CUtlString>
-                pub const m_nEliteBonusCreatureLevels: usize = 0x310; // int32
-                pub const m_nEliteBonusCreatureLevelsPerAscensionLevel: usize = 0x314; // int32
-                pub const m_nEliteTrashBonusCreatureLevels: usize = 0x318; // int32
-                pub const m_flRoshanMoveSpeedGrowthPerSecond: usize = 0x31C; // float32
-                pub const m_flRoshanLateMoveSpeedGrowthDelay: usize = 0x320; // float32
-                pub const m_flRoshanLateMoveSpeedGrowthMultiplier: usize = 0x324; // float32
-                pub const m_flRoshanFinalMoveSpeedGrowthDelay: usize = 0x328; // float32
-                pub const m_flRoshanFinalMoveSpeedGrowthMultiplier: usize = 0x32C; // float32
-                pub const m_flRoshanFlyingMoveSpeedGrowthDelay: usize = 0x330; // float32
-                pub const m_flRoshanFlyingMoveSpeedGrowthMultiplier: usize = 0x334; // float32
-                pub const m_nEliteRewardWeightMultiplier: usize = 0x338; // int32
-                pub const m_nEliteAffixDropCount: usize = 0x33C; // int32
-                pub const m_mapEliteChestRewardWeights: usize = 0x340; // CUtlOrderedMap<EDarkCarnivalEliteChestReward,float32>
-                pub const m_flEliteChestTeleportDelay: usize = 0x368; // float32
-                pub const m_nEliteChestAffixesPerPlayer: usize = 0x36C; // int32
-                pub const m_nEliteChestLives: usize = 0x370; // int32
-                pub const m_nEliteChestGold: usize = 0x374; // int32
-                pub const m_nEliteChestVariantGold: usize = 0x378; // int32
-                pub const m_nEliteChestGoldPerRound: usize = 0x37C; // int32
-                pub const m_nEliteChestTomePrimaryStat: usize = 0x380; // int32
-                pub const m_nEliteChestTomeUniversalStat: usize = 0x384; // int32
-                pub const m_nBossRewardThresholdCount: usize = 0x388; // int32
-                pub const m_nBossEliteHealthPct: usize = 0x38C; // int32
-                pub const m_flIncreasedWeightForAbilityAffixPerAffix: usize = 0x390; // float32
-                pub const m_flIncreasedWeightForShardScepterAffixes: usize = 0x394; // float32
-                pub const m_flAffixAbilityRollWeight: usize = 0x398; // float32
-                pub const m_flAffixShardScepterAbilityRollWeight: usize = 0x39C; // float32
-                pub const m_flAffixInnateRollWeight: usize = 0x3A0; // float32
-                pub const m_flAffixSouvenirRollWeight: usize = 0x3A4; // float32
-                pub const m_vecMaxIncreasedWeightForAffix: usize = 0x3A8; // CUtlVector<float32>
-                pub const m_flNonAbilityAffixChanceForComponents: usize = 0x3C0; // float32
-                pub const m_vecComponentItemAffixWeights: usize = 0x3C8; // CUtlVector<DarkCarnivalComponentItemAffixWeight_t>
-                pub const m_flItemAffixChanceInAugmentSlot: usize = 0x3E0; // float32
-                pub const m_vecPlaytestHeroes: usize = 0x3E8; // CUtlVector<CUtlString>
-                pub const m_nEventNPCGoldRewardBase: usize = 0x400; // int32
-                pub const m_nEventNPCGoldRewardIncrement: usize = 0x404; // int32
-                pub const m_vecOptionalObjectiveVIPs: usize = 0x408; // CUtlVector<DarkCarnivalOptionalObjectiveVIP_t>
-                pub const m_vecOptionalObjectiveRoundGroups: usize = 0x420; // CUtlVector<DarkCarnivalOptionalObjectiveRoundGroup_t>
-                pub const m_vecOptionalObjectives: usize = 0x438; // CUtlVector<DarkCarnivalOptionalObjective_t>
-                pub const m_flOptionalObjectiveSpawnDelay: usize = 0x450; // float32
-                pub const m_vecScheduledAirlockEventNPCs: usize = 0x458; // CUtlVector<DarkCarnivalScheduledAirlockEventNPC_t>
-                pub const m_vecScheduledAirlockEventNPCGroups: usize = 0x470; // CUtlVector<DarkCarnivalScheduledAirlockEventNPCGroup_t>
-                pub const m_nTomeStartingCost: usize = 0x488; // int32
-                pub const m_nTomeEscalatingCost: usize = 0x48C; // int32
-                pub const m_nLifePrice: usize = 0x490; // int32
-                pub const m_nLifeEscalatingPrice: usize = 0x494; // int32
-                pub const m_nLifePriceIncreasePerAscension: usize = 0x498; // int32
-                pub const m_nLifeMaxPrice: usize = 0x49C; // int32
-                pub const m_nInnateMeleeDamageBlockPct: usize = 0x4A0; // int32
-                pub const m_nInnateMeleeDamageBlockAmount: usize = 0x4A4; // int32
-                pub const m_nInnateMeleeDamageBlockPerLevel: usize = 0x4A8; // int32
-                pub const m_nInnateMeleeDamageBlockPerLevelPerAscension: usize = 0x4AC; // int32
-                pub const m_nRerollStartingCost: usize = 0x4B0; // int32
-                pub const m_nRerollEscalatingCost: usize = 0x4B4; // int32
-                pub const m_nRerollQuadraticCost: usize = 0x4B8; // int32
-                pub const m_nShardPrice: usize = 0x4BC; // int32
-                pub const m_nScepterPrice: usize = 0x4C0; // int32
-                pub const m_vecRounds: usize = 0x4C8; // CUtlVector<CDOTADarkCarnivalRoundDefinition>
+                pub const m_LimitedTimeOfferAugmentUpgraders: usize = 0x1A8; // DarkCarnivalItemPool_t
+                pub const m_LimitedTimeOfferAugmentCleansers: usize = 0x1C0; // DarkCarnivalItemPool_t
+                pub const m_mapLimitedTimeOfferUpgrades: usize = 0x1D8; // CUtlOrderedMap<CUtlString,DarkCarnivalLimitedTimeOfferUpgrades_t>
+                pub const m_mapLimitedTimeSlotTypeToWeight: usize = 0x200; // CUtlOrderedMap<EDarkCarnivalLimitedTimeSlotType,float32>
+                pub const m_flLimitedTimeOfferPriceDiscount: usize = 0x228; // float32
+                pub const m_flLimitedTimeOfferSouvenirChance: usize = 0x22C; // float32
+                pub const m_flLimitedTimeOfferShardChance: usize = 0x230; // float32
+                pub const m_flLimitedTimeOfferMaxCostPercentOfGold: usize = 0x234; // float32
+                pub const m_nLimitedTimeOfferLateRoundStart: usize = 0x238; // int32
+                pub const m_nLimitedTimeOfferLateRoundMinItemCost: usize = 0x23C; // int32
+                pub const m_nAirlockTimeLimit: usize = 0x240; // int32
+                pub const m_mapEventNPCPointerIcons: usize = 0x248; // CUtlOrderedMap<CUtlString,CPanoramaImageName>
+                pub const m_EventNPCPointerParticle: usize = 0x270; // CResourceNameTyped<CWeakHandle<InfoForResourceTypeIParticleSystemDefinition>>
+                pub const m_EventNPCPointerObjectiveRewardParticle: usize = 0x350; // CResourceNameTyped<CWeakHandle<InfoForResourceTypeIParticleSystemDefinition>>
+                pub const m_vecRoundNameLocTokens: usize = 0x430; // CUtlVector<CUtlString>
+                pub const m_flPreviousAirlockZapGracePeriod: usize = 0x448; // float32
+                pub const m_flPreviousAirlockZapInterval: usize = 0x44C; // float32
+                pub const m_flPreviousAirlockZapMaxHealthPct: usize = 0x450; // float32
+                pub const m_vecAirlockButtonTimerDurations: usize = 0x458; // CUtlVector<float32>
+                pub const m_nAirlockButtonTimerWarningSeconds: usize = 0x470; // int32
+                pub const m_nAirlockFloodBonusLevels: usize = 0x474; // int32
+                pub const m_flAirlockFloodSpawnInterval: usize = 0x478; // float32
+                pub const m_flAscensionZeroRoshanBaseMoveSpeed: usize = 0x47C; // float32
+                pub const m_nAscensionZeroNoAirlockFloodLevelUpEncounters: usize = 0x480; // int32
+                pub const m_flAscensionZeroAirlockFloodBonusSpawnInterval: usize = 0x484; // float32
+                pub const m_nAscensionZeroReducedEnemyCombatRounds: usize = 0x488; // int32
+                pub const m_flAscensionZeroEnemyCountPct: usize = 0x48C; // float32
+                pub const m_flEventRoundSetupTimeout: usize = 0x490; // float32
+                pub const m_flEventRoundCompleteTimeout: usize = 0x494; // float32
+                pub const m_flEventRoundCompleteForceTeleportDelay: usize = 0x498; // float32
+                pub const m_flAirlockLeapMinSpeed: usize = 0x49C; // float32
+                pub const m_flAirlockLeapMaxDuration: usize = 0x4A0; // float32
+                pub const m_flAirlockLeapAcceleration: usize = 0x4A4; // float32
+                pub const m_flBossStartTimeout: usize = 0x4A8; // float32
+                pub const m_nMaxEnemiesAlive: usize = 0x4AC; // int32
+                pub const m_nHoldoutTrashAliveTarget: usize = 0x4B0; // int32
+                pub const m_flHoldoutPredictedTrashPerSecond: usize = 0x4B4; // float32
+                pub const m_vecHoldoutHeavySpawnTimes: usize = 0x4B8; // CUtlVector<float32>
+                pub const m_nHoldoutTrashWaveGroupSplit: usize = 0x4D0; // int32
+                pub const m_nHoldoutAirlockFloodTrash: usize = 0x4D4; // int32
+                pub const m_nHoldoutAirlockFloodGroups: usize = 0x4D8; // int32
+                pub const m_nHoldoutAirlockFloodCaptainsPerGroup: usize = 0x4DC; // int32
+                pub const m_flAscensionBonusDamagePerLevel: usize = 0x4E0; // float32
+                pub const m_flAscensionBonusHealthPerLevel: usize = 0x4E4; // float32
+                pub const m_nAscensionReducedScalingStartLevel: usize = 0x4E8; // int32
+                pub const m_flAscensionReducedScalingFactor: usize = 0x4EC; // float32
+                pub const m_nAscensionAffixGoldCostIncreaseMinLevel: usize = 0x4F0; // int32
+                pub const m_nAscensionAffixGoldCostIncrease: usize = 0x4F4; // int32
+                pub const m_nSouvenirEldritchStartingAscension: usize = 0x4F8; // int32
+                pub const m_nAugmentEldritchStartingAscension: usize = 0x4FC; // int32
+                pub const m_flEliteBonusHealth: usize = 0x500; // float32
+                pub const m_flEliteBonusHealthPerRound: usize = 0x504; // float32
+                pub const m_flEliteBonusModelScalePct: usize = 0x508; // float32
+                pub const m_ElitesPerAct: usize = 0x510; // DarkCarnivalElitesPerAct_t
+                pub const m_ElitesPerActPerAscensionLevel: usize = 0x528; // DarkCarnivalElitesPerAct_t
+                pub const m_vecEliteNameLocTokens: usize = 0x540; // CUtlVector<CUtlString>
+                pub const m_vecEliteSurnameLocTokens: usize = 0x558; // CUtlVector<CUtlString>
+                pub const m_nEliteBonusCreatureLevels: usize = 0x570; // int32
+                pub const m_nEliteBonusCreatureLevelsPerAscensionLevel: usize = 0x574; // int32
+                pub const m_nEliteTrashBonusCreatureLevels: usize = 0x578; // int32
+                pub const m_flRoshanMoveSpeedGrowthPerSecond: usize = 0x57C; // float32
+                pub const m_flRoshanLateMoveSpeedGrowthDelay: usize = 0x580; // float32
+                pub const m_flRoshanLateMoveSpeedGrowthMultiplier: usize = 0x584; // float32
+                pub const m_flRoshanFinalMoveSpeedGrowthDelay: usize = 0x588; // float32
+                pub const m_flRoshanFinalMoveSpeedGrowthMultiplier: usize = 0x58C; // float32
+                pub const m_flRoshanFlyingMoveSpeedGrowthDelay: usize = 0x590; // float32
+                pub const m_flRoshanFlyingMoveSpeedGrowthMultiplier: usize = 0x594; // float32
+                pub const m_nEliteRewardWeightMultiplier: usize = 0x598; // int32
+                pub const m_nEliteAffixDropCount: usize = 0x59C; // int32
+                pub const m_mapEliteChestRewardWeights: usize = 0x5A0; // CUtlOrderedMap<EDarkCarnivalEliteChestReward,float32>
+                pub const m_flEliteChestTeleportDelay: usize = 0x5C8; // float32
+                pub const m_nEliteChestAffixesPerPlayer: usize = 0x5CC; // int32
+                pub const m_nEliteChestLives: usize = 0x5D0; // int32
+                pub const m_nEliteChestGold: usize = 0x5D4; // int32
+                pub const m_nEliteChestVariantGold: usize = 0x5D8; // int32
+                pub const m_nEliteChestGoldPerRound: usize = 0x5DC; // int32
+                pub const m_nEliteChestTomePrimaryStat: usize = 0x5E0; // int32
+                pub const m_nEliteChestTomeUniversalStat: usize = 0x5E4; // int32
+                pub const m_nBossRewardThresholdCount: usize = 0x5E8; // int32
+                pub const m_nBossEliteHealthPct: usize = 0x5EC; // int32
+                pub const m_mapBossEliteTypes: usize = 0x5F0; // CUtlOrderedMap<CUtlString,DarkCarnivalBossEliteTypes_t>
+                pub const m_flIncreasedWeightForAbilityAffixPerAffix: usize = 0x618; // float32
+                pub const m_flIncreasedWeightForShardScepterAffixes: usize = 0x61C; // float32
+                pub const m_flAffixAbilityRollWeight: usize = 0x620; // float32
+                pub const m_flAffixShardScepterAbilityRollWeight: usize = 0x624; // float32
+                pub const m_flAffixInnateRollWeight: usize = 0x628; // float32
+                pub const m_flAffixSouvenirRollWeight: usize = 0x62C; // float32
+                pub const m_vecMaxIncreasedWeightForAffix: usize = 0x630; // CUtlVector<float32>
+                pub const m_flNonAbilityAffixChanceForComponents: usize = 0x648; // float32
+                pub const m_vecComponentItemAffixWeights: usize = 0x650; // CUtlVector<DarkCarnivalComponentItemAffixWeight_t>
+                pub const m_flItemAffixChanceInAugmentSlot: usize = 0x668; // float32
+                pub const m_vecPlaytestHeroes: usize = 0x670; // CUtlVector<CUtlString>
+                pub const m_nEventNPCGoldRewardBase: usize = 0x688; // int32
+                pub const m_nEventNPCGoldRewardIncrement: usize = 0x68C; // int32
+                pub const m_vecOptionalObjectiveVIPs: usize = 0x690; // CUtlVector<DarkCarnivalOptionalObjectiveVIP_t>
+                pub const m_vecOptionalObjectiveRoundGroups: usize = 0x6A8; // CUtlVector<DarkCarnivalOptionalObjectiveRoundGroup_t>
+                pub const m_vecOptionalObjectives: usize = 0x6C0; // CUtlVector<DarkCarnivalOptionalObjective_t>
+                pub const m_flOptionalObjectiveSpawnDelay: usize = 0x6D8; // float32
+                pub const m_vecScheduledAirlockEventNPCs: usize = 0x6E0; // CUtlVector<DarkCarnivalScheduledAirlockEventNPC_t>
+                pub const m_vecScheduledAirlockEventNPCGroups: usize = 0x6F8; // CUtlVector<DarkCarnivalScheduledAirlockEventNPCGroup_t>
+                pub const m_nTomeStartingCost: usize = 0x710; // int32
+                pub const m_nTomeEscalatingCost: usize = 0x714; // int32
+                pub const m_nLifePrice: usize = 0x718; // int32
+                pub const m_nLifeEscalatingPrice: usize = 0x71C; // int32
+                pub const m_nLifePriceIncreasePerAscension: usize = 0x720; // int32
+                pub const m_nLifeMaxPrice: usize = 0x724; // int32
+                pub const m_nInnateMeleeDamageBlockPct: usize = 0x728; // int32
+                pub const m_nInnateMeleeDamageBlockAmount: usize = 0x72C; // int32
+                pub const m_nInnateMeleeDamageBlockPerLevel: usize = 0x730; // int32
+                pub const m_nInnateMeleeDamageBlockPerLevelPerAscension: usize = 0x734; // int32
+                pub const m_nRerollEscalatingCost: usize = 0x738; // int32
+                pub const m_nRerollQuadraticCost: usize = 0x73C; // int32
+                pub const m_nShardPrice: usize = 0x740; // int32
+                pub const m_nScepterPrice: usize = 0x744; // int32
+                pub const m_vecRounds: usize = 0x748; // CUtlVector<CDOTADarkCarnivalRoundDefinition>
             }
             // Parent: None
             // Field count: 1
@@ -72871,7 +74231,7 @@ pub mod dota2_dumper {
                 pub const m_bEnableChargeDisplayOverride: usize = 0x0; // bitfield:1
             }
             // Parent: None
-            // Field count: 8
+            // Field count: 10
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -72879,12 +74239,14 @@ pub mod dota2_dumper {
             pub mod CDOTADarkCarnivalAchievementDefinition {
                 pub const m_unAchievementID: usize = 0x0; // DarkCarnivalAchievementID_t
                 pub const m_sLocDescription: usize = 0x10; // CUtlString
-                pub const m_sUnlockEventAction: usize = 0x18; // CUtlString
-                pub const m_sRewardEventAction: usize = 0x20; // CUtlString
-                pub const m_vecRequirements: usize = 0x28; // CUtlVector<DarkCarnivalAchievementRequirement_t>
-                pub const m_bHideProgress: usize = 0x40; // bool
-                pub const m_bRequiresAct2Chapter2: usize = 0x41; // bool
-                pub const m_bHideRewardUntilAct2Chapter2: usize = 0x42; // bool
+                pub const m_sLocSecretDescription: usize = 0x18; // CUtlString
+                pub const m_sUnlockEventAction: usize = 0x20; // CUtlString
+                pub const m_sRewardEventAction: usize = 0x28; // CUtlString
+                pub const m_vecRequirements: usize = 0x30; // CUtlVector<DarkCarnivalAchievementRequirement_t>
+                pub const m_bHideProgress: usize = 0x48; // bool
+                pub const m_bRequiresAct2Chapter2: usize = 0x49; // bool
+                pub const m_bHideRewardUntilAct2Chapter2: usize = 0x4A; // bool
+                pub const m_bSecretReward: usize = 0x4B; // bool
             }
             // Parent: None
             // Field count: 2
@@ -73217,7 +74579,7 @@ pub mod dota2_dumper {
                 pub const m_vecZ: usize = 0x20; // CNetworkedQuantizedFloat
             }
             // Parent: None
-            // Field count: 17
+            // Field count: 18
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -73240,6 +74602,7 @@ pub mod dota2_dumper {
                 pub const m_nShopMaxItemCost: usize = 0x70; // int32
                 pub const m_flAffixRollsFactor: usize = 0x74; // float32
                 pub const m_nMaxAffixLevelRoll: usize = 0x78; // int32
+                pub const m_nRerollBaseCost: usize = 0x7C; // int32
             }
             // Parent: None
             // Field count: 1
@@ -73363,6 +74726,14 @@ pub mod dota2_dumper {
                 pub const m_strScene: usize = 0x18; // CUtlString
                 pub const m_strVideo: usize = 0x20; // CUtlString
                 pub const m_unEffectIndex: usize = 0x28; // uint32
+            }
+            // Parent: None
+            // Field count: 1
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod DarkCarnivalLimitedTimeOfferUpgrades_t {
+                pub const m_mapHeroToUpgrade: usize = 0x0; // CUtlOrderedMap<CUtlString,CUtlString>
             }
             // Parent: None
             // Field count: 12
@@ -73583,10 +74954,10 @@ pub mod dota2_dumper {
                 pub const m_sTitleLocToken: usize = 0xC0; // CUtlString
                 pub const m_sExtraModifierName: usize = 0xC8; // CUtlString
                 pub const m_ExtraModifierParams: usize = 0xD0; // DarkCarnivalExtraModifierParams_t
-                pub const m_bAllowedOnBosses: usize = 0xE8; // bool
-                pub const m_bAllowedOnTrash: usize = 0xE9; // bool
-                pub const m_eEldritchSource: usize = 0xEC; // EDarkCarnivalEldritchSource
-                pub const m_nRequiredAscension: usize = 0xF0; // int32
+                pub const m_bAllowedOnTrash: usize = 0xE8; // bool
+                pub const m_nEliteRequiredAscension: usize = 0xEC; // int32
+                pub const m_eEldritchSource: usize = 0xF0; // EDarkCarnivalEldritchSource
+                pub const m_nRequiredAscension: usize = 0xF4; // int32
                 pub const m_mapModifierFunctionsPerAscension: usize = 0xF8; // CUtlOrderedMap<modifierfunction,float32>
                 pub const m_mapGameModeAttributesPerAscension: usize = 0x120; // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
                 pub const m_mapModifierFunctionsPerRarity: usize = 0x148; // CUtlOrderedMap<modifierfunction,float32>
