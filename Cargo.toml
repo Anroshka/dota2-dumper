@@ -1,6 +1,6 @@
 [package]
 name = "dota2-dumper"
-version = "0.2.1"
+version = "0.2.2"
 authors = ["Anroshka", "a2x"]
 edition = "2024"
 readme = "README.md"

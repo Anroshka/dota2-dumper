@@ -3,9 +3,12 @@
 Dump Dota 2 offsets, interfaces, registered buttons, and Source 2 schemas on
 Windows x64. Export to JSON, Rust, C++, C#, and Zig.
 
-The pre-generated snapshot covers **Dota 2 patch 7.42, client 6985** with Vulkan.
+The latest release includes a Vulkan snapshot for **Dota 2 patch 7.42a, client 7023**.
 
-[Download for Windows](https://github.com/Anroshka/dota2-dumper/releases/latest/download/dota2-dumper.exe) · [Download the 6985 snapshot](https://github.com/Anroshka/dota2-dumper/releases/download/v0.2.1/dota2-dumper-output-6985.zip) · [Browse the JSON offsets](output/offsets.json)
+[Download for Windows](https://github.com/Anroshka/dota2-dumper/releases/latest/download/dota2-dumper.exe) · [Download the 7023 snapshot](https://github.com/Anroshka/dota2-dumper/releases/download/v0.2.2/dota2-dumper-output-7023.zip) · [Browse the JSON offsets on main](output/offsets.json)
+
+The files in [`output/`](output/) can be newer than the release archive.
+Check [`output/info.json`](output/info.json) for the client build on `main`.
 
 ## Quick start
 
@@ -47,10 +50,11 @@ Linux or as an administrator on Windows.
 
 ## Snapshot notes
 
-The 6985 snapshot was captured from SourceRevision 11258601 on Windows x64 with Vulkan.
+The 7023 snapshot was captured from SourceRevision 11328685 on Windows x64 with Vulkan.
+It includes schemas for Bex & Bogg and the December Midway of Madness update.
 The 7.42 world-to-screen path reads the projection matrix from a view object.
 The old static `dwViewMatrix` signature does not match this build, so the
-6985 snapshot omits that offset. Older clients with a unique match still emit it.
+7023 snapshot omits that offset. Older clients with a unique match still emit it.
 
 Interface output contains module-relative addresses for factories that return a
 static object directly. The previous `VMixEditTool001` entry was outside
