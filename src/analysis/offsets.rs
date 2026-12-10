@@ -79,8 +79,6 @@ pattern_map! {
     client => {
         "dwEntityList" => pattern!("48890d${'} e9${} cc") => None,
         "dwGameEntitySystem" => pattern!("488b1d${'} 48891d[4] 4c63b3") => None,
-        // Incremented on entity creation; this is a count, not the highest handle index.
-        "dwGameEntitySystem_entityCount" => pattern!("ff81u4 4885d2") => None,
         "dwGameRules" => pattern!("f6c1010f85${} 4c8b05${'} 4d85") => None,
         "dwGlobalVars" => pattern!("488915${'} 488942") => None,
         "dwViewRender" => pattern!("488905${'} 488bc8 4885c0") => None,
@@ -125,8 +123,23 @@ pub fn offsets<P: Process + MemoryView>(
 
         let mut module_offsets = offsets(view)?;
         if *module_name == "client.dll" {
-            // Older clients exposed a static matrix array. Dota 7.42 projects from per-view data.
+            let scanner = view.scanner();
             let mut save = [0; 2];
+            // The creation path increments this count when the entity index is below 0x4000.
+            // Include the index check to distinguish it from unrelated bytes in newer clients.
+            let count_patterns = [
+                &pattern!("4181f900400000 73? ff81u4 4885d2")[..],
+                &pattern!("ff81u4 4885d2")[..],
+            ];
+            if !count_patterns
+                .iter()
+                .any(|pattern| scanner.finds_code(pattern, &mut save))
+            {
+                bail!("missing or ambiguous pattern: client.dll::dwGameEntitySystem_entityCount");
+            }
+            module_offsets.insert("dwGameEntitySystem_entityCount".to_string(), save[1]);
+
+            // Older clients exposed a static matrix array. Dota 7.42 projects from per-view data.
             if view
                 .scanner()
                 .finds_code(pattern!("488d0d${'} 48c1e006"), &mut save)
