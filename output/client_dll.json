@@ -16019,7 +16019,6 @@
           "display_overhead_numbers": 6936,
           "madness_recovery_delay": 6948,
           "madness_recovery_rate": 6952,
-          "madness_warning_threshold": 6956,
           "max_madness": 6944
         },
         "metadata": [],
@@ -17874,6 +17873,11 @@
         "metadata": [],
         "parent": "CDOTA_Buff"
       },
+      "CDOTA_Modifier_Dawnbreaker_FireWreath_IgnoreCelestialHammer": {
+        "fields": {},
+        "metadata": [],
+        "parent": "CDOTA_Buff"
+      },
       "CDOTA_Modifier_Dawnbreaker_Fire_Wreath_Attack_Bonus": {
         "fields": {
           "attack_damage": 6936,
@@ -17984,6 +17988,11 @@
           "movespeed_bonus_ally_max": 6940,
           "movespeed_bonus_self_max": 6936
         },
+        "metadata": [],
+        "parent": "CDOTA_Buff"
+      },
+      "CDOTA_Modifier_Dawnbreaker_SolarGuardian_DebuffImmune_DC": {
+        "fields": {},
         "metadata": [],
         "parent": "CDOTA_Buff"
       },
@@ -23697,8 +23706,9 @@
           "burn_duration": 6964,
           "cc_immune_damage": 6960,
           "hex_duration": 6956,
-          "m_ProcAttackRecords": 6968,
-          "m_nProcTick": 6992
+          "m_ProcAttackRecords": 6976,
+          "m_nProcTick": 7000,
+          "mage_slayer_duration": 6968
         },
         "metadata": [],
         "parent": "CDOTA_Buff_Item"
@@ -24803,6 +24813,7 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_DimensionalBlade_Buff": {
         "fields": {
+          "cleave_attacks": 6948,
           "cleave_distance": 6936,
           "cleave_ending_width": 6944,
           "cleave_starting_width": 6940
@@ -36855,12 +36866,12 @@
       },
       "CDOTA_Modifier_Oracle_DivinersDeck_Intrinsic_DC": {
         "fields": {
-          "cards_pulled": 6996,
-          "enabled": 6992,
-          "gold_bonus_pct": 7008,
-          "int_bonus_pct": 7012,
-          "scepter_bonus_cards": 7000,
-          "spell_amplification": 7004
+          "cards_pulled": 7020,
+          "enabled": 7016,
+          "gold_bonus_pct": 7032,
+          "int_bonus_pct": 7036,
+          "scepter_bonus_cards": 7024,
+          "spell_amplification": 7028
         },
         "metadata": [],
         "parent": "CDOTA_Buff"
@@ -66414,7 +66425,9 @@
         "parent": "C_DOTA_Item"
       },
       "C_DOTA_Item_Gungir": {
-        "fields": {},
+        "fields": {
+          "m_hTravelDamagedUnits": 1888
+        },
         "metadata": [],
         "parent": "C_DOTA_Item"
       },
@@ -67744,7 +67757,9 @@
         "parent": "C_DOTA_Item"
       },
       "C_DOTA_Item_RodOfAtos": {
-        "fields": {},
+        "fields": {
+          "m_hTravelDamagedUnits": 1888
+        },
         "metadata": [],
         "parent": "C_DOTA_Item"
       },
@@ -71694,55 +71709,56 @@
       },
       "DarkCarnivalPlayerData_t": {
         "fields": {
-          "m_bBlessingFreeRerollsGranted": 1000,
-          "m_bIsShopDirty": 1012,
-          "m_bLifePurchasedThisRound": 581,
-          "m_bReadyForStrategyTime": 621,
-          "m_bReadyToAdvance": 620,
-          "m_bScepterPurchased": 623,
-          "m_bShardPurchased": 622,
-          "m_bShopOpen": 632,
-          "m_bTomePurchasedThisRound": 580,
-          "m_flLegendaryAffixChance": 712,
-          "m_flLifeCostReductionPct": 608,
-          "m_flTomeChance": 992,
-          "m_hActiveEventNPC": 648,
-          "m_hAffixViewerItem": 652,
-          "m_mapRoundArcanaCards": 872,
-          "m_mapRoundDeaths": 952,
-          "m_mapRoundKills": 912,
-          "m_nAutoReviveGoldCharged": 584,
-          "m_nBlessingFreeRerollsRemaining": 996,
-          "m_nCarnivalTickets": 616,
-          "m_nCarnivalTicketsEarned": 1008,
-          "m_nFavorFreeRerollsGranted": 1004,
-          "m_nFreeRerollsRemaining": 576,
-          "m_nGoldDebt": 600,
-          "m_nLastLimitedTimeOfferItem": 840,
-          "m_nLivesPuchased": 592,
-          "m_nLockedShopItemMask": 624,
-          "m_nMaxRespawnsBonus": 604,
-          "m_nRerollCost": 572,
-          "m_nRerollsPurchased": 596,
+          "m_bBlessingFreeRerollsGranted": 1008,
+          "m_bIsShopDirty": 1020,
+          "m_bLifePurchasedThisRound": 585,
+          "m_bOwesLifeForRevive": 572,
+          "m_bReadyForStrategyTime": 625,
+          "m_bReadyToAdvance": 624,
+          "m_bScepterPurchased": 627,
+          "m_bShardPurchased": 626,
+          "m_bShopOpen": 636,
+          "m_bTomePurchasedThisRound": 584,
+          "m_flLegendaryAffixChance": 720,
+          "m_flLifeCostReductionPct": 612,
+          "m_flTomeChance": 1000,
+          "m_hActiveEventNPC": 652,
+          "m_hAffixViewerItem": 656,
+          "m_mapRoundArcanaCards": 880,
+          "m_mapRoundDeaths": 960,
+          "m_mapRoundKills": 920,
+          "m_nAutoReviveGoldCharged": 588,
+          "m_nBlessingFreeRerollsRemaining": 1004,
+          "m_nCarnivalTickets": 620,
+          "m_nCarnivalTicketsEarned": 1016,
+          "m_nFavorFreeRerollsGranted": 1012,
+          "m_nFreeRerollsRemaining": 580,
+          "m_nGoldDebt": 604,
+          "m_nLastLimitedTimeOfferItem": 848,
+          "m_nLivesPuchased": 596,
+          "m_nLockedShopItemMask": 628,
+          "m_nMaxRespawnsBonus": 608,
+          "m_nRerollCost": 576,
+          "m_nRerollsPurchased": 600,
           "m_nRespawnsLeft": 568,
-          "m_nSelectedSouvenir": 612,
-          "m_nShopRollCount": 628,
-          "m_nTomesPuchased": 588,
-          "m_sPlayerWarning": 656,
-          "m_vIntroDestination": 636,
-          "m_vecActiveArcanaCards": 848,
-          "m_vecAutoCombineAllowedRecipes": 816,
+          "m_nSelectedSouvenir": 616,
+          "m_nShopRollCount": 632,
+          "m_nTomesPuchased": 592,
+          "m_sPlayerWarning": 664,
+          "m_vIntroDestination": 640,
+          "m_vecActiveArcanaCards": 856,
+          "m_vecAutoCombineAllowedRecipes": 824,
           "m_vecEnchantmentScrollOffers": 152,
-          "m_vecItemPool": 688,
-          "m_vecItemsInSellback": 664,
+          "m_vecItemPool": 696,
+          "m_vecItemsInSellback": 672,
           "m_vecLimitedTimeOffers": 256,
-          "m_vecLockedShopItemsSinceRoll": 792,
+          "m_vecLockedShopItemsSinceRoll": 800,
           "m_vecRecipes": 360,
           "m_vecRelics": 464,
-          "m_vecSeenNotBoughtShopItems": 768,
+          "m_vecSeenNotBoughtShopItems": 776,
           "m_vecShopItems": 48,
-          "m_vecShopItemsRolledThisRound": 744,
-          "m_vecSkippedShopItems": 720
+          "m_vecShopItemsRolledThisRound": 752,
+          "m_vecSkippedShopItems": 728
         },
         "metadata": [],
         "parent": null

@@ -1,22 +1,22 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-10 08:57:31.937160500 UTC
+// 2026-12-11 09:01:41.061801700 UTC
 
 namespace Dota2Dumper {
     // Module: client.dll
     public static class Buttons {
-        public const nint attack = 0x666D1E0;
-        public const nint attack2 = 0x666D270;
-        public const nint back = 0x666D4B0;
-        public const nint duck = 0x666D780;
-        public const nint forward = 0x666D420;
-        public const nint jump = 0x666D6F0;
-        public const nint left = 0x666D540;
-        public const nint query = 0x6F00CC0;
-        public const nint reload = 0x666D150;
-        public const nint right = 0x666D5D0;
-        public const nint sprint = 0x666D0C0;
-        public const nint turnleft = 0x666D300;
-        public const nint turnright = 0x666D390;
-        public const nint use = 0x666D660;
+        public const nint attack = 0x66703E0;
+        public const nint attack2 = 0x6670470;
+        public const nint back = 0x66706B0;
+        public const nint duck = 0x6670980;
+        public const nint forward = 0x6670620;
+        public const nint jump = 0x66708F0;
+        public const nint left = 0x6670740;
+        public const nint query = 0x6F03FC0;
+        public const nint reload = 0x6670350;
+        public const nint right = 0x66707D0;
+        public const nint sprint = 0x66702C0;
+        public const nint turnleft = 0x6670500;
+        public const nint turnright = 0x6670590;
+        public const nint use = 0x6670860;
     }
 }
