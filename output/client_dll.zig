@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-11 09:01:41.061801700 UTC
+// 2026-12-12 13:29:10.860634900 UTC
 
 pub const dota2_dumper = struct {
     pub const schemas = struct {
@@ -4405,12 +4405,6 @@ pub const dota2_dumper = struct {
             // Parent: CDOTA_Buff
             // Field count: 0
             pub const CDOTA_Modifier_DarkCarnival_Gaoler_MeleeSmash_Thinker = struct {
-            };
-            // Parent: CDOTA_Buff
-            // Field count: 2
-            pub const CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming = struct {
-                pub const root_duration: usize = 0x1B18; // float32
-                pub const damage: usize = 0x1B1C; // float32
             };
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -10965,6 +10959,13 @@ pub const dota2_dumper = struct {
                 pub const m_flTimeWaste: usize = 0x1B50; // float32
                 pub const m_flExpectedTime: usize = 0x1B54; // GameTime_t
             };
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            pub const CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker = struct {
+                pub const net_radius: usize = 0x1B18; // float32
+                pub const root_duration: usize = 0x1B1C; // float32
+                pub const damage: usize = 0x1B20; // float32
+            };
             // Parent: CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Counter
             // Field count: 0
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Temporary = struct {
@@ -15318,7 +15319,7 @@ pub const dota2_dumper = struct {
             pub const C_DOTA_Ability_Special_Bonus_MP_Regen_8 = struct {
             };
             // Parent: None
-            // Field count: 98
+            // Field count: 100
             pub const DataTeamPlayer_t = struct {
                 pub const m_iReliableGold: usize = 0x30; // int32
                 pub const m_iUnreliableGold: usize = 0x34; // int32
@@ -15381,43 +15382,45 @@ pub const dota2_dumper = struct {
                 pub const m_nKillsPerOpposingTeamMember: usize = 0x210; // int32[24]
                 pub const m_iSuggestedAbilities: usize = 0x270; // AbilityID_t[5]
                 pub const m_fSuggestedAbilityWeights: usize = 0x284; // float32[5]
-                pub const m_iSuggestedPregameItems: usize = 0x298; // AbilityID_t[15]
-                pub const m_iSuggestedItemSequence: usize = 0x2D4; // AbilityID_t[50]
-                pub const m_iSuggestedItemSequenceVariants: usize = 0x39C; // AbilityID_t[150]
-                pub const m_iSuggestedItemOptions: usize = 0x5F4; // WeightedAbilitySuggestion_t[250]
-                pub const m_iSuggestedGeneralItems: usize = 0xDC4; // WeightedAbilitySuggestion_t[30]
-                pub const m_iSuggestedNeutralTrinkets: usize = 0xEB4; // WeightedAbilitySuggestion_t[5]
-                pub const m_iSuggestedNeutralEnhancements: usize = 0xEDC; // WeightedAbilitySuggestion_t[5]
-                pub const m_iSuggestedHeroes: usize = 0xF04; // HeroID_t[10]
-                pub const m_flSuggestedHeroesWeights: usize = 0xF2C; // float32[10]
-                pub const m_iWisdomShrinesTaken: usize = 0xF54; // int32
-                pub const m_flDamageByTypeReceivedPreReduction: usize = 0xF58; // float32[3]
-                pub const m_flDamageByTypeReceivedPostReduction: usize = 0xF64; // float32[3]
-                pub const m_flOutgoingDamageByTypePreReduction: usize = 0xF70; // float32[3]
-                pub const m_flOutgoingDamageByTypePostReduction: usize = 0xF7C; // float32[3]
-                pub const m_uSelectedOverworldID: usize = 0xF88; // OverworldID_t
-                pub const m_uSelectedOverworldTokenRewards: usize = 0xF89; // OverworldTokenID_t[3]
-                pub const m_uOverworldFortune: usize = 0xF8C; // OverworldTarotCardID_t[3]
-                pub const m_iCommandsIssued: usize = 0xF90; // int32
-                pub const m_iGoldSpentOnConsumables: usize = 0xF94; // int32
-                pub const m_iGoldSpentOnItems: usize = 0xF98; // int32
-                pub const m_iGoldSpentOnBuybacks: usize = 0xF9C; // int32
-                pub const m_iGoldLostToDeath: usize = 0xFA0; // int32
-                pub const m_bIsNewPlayer: usize = 0xFA4; // bool
-                pub const m_bIsGuidePlayer: usize = 0xFA5; // bool
-                pub const m_iPlayerSteamID: usize = 0xFA8; // uint64
-                pub const m_iSmokesUsed: usize = 0xFB0; // int32
-                pub const m_iNeutralTokensFound: usize = 0xFB4; // int32
-                pub const m_iWatchersTaken: usize = 0xFB8; // int32
-                pub const m_iLotusesTaken: usize = 0xFBC; // int32
-                pub const m_iTormentorKills: usize = 0xFC0; // int32
-                pub const m_iCourierKills: usize = 0xFC4; // int32
-                pub const m_nAcquiredMadstone: usize = 0xFC8; // int32
-                pub const m_nCurrentMadstone: usize = 0xFCC; // int32
-                pub const m_NeutralChoices: usize = 0xFD0; // PlayerNeutralChoices_t
-                pub const m_CourierController: usize = 0x1128; // CDOTACourierController
-                pub const m_quickBuyController: usize = 0x1150; // CQuickBuyController
-                pub const m_nSelectedBlessing: usize = 0x1298; // AbilityID_t
+                pub const m_iSuggestedTalents: usize = 0x298; // AbilityID_t[8]
+                pub const m_fSuggestedTalentWeights: usize = 0x2B8; // float32[8]
+                pub const m_iSuggestedPregameItems: usize = 0x2D8; // AbilityID_t[15]
+                pub const m_iSuggestedItemSequence: usize = 0x314; // AbilityID_t[50]
+                pub const m_iSuggestedItemSequenceVariants: usize = 0x3DC; // AbilityID_t[150]
+                pub const m_iSuggestedItemOptions: usize = 0x634; // WeightedAbilitySuggestion_t[250]
+                pub const m_iSuggestedGeneralItems: usize = 0xE04; // WeightedAbilitySuggestion_t[30]
+                pub const m_iSuggestedNeutralTrinkets: usize = 0xEF4; // WeightedAbilitySuggestion_t[5]
+                pub const m_iSuggestedNeutralEnhancements: usize = 0xF1C; // WeightedAbilitySuggestion_t[5]
+                pub const m_iSuggestedHeroes: usize = 0xF44; // HeroID_t[10]
+                pub const m_flSuggestedHeroesWeights: usize = 0xF6C; // float32[10]
+                pub const m_iWisdomShrinesTaken: usize = 0xF94; // int32
+                pub const m_flDamageByTypeReceivedPreReduction: usize = 0xF98; // float32[3]
+                pub const m_flDamageByTypeReceivedPostReduction: usize = 0xFA4; // float32[3]
+                pub const m_flOutgoingDamageByTypePreReduction: usize = 0xFB0; // float32[3]
+                pub const m_flOutgoingDamageByTypePostReduction: usize = 0xFBC; // float32[3]
+                pub const m_uSelectedOverworldID: usize = 0xFC8; // OverworldID_t
+                pub const m_uSelectedOverworldTokenRewards: usize = 0xFC9; // OverworldTokenID_t[3]
+                pub const m_uOverworldFortune: usize = 0xFCC; // OverworldTarotCardID_t[3]
+                pub const m_iCommandsIssued: usize = 0xFD0; // int32
+                pub const m_iGoldSpentOnConsumables: usize = 0xFD4; // int32
+                pub const m_iGoldSpentOnItems: usize = 0xFD8; // int32
+                pub const m_iGoldSpentOnBuybacks: usize = 0xFDC; // int32
+                pub const m_iGoldLostToDeath: usize = 0xFE0; // int32
+                pub const m_bIsNewPlayer: usize = 0xFE4; // bool
+                pub const m_bIsGuidePlayer: usize = 0xFE5; // bool
+                pub const m_iPlayerSteamID: usize = 0xFE8; // uint64
+                pub const m_iSmokesUsed: usize = 0xFF0; // int32
+                pub const m_iNeutralTokensFound: usize = 0xFF4; // int32
+                pub const m_iWatchersTaken: usize = 0xFF8; // int32
+                pub const m_iLotusesTaken: usize = 0xFFC; // int32
+                pub const m_iTormentorKills: usize = 0x1000; // int32
+                pub const m_iCourierKills: usize = 0x1004; // int32
+                pub const m_nAcquiredMadstone: usize = 0x1008; // int32
+                pub const m_nCurrentMadstone: usize = 0x100C; // int32
+                pub const m_NeutralChoices: usize = 0x1010; // PlayerNeutralChoices_t
+                pub const m_CourierController: usize = 0x1168; // CDOTACourierController
+                pub const m_quickBuyController: usize = 0x1190; // CQuickBuyController
+                pub const m_nSelectedBlessing: usize = 0x12D8; // AbilityID_t
             };
             // Parent: CDOTA_Buff_Item
             // Field count: 1
@@ -33976,14 +33979,15 @@ pub const dota2_dumper = struct {
                 pub const m_hThinker: usize = 0x6A8; // CHandle<C_BaseEntity>
             };
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 6
+            // Field count: 7
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_VeilOfAvernus = struct {
                 pub const health_to_barrier_pct: usize = 0x1B18; // float32
                 pub const explosion_radius: usize = 0x1B1C; // float32
                 pub const explosion_damage_pct: usize = 0x1B20; // float32
                 pub const m_flBarrier: usize = 0x1B24; // float32
-                pub const m_nShieldFXIndex: usize = 0x1B28; // ParticleIndex_t
-                pub const m_nLastExplosionCount: usize = 0x1B2C; // int32
+                pub const m_nMaxBarrier: usize = 0x1B28; // int32
+                pub const m_nShieldFXIndex: usize = 0x1B2C; // ParticleIndex_t
+                pub const m_nLastExplosionCount: usize = 0x1B30; // int32
             };
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -46717,15 +46721,16 @@ pub const dota2_dumper = struct {
                 pub const bonus_attack_speed: usize = 0x1B1C; // int32
             };
             // Parent: CDOTA_Buff
-            // Field count: 7
+            // Field count: 8
             pub const CDOTA_Modifier_DarkCarnival_Elite_Clumsy = struct {
                 pub const interval: usize = 0x1B18; // float32
                 pub const radius: usize = 0x1B1C; // float32
-                pub const net_speed: usize = 0x1B20; // float32
-                pub const root_duration: usize = 0x1B24; // float32
-                pub const damage_pct: usize = 0x1B28; // float32
-                pub const m_hLastTarget: usize = 0x1B2C; // CHandle<C_BaseEntity>
-                pub const m_flNextNetTime: usize = 0x1B30; // GameTime_t
+                pub const net_delay: usize = 0x1B20; // float32
+                pub const net_radius: usize = 0x1B24; // float32
+                pub const root_duration: usize = 0x1B28; // float32
+                pub const damage_pct: usize = 0x1B2C; // float32
+                pub const m_hLastTarget: usize = 0x1B30; // CHandle<C_BaseEntity>
+                pub const m_flNextNetTime: usize = 0x1B34; // GameTime_t
             };
             // Parent: CDOTA_Buff_Item
             // Field count: 10
@@ -48878,12 +48883,13 @@ pub const dota2_dumper = struct {
                 pub const m_bVisible: usize = 0x1B28; // bool
             };
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 5
             pub const CDOTA_Modifier_DarkCarnival_Elite_Decay = struct {
                 pub const aura_radius: usize = 0x1B18; // float32
                 pub const strength_drain_per_second: usize = 0x1B1C; // float32
                 pub const min_strength_pct: usize = 0x1B20; // float32
                 pub const strength_recovery_per_second: usize = 0x1B24; // float32
+                pub const min_model_scale_pct: usize = 0x1B28; // float32
             };
             // Parent: CDOTA_Buff_Item
             // Field count: 4
@@ -50577,12 +50583,14 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PlagueWardStatus = struct {
             };
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 6
             pub const CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura = struct {
                 pub const strength_drain_per_second: usize = 0x1B18; // float32
                 pub const min_strength_pct: usize = 0x1B1C; // float32
                 pub const strength_recovery_per_second: usize = 0x1B20; // float32
-                pub const m_flInitialDrain: usize = 0x1B24; // float32
+                pub const min_model_scale_pct: usize = 0x1B24; // float32
+                pub const m_flInitialDrain: usize = 0x1B28; // float32
+                pub const m_flModelScalePct: usize = 0x1B2C; // float32
             };
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
@@ -51588,11 +51596,14 @@ pub const dota2_dumper = struct {
             pub const CDOTA_Modifier_DarkCarnival_Shrine = struct {
             };
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 6
             pub const CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery = struct {
                 pub const strength_recovery_per_second: usize = 0x1B18; // float32
-                pub const m_flDrain: usize = 0x1B1C; // float32
-                pub const m_flLastThink: usize = 0x1B20; // GameTime_t
+                pub const min_strength_pct: usize = 0x1B1C; // float32
+                pub const min_model_scale_pct: usize = 0x1B20; // float32
+                pub const m_flDrain: usize = 0x1B24; // float32
+                pub const m_flModelScalePct: usize = 0x1B28; // float32
+                pub const m_flLastThink: usize = 0x1B2C; // GameTime_t
             };
             // Parent: CDOTA_Buff
             // Field count: 2

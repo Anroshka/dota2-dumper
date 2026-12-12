@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-11 09:01:41.061801700 UTC
+// 2026-12-12 13:29:10.860634900 UTC
 
 namespace Dota2Dumper.Schemas {
     // Module: server.dll
@@ -12533,12 +12533,6 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bCancelled = 0x1B20; // bool
         }
         // Parent: CDOTA_Buff
-        // Field count: 2
-        public static class CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming {
-            public const nint root_duration = 0x1B18; // float32
-            public const nint damage = 0x1B1C; // float32
-        }
-        // Parent: CDOTA_Buff
         // Field count: 0
         public static class CDOTA_Modifier_DarkCarnival_EnableMotionControl {
         }
@@ -19962,6 +19956,13 @@ namespace Dota2Dumper.Schemas {
         // Field count: 0
         public static class CDOTA_Ability_SkeletonKing_BoneGuard_DamageTracker {
         }
+        // Parent: CDOTA_Buff
+        // Field count: 3
+        public static class CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker {
+            public const nint net_radius = 0x1B18; // float32
+            public const nint root_duration = 0x1B1C; // float32
+            public const nint damage = 0x1B20; // float32
+        }
         // Parent: CDOTA_Item
         // Field count: 0
         public static class CDOTA_Item_DarkCarnival_Relic_SpitebloodGland {
@@ -24987,7 +24988,7 @@ namespace Dota2Dumper.Schemas {
         public static class CDOTA_Ability_Special_Bonus_Attack_Damage_35 {
         }
         // Parent: None
-        // Field count: 98
+        // Field count: 100
         public static class DataTeamPlayer_t {
             public const nint m_iReliableGold = 0x30; // int32
             public const nint m_iUnreliableGold = 0x34; // int32
@@ -25050,43 +25051,45 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nKillsPerOpposingTeamMember = 0x218; // int32[24]
             public const nint m_iSuggestedAbilities = 0x278; // AbilityID_t[5]
             public const nint m_fSuggestedAbilityWeights = 0x28C; // float32[5]
-            public const nint m_iSuggestedPregameItems = 0x2A0; // AbilityID_t[15]
-            public const nint m_iSuggestedItemSequence = 0x2DC; // AbilityID_t[50]
-            public const nint m_iSuggestedItemSequenceVariants = 0x3A4; // AbilityID_t[150]
-            public const nint m_iSuggestedItemOptions = 0x5FC; // WeightedAbilitySuggestion_t[250]
-            public const nint m_iSuggestedGeneralItems = 0xDCC; // WeightedAbilitySuggestion_t[30]
-            public const nint m_iSuggestedNeutralTrinkets = 0xEBC; // WeightedAbilitySuggestion_t[5]
-            public const nint m_iSuggestedNeutralEnhancements = 0xEE4; // WeightedAbilitySuggestion_t[5]
-            public const nint m_iSuggestedHeroes = 0xF0C; // HeroID_t[10]
-            public const nint m_flSuggestedHeroesWeights = 0xF34; // float32[10]
-            public const nint m_iWisdomShrinesTaken = 0xF5C; // int32
-            public const nint m_flDamageByTypeReceivedPreReduction = 0xF60; // float32[3]
-            public const nint m_flDamageByTypeReceivedPostReduction = 0xF6C; // float32[3]
-            public const nint m_flOutgoingDamageByTypePreReduction = 0xF78; // float32[3]
-            public const nint m_flOutgoingDamageByTypePostReduction = 0xF84; // float32[3]
-            public const nint m_uSelectedOverworldID = 0xF90; // OverworldID_t
-            public const nint m_uSelectedOverworldTokenRewards = 0xF91; // OverworldTokenID_t[3]
-            public const nint m_uOverworldFortune = 0xF94; // OverworldTarotCardID_t[3]
-            public const nint m_iCommandsIssued = 0xF98; // int32
-            public const nint m_iGoldSpentOnConsumables = 0xF9C; // int32
-            public const nint m_iGoldSpentOnItems = 0xFA0; // int32
-            public const nint m_iGoldSpentOnBuybacks = 0xFA4; // int32
-            public const nint m_iGoldLostToDeath = 0xFA8; // int32
-            public const nint m_bIsNewPlayer = 0xFAC; // bool
-            public const nint m_bIsGuidePlayer = 0xFAD; // bool
-            public const nint m_iPlayerSteamID = 0xFB0; // uint64
-            public const nint m_iSmokesUsed = 0xFB8; // int32
-            public const nint m_iNeutralTokensFound = 0xFBC; // int32
-            public const nint m_iWatchersTaken = 0xFC0; // int32
-            public const nint m_iLotusesTaken = 0xFC4; // int32
-            public const nint m_iTormentorKills = 0xFC8; // int32
-            public const nint m_iCourierKills = 0xFCC; // int32
-            public const nint m_nAcquiredMadstone = 0xFD0; // int32
-            public const nint m_nCurrentMadstone = 0xFD4; // int32
-            public const nint m_NeutralChoices = 0xFD8; // PlayerNeutralChoices_t
-            public const nint m_CourierController = 0x1130; // CDOTACourierController
-            public const nint m_quickBuyController = 0x11F0; // CQuickBuyController
-            public const nint m_nSelectedBlessing = 0x1378; // AbilityID_t
+            public const nint m_iSuggestedTalents = 0x2A0; // AbilityID_t[8]
+            public const nint m_fSuggestedTalentWeights = 0x2C0; // float32[8]
+            public const nint m_iSuggestedPregameItems = 0x2E0; // AbilityID_t[15]
+            public const nint m_iSuggestedItemSequence = 0x31C; // AbilityID_t[50]
+            public const nint m_iSuggestedItemSequenceVariants = 0x3E4; // AbilityID_t[150]
+            public const nint m_iSuggestedItemOptions = 0x63C; // WeightedAbilitySuggestion_t[250]
+            public const nint m_iSuggestedGeneralItems = 0xE0C; // WeightedAbilitySuggestion_t[30]
+            public const nint m_iSuggestedNeutralTrinkets = 0xEFC; // WeightedAbilitySuggestion_t[5]
+            public const nint m_iSuggestedNeutralEnhancements = 0xF24; // WeightedAbilitySuggestion_t[5]
+            public const nint m_iSuggestedHeroes = 0xF4C; // HeroID_t[10]
+            public const nint m_flSuggestedHeroesWeights = 0xF74; // float32[10]
+            public const nint m_iWisdomShrinesTaken = 0xF9C; // int32
+            public const nint m_flDamageByTypeReceivedPreReduction = 0xFA0; // float32[3]
+            public const nint m_flDamageByTypeReceivedPostReduction = 0xFAC; // float32[3]
+            public const nint m_flOutgoingDamageByTypePreReduction = 0xFB8; // float32[3]
+            public const nint m_flOutgoingDamageByTypePostReduction = 0xFC4; // float32[3]
+            public const nint m_uSelectedOverworldID = 0xFD0; // OverworldID_t
+            public const nint m_uSelectedOverworldTokenRewards = 0xFD1; // OverworldTokenID_t[3]
+            public const nint m_uOverworldFortune = 0xFD4; // OverworldTarotCardID_t[3]
+            public const nint m_iCommandsIssued = 0xFD8; // int32
+            public const nint m_iGoldSpentOnConsumables = 0xFDC; // int32
+            public const nint m_iGoldSpentOnItems = 0xFE0; // int32
+            public const nint m_iGoldSpentOnBuybacks = 0xFE4; // int32
+            public const nint m_iGoldLostToDeath = 0xFE8; // int32
+            public const nint m_bIsNewPlayer = 0xFEC; // bool
+            public const nint m_bIsGuidePlayer = 0xFED; // bool
+            public const nint m_iPlayerSteamID = 0xFF0; // uint64
+            public const nint m_iSmokesUsed = 0xFF8; // int32
+            public const nint m_iNeutralTokensFound = 0xFFC; // int32
+            public const nint m_iWatchersTaken = 0x1000; // int32
+            public const nint m_iLotusesTaken = 0x1004; // int32
+            public const nint m_iTormentorKills = 0x1008; // int32
+            public const nint m_iCourierKills = 0x100C; // int32
+            public const nint m_nAcquiredMadstone = 0x1010; // int32
+            public const nint m_nCurrentMadstone = 0x1014; // int32
+            public const nint m_NeutralChoices = 0x1018; // PlayerNeutralChoices_t
+            public const nint m_CourierController = 0x1170; // CDOTACourierController
+            public const nint m_quickBuyController = 0x1230; // CQuickBuyController
+            public const nint m_nSelectedBlessing = 0x13B8; // AbilityID_t
         }
         // Parent: CIngameEvent_Base
         // Field count: 0
@@ -44456,12 +44459,13 @@ namespace Dota2Dumper.Schemas {
         public static class CDOTA_NPCSpawnerBadBot {
         }
         // Parent: CDOTA_Buff_Souvenir
-        // Field count: 4
+        // Field count: 5
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_VeilOfAvernus {
             public const nint health_to_barrier_pct = 0x1B20; // float32
             public const nint explosion_radius = 0x1B24; // float32
             public const nint explosion_damage_pct = 0x1B28; // float32
             public const nint m_flBarrier = 0x1B2C; // float32
+            public const nint m_nMaxBarrier = 0x1B30; // int32
         }
         // Parent: CDOTA_Buff
         // Field count: 1
@@ -51534,11 +51538,13 @@ namespace Dota2Dumper.Schemas {
             public const nint m_ThinkTimer = 0x1A58; // CountdownTimer
         }
         // Parent: CDOTA_Buff_Souvenir
-        // Field count: 3
+        // Field count: 5
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_FatalBonds {
             public const nint m_vecBondedUnits = 0x1B20; // CUtlVector<CHandle<CBaseEntity>>
-            public const nint bond_duration = 0x1B38; // float32
-            public const nint damage_share_pct = 0x1B3C; // float32
+            public const nint m_nDamageTick = 0x1B50; // int32
+            public const nint m_nDamageAppliedThisTick = 0x1B54; // int32
+            public const nint bond_duration = 0x1B58; // float32
+            public const nint damage_share_pct = 0x1B5C; // float32
         }
         // Parent: CDOTABaseAbility
         // Field count: 31
@@ -59426,15 +59432,16 @@ namespace Dota2Dumper.Schemas {
             public const nint bonus_attack_speed = 0x1B1C; // int32
         }
         // Parent: CDOTA_Buff
-        // Field count: 7
+        // Field count: 8
         public static class CDOTA_Modifier_DarkCarnival_Elite_Clumsy {
             public const nint interval = 0x1B18; // float32
             public const nint radius = 0x1B1C; // float32
-            public const nint net_speed = 0x1B20; // float32
-            public const nint root_duration = 0x1B24; // float32
-            public const nint damage_pct = 0x1B28; // float32
-            public const nint m_hLastTarget = 0x1B2C; // CHandle<CBaseEntity>
-            public const nint m_flNextNetTime = 0x1B30; // GameTime_t
+            public const nint net_delay = 0x1B20; // float32
+            public const nint net_radius = 0x1B24; // float32
+            public const nint root_duration = 0x1B28; // float32
+            public const nint damage_pct = 0x1B2C; // float32
+            public const nint m_hLastTarget = 0x1B30; // CHandle<CBaseEntity>
+            public const nint m_flNextNetTime = 0x1B34; // GameTime_t
         }
         // Parent: CDOTA_Buff_Item
         // Field count: 11
@@ -60065,10 +60072,10 @@ namespace Dota2Dumper.Schemas {
             public const nint m_nPendingOptionalObjectiveVIPIndex = 0x17F8; // int32
             public const nint m_nNextEventNPCGoldReward = 0x17FC; // int32
             public const nint m_nSouvenirDealerVisits = 0x1800; // int32
-            public const nint m_bBossIntroActive = 0x1824; // bool
-            public const nint m_bBossCinematicIsIntro = 0x1825; // bool
-            public const nint m_bRoomEntranceDoorOpenForCinematic = 0x1826; // bool
-            public const nint m_flBossIntroEndTime = 0x1828; // GameTime_t
+            public const nint m_bBossIntroActive = 0x1828; // bool
+            public const nint m_bBossCinematicIsIntro = 0x1829; // bool
+            public const nint m_bRoomEntranceDoorOpenForCinematic = 0x182A; // bool
+            public const nint m_flBossIntroEndTime = 0x182C; // GameTime_t
             public const nint m_flPreviousAirlockZapTimer = 0x1860; // float32
             public const nint m_bPreviousAirlockSealed = 0x1864; // bool
             public const nint m_nEliteBudgetAct = 0x1868; // int32
@@ -61827,12 +61834,13 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bVisible = 0x1B28; // bool
         }
         // Parent: CDOTA_Buff
-        // Field count: 4
+        // Field count: 5
         public static class CDOTA_Modifier_DarkCarnival_Elite_Decay {
             public const nint aura_radius = 0x1B18; // float32
             public const nint strength_drain_per_second = 0x1B1C; // float32
             public const nint min_strength_pct = 0x1B20; // float32
             public const nint strength_recovery_per_second = 0x1B24; // float32
+            public const nint min_model_scale_pct = 0x1B28; // float32
         }
         // Parent: CDOTA_Buff_Item
         // Field count: 4
@@ -63578,12 +63586,14 @@ namespace Dota2Dumper.Schemas {
         public static class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PlagueWardStatus {
         }
         // Parent: CDOTA_Buff
-        // Field count: 4
+        // Field count: 6
         public static class CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura {
             public const nint strength_drain_per_second = 0x1B18; // float32
             public const nint min_strength_pct = 0x1B1C; // float32
             public const nint strength_recovery_per_second = 0x1B20; // float32
-            public const nint m_flInitialDrain = 0x1B24; // float32
+            public const nint min_model_scale_pct = 0x1B24; // float32
+            public const nint m_flInitialDrain = 0x1B28; // float32
+            public const nint m_flModelScalePct = 0x1B2C; // float32
         }
         // Parent: CDOTA_Buff_Souvenir
         // Field count: 2
@@ -64730,11 +64740,14 @@ namespace Dota2Dumper.Schemas {
             public const nint m_bUsed = 0x1B28; // bool
         }
         // Parent: CDOTA_Buff
-        // Field count: 3
+        // Field count: 6
         public static class CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery {
             public const nint strength_recovery_per_second = 0x1B18; // float32
-            public const nint m_flDrain = 0x1B1C; // float32
-            public const nint m_flLastThink = 0x1B20; // GameTime_t
+            public const nint min_strength_pct = 0x1B1C; // float32
+            public const nint min_model_scale_pct = 0x1B20; // float32
+            public const nint m_flDrain = 0x1B24; // float32
+            public const nint m_flModelScalePct = 0x1B28; // float32
+            public const nint m_flLastThink = 0x1B2C; // GameTime_t
         }
         // Parent: CDOTA_Buff
         // Field count: 2

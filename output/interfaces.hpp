@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-11 09:01:41.061801700 UTC
+// 2026-12-12 13:29:10.860634900 UTC
 
 #pragma once
 
@@ -15,14 +15,14 @@ namespace dota2_dumper {
         }
         // Module: client.dll
         namespace client_dll {
-            constexpr std::ptrdiff_t ClientToolsInfo_001 = 0x666FBF0;
-            constexpr std::ptrdiff_t DOTA_CLIENT_GCCLIENT = 0x707D050;
-            constexpr std::ptrdiff_t PanoramaUIClient001 = 0x66F7EB0;
-            constexpr std::ptrdiff_t PlayButtonService001 = 0x66DA0B0;
-            constexpr std::ptrdiff_t Source2Client002 = 0x6EC0B00;
-            constexpr std::ptrdiff_t Source2ClientConfig001 = 0x6E55670;
-            constexpr std::ptrdiff_t Source2ClientPrediction001 = 0x6EC6050;
-            constexpr std::ptrdiff_t Source2ClientUI001 = 0x668E9E0;
+            constexpr std::ptrdiff_t ClientToolsInfo_001 = 0x6670BF0;
+            constexpr std::ptrdiff_t DOTA_CLIENT_GCCLIENT = 0x707E270;
+            constexpr std::ptrdiff_t PanoramaUIClient001 = 0x66F8EE0;
+            constexpr std::ptrdiff_t PlayButtonService001 = 0x66DB0D8;
+            constexpr std::ptrdiff_t Source2Client002 = 0x6EC1D00;
+            constexpr std::ptrdiff_t Source2ClientConfig001 = 0x6E56830;
+            constexpr std::ptrdiff_t Source2ClientPrediction001 = 0x6EC7260;
+            constexpr std::ptrdiff_t Source2ClientUI001 = 0x668F9F0;
         }
         // Module: engine2.dll
         namespace engine2_dll {
@@ -161,14 +161,14 @@ namespace dota2_dumper {
         }
         // Module: server.dll
         namespace server_dll {
-            constexpr std::ptrdiff_t EntitySubclassUtilsV001 = 0x571A050;
-            constexpr std::ptrdiff_t NavGameTest001 = 0x59E3100;
-            constexpr std::ptrdiff_t ServerToolsInfo_001 = 0x5972268;
-            constexpr std::ptrdiff_t Source2GameClients001 = 0x5970D90;
-            constexpr std::ptrdiff_t Source2GameDirector001 = 0x6186320;
-            constexpr std::ptrdiff_t Source2GameEntities001 = 0x5971A10;
-            constexpr std::ptrdiff_t Source2Server001 = 0x5971860;
-            constexpr std::ptrdiff_t Source2ServerConfig001 = 0x6058C28;
+            constexpr std::ptrdiff_t EntitySubclassUtilsV001 = 0x5720060;
+            constexpr std::ptrdiff_t NavGameTest001 = 0x59E9230;
+            constexpr std::ptrdiff_t ServerToolsInfo_001 = 0x5978368;
+            constexpr std::ptrdiff_t Source2GameClients001 = 0x5976E90;
+            constexpr std::ptrdiff_t Source2GameDirector001 = 0x618C6E0;
+            constexpr std::ptrdiff_t Source2GameEntities001 = 0x5977B10;
+            constexpr std::ptrdiff_t Source2Server001 = 0x5977960;
+            constexpr std::ptrdiff_t Source2ServerConfig001 = 0x605F128;
         }
         // Module: soundsystem.dll
         namespace soundsystem_dll {

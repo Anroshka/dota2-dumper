@@ -1,5 +1,5 @@
 // Generated using https://github.com/Anroshka/dota2-dumper
-// 2026-12-11 09:01:41.061801700 UTC
+// 2026-12-12 13:29:10.860634900 UTC
 
 #pragma once
 
@@ -4411,12 +4411,6 @@ namespace dota2_dumper {
             // Parent: CDOTA_Buff
             // Field count: 0
             namespace CDOTA_Modifier_DarkCarnival_Gaoler_MeleeSmash_Thinker {
-            }
-            // Parent: CDOTA_Buff
-            // Field count: 2
-            namespace CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming {
-                constexpr std::ptrdiff_t root_duration = 0x1B18; // float32
-                constexpr std::ptrdiff_t damage = 0x1B1C; // float32
             }
             // Parent: CDOTA_Buff
             // Field count: 0
@@ -10971,6 +10965,13 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_flTimeWaste = 0x1B50; // float32
                 constexpr std::ptrdiff_t m_flExpectedTime = 0x1B54; // GameTime_t
             }
+            // Parent: CDOTA_Buff
+            // Field count: 3
+            namespace CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker {
+                constexpr std::ptrdiff_t net_radius = 0x1B18; // float32
+                constexpr std::ptrdiff_t root_duration = 0x1B1C; // float32
+                constexpr std::ptrdiff_t damage = 0x1B20; // float32
+            }
             // Parent: CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Counter
             // Field count: 0
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Temporary {
@@ -15324,7 +15325,7 @@ namespace dota2_dumper {
             namespace C_DOTA_Ability_Special_Bonus_MP_Regen_8 {
             }
             // Parent: None
-            // Field count: 98
+            // Field count: 100
             namespace DataTeamPlayer_t {
                 constexpr std::ptrdiff_t m_iReliableGold = 0x30; // int32
                 constexpr std::ptrdiff_t m_iUnreliableGold = 0x34; // int32
@@ -15387,43 +15388,45 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_nKillsPerOpposingTeamMember = 0x210; // int32[24]
                 constexpr std::ptrdiff_t m_iSuggestedAbilities = 0x270; // AbilityID_t[5]
                 constexpr std::ptrdiff_t m_fSuggestedAbilityWeights = 0x284; // float32[5]
-                constexpr std::ptrdiff_t m_iSuggestedPregameItems = 0x298; // AbilityID_t[15]
-                constexpr std::ptrdiff_t m_iSuggestedItemSequence = 0x2D4; // AbilityID_t[50]
-                constexpr std::ptrdiff_t m_iSuggestedItemSequenceVariants = 0x39C; // AbilityID_t[150]
-                constexpr std::ptrdiff_t m_iSuggestedItemOptions = 0x5F4; // WeightedAbilitySuggestion_t[250]
-                constexpr std::ptrdiff_t m_iSuggestedGeneralItems = 0xDC4; // WeightedAbilitySuggestion_t[30]
-                constexpr std::ptrdiff_t m_iSuggestedNeutralTrinkets = 0xEB4; // WeightedAbilitySuggestion_t[5]
-                constexpr std::ptrdiff_t m_iSuggestedNeutralEnhancements = 0xEDC; // WeightedAbilitySuggestion_t[5]
-                constexpr std::ptrdiff_t m_iSuggestedHeroes = 0xF04; // HeroID_t[10]
-                constexpr std::ptrdiff_t m_flSuggestedHeroesWeights = 0xF2C; // float32[10]
-                constexpr std::ptrdiff_t m_iWisdomShrinesTaken = 0xF54; // int32
-                constexpr std::ptrdiff_t m_flDamageByTypeReceivedPreReduction = 0xF58; // float32[3]
-                constexpr std::ptrdiff_t m_flDamageByTypeReceivedPostReduction = 0xF64; // float32[3]
-                constexpr std::ptrdiff_t m_flOutgoingDamageByTypePreReduction = 0xF70; // float32[3]
-                constexpr std::ptrdiff_t m_flOutgoingDamageByTypePostReduction = 0xF7C; // float32[3]
-                constexpr std::ptrdiff_t m_uSelectedOverworldID = 0xF88; // OverworldID_t
-                constexpr std::ptrdiff_t m_uSelectedOverworldTokenRewards = 0xF89; // OverworldTokenID_t[3]
-                constexpr std::ptrdiff_t m_uOverworldFortune = 0xF8C; // OverworldTarotCardID_t[3]
-                constexpr std::ptrdiff_t m_iCommandsIssued = 0xF90; // int32
-                constexpr std::ptrdiff_t m_iGoldSpentOnConsumables = 0xF94; // int32
-                constexpr std::ptrdiff_t m_iGoldSpentOnItems = 0xF98; // int32
-                constexpr std::ptrdiff_t m_iGoldSpentOnBuybacks = 0xF9C; // int32
-                constexpr std::ptrdiff_t m_iGoldLostToDeath = 0xFA0; // int32
-                constexpr std::ptrdiff_t m_bIsNewPlayer = 0xFA4; // bool
-                constexpr std::ptrdiff_t m_bIsGuidePlayer = 0xFA5; // bool
-                constexpr std::ptrdiff_t m_iPlayerSteamID = 0xFA8; // uint64
-                constexpr std::ptrdiff_t m_iSmokesUsed = 0xFB0; // int32
-                constexpr std::ptrdiff_t m_iNeutralTokensFound = 0xFB4; // int32
-                constexpr std::ptrdiff_t m_iWatchersTaken = 0xFB8; // int32
-                constexpr std::ptrdiff_t m_iLotusesTaken = 0xFBC; // int32
-                constexpr std::ptrdiff_t m_iTormentorKills = 0xFC0; // int32
-                constexpr std::ptrdiff_t m_iCourierKills = 0xFC4; // int32
-                constexpr std::ptrdiff_t m_nAcquiredMadstone = 0xFC8; // int32
-                constexpr std::ptrdiff_t m_nCurrentMadstone = 0xFCC; // int32
-                constexpr std::ptrdiff_t m_NeutralChoices = 0xFD0; // PlayerNeutralChoices_t
-                constexpr std::ptrdiff_t m_CourierController = 0x1128; // CDOTACourierController
-                constexpr std::ptrdiff_t m_quickBuyController = 0x1150; // CQuickBuyController
-                constexpr std::ptrdiff_t m_nSelectedBlessing = 0x1298; // AbilityID_t
+                constexpr std::ptrdiff_t m_iSuggestedTalents = 0x298; // AbilityID_t[8]
+                constexpr std::ptrdiff_t m_fSuggestedTalentWeights = 0x2B8; // float32[8]
+                constexpr std::ptrdiff_t m_iSuggestedPregameItems = 0x2D8; // AbilityID_t[15]
+                constexpr std::ptrdiff_t m_iSuggestedItemSequence = 0x314; // AbilityID_t[50]
+                constexpr std::ptrdiff_t m_iSuggestedItemSequenceVariants = 0x3DC; // AbilityID_t[150]
+                constexpr std::ptrdiff_t m_iSuggestedItemOptions = 0x634; // WeightedAbilitySuggestion_t[250]
+                constexpr std::ptrdiff_t m_iSuggestedGeneralItems = 0xE04; // WeightedAbilitySuggestion_t[30]
+                constexpr std::ptrdiff_t m_iSuggestedNeutralTrinkets = 0xEF4; // WeightedAbilitySuggestion_t[5]
+                constexpr std::ptrdiff_t m_iSuggestedNeutralEnhancements = 0xF1C; // WeightedAbilitySuggestion_t[5]
+                constexpr std::ptrdiff_t m_iSuggestedHeroes = 0xF44; // HeroID_t[10]
+                constexpr std::ptrdiff_t m_flSuggestedHeroesWeights = 0xF6C; // float32[10]
+                constexpr std::ptrdiff_t m_iWisdomShrinesTaken = 0xF94; // int32
+                constexpr std::ptrdiff_t m_flDamageByTypeReceivedPreReduction = 0xF98; // float32[3]
+                constexpr std::ptrdiff_t m_flDamageByTypeReceivedPostReduction = 0xFA4; // float32[3]
+                constexpr std::ptrdiff_t m_flOutgoingDamageByTypePreReduction = 0xFB0; // float32[3]
+                constexpr std::ptrdiff_t m_flOutgoingDamageByTypePostReduction = 0xFBC; // float32[3]
+                constexpr std::ptrdiff_t m_uSelectedOverworldID = 0xFC8; // OverworldID_t
+                constexpr std::ptrdiff_t m_uSelectedOverworldTokenRewards = 0xFC9; // OverworldTokenID_t[3]
+                constexpr std::ptrdiff_t m_uOverworldFortune = 0xFCC; // OverworldTarotCardID_t[3]
+                constexpr std::ptrdiff_t m_iCommandsIssued = 0xFD0; // int32
+                constexpr std::ptrdiff_t m_iGoldSpentOnConsumables = 0xFD4; // int32
+                constexpr std::ptrdiff_t m_iGoldSpentOnItems = 0xFD8; // int32
+                constexpr std::ptrdiff_t m_iGoldSpentOnBuybacks = 0xFDC; // int32
+                constexpr std::ptrdiff_t m_iGoldLostToDeath = 0xFE0; // int32
+                constexpr std::ptrdiff_t m_bIsNewPlayer = 0xFE4; // bool
+                constexpr std::ptrdiff_t m_bIsGuidePlayer = 0xFE5; // bool
+                constexpr std::ptrdiff_t m_iPlayerSteamID = 0xFE8; // uint64
+                constexpr std::ptrdiff_t m_iSmokesUsed = 0xFF0; // int32
+                constexpr std::ptrdiff_t m_iNeutralTokensFound = 0xFF4; // int32
+                constexpr std::ptrdiff_t m_iWatchersTaken = 0xFF8; // int32
+                constexpr std::ptrdiff_t m_iLotusesTaken = 0xFFC; // int32
+                constexpr std::ptrdiff_t m_iTormentorKills = 0x1000; // int32
+                constexpr std::ptrdiff_t m_iCourierKills = 0x1004; // int32
+                constexpr std::ptrdiff_t m_nAcquiredMadstone = 0x1008; // int32
+                constexpr std::ptrdiff_t m_nCurrentMadstone = 0x100C; // int32
+                constexpr std::ptrdiff_t m_NeutralChoices = 0x1010; // PlayerNeutralChoices_t
+                constexpr std::ptrdiff_t m_CourierController = 0x1168; // CDOTACourierController
+                constexpr std::ptrdiff_t m_quickBuyController = 0x1190; // CQuickBuyController
+                constexpr std::ptrdiff_t m_nSelectedBlessing = 0x12D8; // AbilityID_t
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 1
@@ -33982,14 +33985,15 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_hThinker = 0x6A8; // CHandle<C_BaseEntity>
             }
             // Parent: CDOTA_Buff_Souvenir
-            // Field count: 6
+            // Field count: 7
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_VeilOfAvernus {
                 constexpr std::ptrdiff_t health_to_barrier_pct = 0x1B18; // float32
                 constexpr std::ptrdiff_t explosion_radius = 0x1B1C; // float32
                 constexpr std::ptrdiff_t explosion_damage_pct = 0x1B20; // float32
                 constexpr std::ptrdiff_t m_flBarrier = 0x1B24; // float32
-                constexpr std::ptrdiff_t m_nShieldFXIndex = 0x1B28; // ParticleIndex_t
-                constexpr std::ptrdiff_t m_nLastExplosionCount = 0x1B2C; // int32
+                constexpr std::ptrdiff_t m_nMaxBarrier = 0x1B28; // int32
+                constexpr std::ptrdiff_t m_nShieldFXIndex = 0x1B2C; // ParticleIndex_t
+                constexpr std::ptrdiff_t m_nLastExplosionCount = 0x1B30; // int32
             }
             // Parent: CDOTA_Buff
             // Field count: 1
@@ -46723,15 +46727,16 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t bonus_attack_speed = 0x1B1C; // int32
             }
             // Parent: CDOTA_Buff
-            // Field count: 7
+            // Field count: 8
             namespace CDOTA_Modifier_DarkCarnival_Elite_Clumsy {
                 constexpr std::ptrdiff_t interval = 0x1B18; // float32
                 constexpr std::ptrdiff_t radius = 0x1B1C; // float32
-                constexpr std::ptrdiff_t net_speed = 0x1B20; // float32
-                constexpr std::ptrdiff_t root_duration = 0x1B24; // float32
-                constexpr std::ptrdiff_t damage_pct = 0x1B28; // float32
-                constexpr std::ptrdiff_t m_hLastTarget = 0x1B2C; // CHandle<C_BaseEntity>
-                constexpr std::ptrdiff_t m_flNextNetTime = 0x1B30; // GameTime_t
+                constexpr std::ptrdiff_t net_delay = 0x1B20; // float32
+                constexpr std::ptrdiff_t net_radius = 0x1B24; // float32
+                constexpr std::ptrdiff_t root_duration = 0x1B28; // float32
+                constexpr std::ptrdiff_t damage_pct = 0x1B2C; // float32
+                constexpr std::ptrdiff_t m_hLastTarget = 0x1B30; // CHandle<C_BaseEntity>
+                constexpr std::ptrdiff_t m_flNextNetTime = 0x1B34; // GameTime_t
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 10
@@ -48884,12 +48889,13 @@ namespace dota2_dumper {
                 constexpr std::ptrdiff_t m_bVisible = 0x1B28; // bool
             }
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 5
             namespace CDOTA_Modifier_DarkCarnival_Elite_Decay {
                 constexpr std::ptrdiff_t aura_radius = 0x1B18; // float32
                 constexpr std::ptrdiff_t strength_drain_per_second = 0x1B1C; // float32
                 constexpr std::ptrdiff_t min_strength_pct = 0x1B20; // float32
                 constexpr std::ptrdiff_t strength_recovery_per_second = 0x1B24; // float32
+                constexpr std::ptrdiff_t min_model_scale_pct = 0x1B28; // float32
             }
             // Parent: CDOTA_Buff_Item
             // Field count: 4
@@ -50583,12 +50589,14 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PlagueWardStatus {
             }
             // Parent: CDOTA_Buff
-            // Field count: 4
+            // Field count: 6
             namespace CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura {
                 constexpr std::ptrdiff_t strength_drain_per_second = 0x1B18; // float32
                 constexpr std::ptrdiff_t min_strength_pct = 0x1B1C; // float32
                 constexpr std::ptrdiff_t strength_recovery_per_second = 0x1B20; // float32
-                constexpr std::ptrdiff_t m_flInitialDrain = 0x1B24; // float32
+                constexpr std::ptrdiff_t min_model_scale_pct = 0x1B24; // float32
+                constexpr std::ptrdiff_t m_flInitialDrain = 0x1B28; // float32
+                constexpr std::ptrdiff_t m_flModelScalePct = 0x1B2C; // float32
             }
             // Parent: CDOTA_Buff_Souvenir
             // Field count: 2
@@ -51594,11 +51602,14 @@ namespace dota2_dumper {
             namespace CDOTA_Modifier_DarkCarnival_Shrine {
             }
             // Parent: CDOTA_Buff
-            // Field count: 3
+            // Field count: 6
             namespace CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery {
                 constexpr std::ptrdiff_t strength_recovery_per_second = 0x1B18; // float32
-                constexpr std::ptrdiff_t m_flDrain = 0x1B1C; // float32
-                constexpr std::ptrdiff_t m_flLastThink = 0x1B20; // GameTime_t
+                constexpr std::ptrdiff_t min_strength_pct = 0x1B1C; // float32
+                constexpr std::ptrdiff_t min_model_scale_pct = 0x1B20; // float32
+                constexpr std::ptrdiff_t m_flDrain = 0x1B24; // float32
+                constexpr std::ptrdiff_t m_flModelScalePct = 0x1B28; // float32
+                constexpr std::ptrdiff_t m_flLastThink = 0x1B2C; // GameTime_t
             }
             // Parent: CDOTA_Buff
             // Field count: 2
